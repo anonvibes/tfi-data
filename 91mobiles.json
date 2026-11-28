@@ -1,7 +1,111 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-11-27",
+ "changed": "2026-11-29",
  "entries": [
+  {
+   "title": "It's Florida, Man. : Season 3",
+   "date": "2026-12-04",
+   "platform": "JioHotstar",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/its-florida-man-season-3-series-151415"
+  },
+  {
+   "title": "O Saathi Re",
+   "date": "2026-12-04",
+   "platform": "Netflix",
+   "origLang": "hi",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/o-saathi-re-series-224368"
+  },
+  {
+   "title": "Quiz from God",
+   "date": "2026-12-04",
+   "platform": "Prime Video",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/quiz-from-god-series-224242"
+  },
+  {
+   "title": "Srimathi",
+   "date": "2026-12-04",
+   "platform": "Zee5",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/srimathi-movie-224458"
+  },
+  {
+   "title": "Super Wings! : Season 23",
+   "date": "2026-12-04",
+   "platform": "",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/super-wings-season-23-series-151182"
+  },
+  {
+   "title": "The Devil's Hour : Season 3",
+   "date": "2026-12-04",
+   "platform": "",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/the-devils-hour-season-3-series-151012"
+  },
+  {
+   "title": "A Filipino Christmas",
+   "date": "2026-12-03",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/a-filipino-christmas-series-224466"
+  },
+  {
+   "title": "Panchayat : Season 5",
+   "date": "2026-12-03",
+   "platform": "",
+   "origLang": "hi",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/panchayat-season-5-series-151229"
+  },
+  {
+   "title": "Pride and Prejudice",
+   "date": "2026-12-03",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/pride-and-prejudice-series-224369"
+  },
+  {
+   "title": "The Man with the Bag",
+   "date": "2026-12-02",
+   "platform": "Prime Video",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/the-man-with-the-bag-movie-224102"
+  },
+  {
+   "title": "Bad Monkey : Season 2",
+   "date": "2026-12-01",
+   "platform": "Apple TV Plus",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/bad-monkey-season-2-series-147976"
+  },
+  {
+   "title": "The Butterfly Effect",
+   "date": "2026-12-01",
+   "platform": "Netflix, Google Play",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/the-butterfly-effect-movie-81938"
+  },
+  {
+   "title": "Melbourne Mates",
+   "date": "2026-11-30",
+   "platform": "ETV Win",
+   "origLang": "te",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/melbourne-mates-series-224400"
+  },
   {
    "title": "Holiday Ever After: A Disney World Wish Come True",
    "date": "2026-11-28",
