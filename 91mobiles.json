@@ -1,7 +1,15 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-11-29",
+ "changed": "2026-12-01",
  "entries": [
+  {
+   "title": "Dalimb",
+   "date": "2026-12-04",
+   "platform": "Zee5",
+   "origLang": "hi",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/dalimb-movie-224499"
+  },
   {
    "title": "It's Florida, Man. : Season 3",
    "date": "2026-12-04",
@@ -27,12 +35,28 @@
    "ref": "https://www.91mobiles.com/entertainment/quiz-from-god-series-224242"
   },
   {
+   "title": "Selling Sunset : Season 10",
+   "date": "2026-12-04",
+   "platform": "",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/selling-sunset-season-10-series-151773"
+  },
+  {
    "title": "Srimathi",
    "date": "2026-12-04",
    "platform": "Zee5",
    "origLang": "te",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/srimathi-movie-224458"
+  },
+  {
+   "title": "Summer Holidays",
+   "date": "2026-12-04",
+   "platform": "Sony Liv, BookMyShow",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/summer-holidays-movie-224278"
   },
   {
    "title": "Super Wings! : Season 23",
@@ -45,7 +69,7 @@
   {
    "title": "The Devil's Hour : Season 3",
    "date": "2026-12-04",
-   "platform": "",
+   "platform": "Prime Video",
    "origLang": "en",
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/the-devils-hour-season-3-series-151012"
@@ -61,7 +85,7 @@
   {
    "title": "Panchayat : Season 5",
    "date": "2026-12-03",
-   "platform": "",
+   "platform": "Prime Video",
    "origLang": "hi",
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/panchayat-season-5-series-151229"
@@ -75,12 +99,52 @@
    "ref": "https://www.91mobiles.com/entertainment/pride-and-prejudice-series-224369"
   },
   {
+   "title": "Secrets",
+   "date": "2026-12-03",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/secrets-movie-224497"
+  },
+  {
+   "title": "Fuze",
+   "date": "2026-12-02",
+   "platform": "Prime Video",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/fuze-movie-222294"
+  },
+  {
+   "title": "Hope",
+   "date": "2026-12-02",
+   "platform": "Prime Video, BookMyShow",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/hope-movie-223861"
+  },
+  {
+   "title": "In a Holidaze",
+   "date": "2026-12-02",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/in-a-holidaze-movie-224493"
+  },
+  {
    "title": "The Man with the Bag",
    "date": "2026-12-02",
    "platform": "Prime Video",
    "origLang": "en",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/the-man-with-the-bag-movie-224102"
+  },
+  {
+   "title": "World War II: Behind Enemy Lines",
+   "date": "2026-12-02",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/world-war-ii-behind-enemy-lines-series-224494"
   },
   {
    "title": "Bad Monkey : Season 2",
@@ -91,12 +155,36 @@
    "ref": "https://www.91mobiles.com/entertainment/bad-monkey-season-2-series-147976"
   },
   {
+   "title": "Collect & Praise",
+   "date": "2026-12-01",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/collect-praise-series-224491"
+  },
+  {
+   "title": "Street Fighter",
+   "date": "2026-12-01",
+   "platform": "Prime Video, BookMyShow",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/street-fighter-movie-220736"
+  },
+  {
    "title": "The Butterfly Effect",
    "date": "2026-12-01",
    "platform": "Netflix, Google Play",
    "origLang": "en",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/the-butterfly-effect-movie-81938"
+  },
+  {
+   "title": "Trinity",
+   "date": "2026-12-01",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/trinity-series-220704"
   },
   {
    "title": "Melbourne Mates",
