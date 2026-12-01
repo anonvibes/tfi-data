@@ -1,7 +1,31 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-01",
+ "changed": "2026-12-02",
  "entries": [
+  {
+   "title": "Gift",
+   "date": "2026-12-05",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/gift-series-224538"
+  },
+  {
+   "title": "Ozzy Fox",
+   "date": "2026-12-05",
+   "platform": "JioHotstar",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/ozzy-fox-series-224500"
+  },
+  {
+   "title": "Sacred Jewel",
+   "date": "2026-12-05",
+   "platform": "Prime Video",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/sacred-jewel-series-224243"
+  },
   {
    "title": "Dalimb",
    "date": "2026-12-04",
@@ -11,12 +35,36 @@
    "ref": "https://www.91mobiles.com/entertainment/dalimb-movie-224499"
   },
   {
+   "title": "DeSu7",
+   "date": "2026-12-04",
+   "platform": "Sony Liv, BookMyShow",
+   "origLang": "bn",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/desu7-movie-221838"
+  },
+  {
+   "title": "Fraggle Rock: A Holiday Gift",
+   "date": "2026-12-04",
+   "platform": "Apple TV Plus",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/fraggle-rock-a-holiday-gift-movie-224502"
+  },
+  {
    "title": "It's Florida, Man. : Season 3",
    "date": "2026-12-04",
    "platform": "JioHotstar",
    "origLang": "en",
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/its-florida-man-season-3-series-151415"
+  },
+  {
+   "title": "Love Is Blind: South Africa",
+   "date": "2026-12-04",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/love-is-blind-south-africa-series-224501"
   },
   {
    "title": "O Saathi Re",
@@ -33,6 +81,22 @@
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/quiz-from-god-series-224242"
+  },
+  {
+   "title": "Sarvgunn Sampann",
+   "date": "2026-12-04",
+   "platform": "Zee5",
+   "origLang": "hi",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/sarvgunn-sampann-movie-223516"
+  },
+  {
+   "title": "Scene",
+   "date": "2026-12-04",
+   "platform": "Netflix, BookMyShow",
+   "origLang": "ta",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/scene-movie-223830"
   },
   {
    "title": "Selling Sunset : Season 10",
@@ -67,6 +131,14 @@
    "ref": "https://www.91mobiles.com/entertainment/super-wings-season-23-series-151182"
   },
   {
+   "title": "The December Breeze",
+   "date": "2026-12-04",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/the-december-breeze-series-224536"
+  },
+  {
    "title": "The Devil's Hour : Season 3",
    "date": "2026-12-04",
    "platform": "Prime Video",
@@ -75,12 +147,36 @@
    "ref": "https://www.91mobiles.com/entertainment/the-devils-hour-season-3-series-151012"
   },
   {
+   "title": "Who Killed the Banker’s Widow?",
+   "date": "2026-12-04",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/who-killed-the-bankers-widow-movie-224537"
+  },
+  {
    "title": "A Filipino Christmas",
    "date": "2026-12-03",
    "platform": "Netflix",
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/a-filipino-christmas-series-224466"
+  },
+  {
+   "title": "Gianmarco Soresi: God Forbid",
+   "date": "2026-12-03",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/gianmarco-soresi-god-forbid-movie-224514"
+  },
+  {
+   "title": "My Favorite Murder : Season 2",
+   "date": "2026-12-03",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/my-favorite-murder-season-2-series-151753"
   },
   {
    "title": "Panchayat : Season 5",
