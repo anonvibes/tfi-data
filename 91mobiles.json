@@ -1,6 +1,6 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-02",
+ "changed": "2026-12-03",
  "entries": [
   {
    "title": "Gift",
@@ -25,6 +25,14 @@
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/sacred-jewel-series-224243"
+  },
+  {
+   "title": "Black Gold",
+   "date": "2026-12-04",
+   "platform": "SunNxt, BookMyShow",
+   "origLang": "ta",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/black-gold-movie-223194"
   },
   {
    "title": "Dalimb",
@@ -59,6 +67,14 @@
    "ref": "https://www.91mobiles.com/entertainment/its-florida-man-season-3-series-151415"
   },
   {
+   "title": "Itllu Arjuna",
+   "date": "2026-12-04",
+   "platform": "Prime Video, BookMyShow",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/itllu-arjuna-movie-222032"
+  },
+  {
    "title": "Love Is Blind: South Africa",
    "date": "2026-12-04",
    "platform": "Netflix",
@@ -73,6 +89,14 @@
    "origLang": "hi",
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/o-saathi-re-series-224368"
+  },
+  {
+   "title": "Orijinal",
+   "date": "2026-12-04",
+   "platform": "ManoramaMax, BookMyShow",
+   "origLang": "ml",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/orijinal-movie-223700"
   },
   {
    "title": "Quiz from God",
@@ -97,6 +121,14 @@
    "origLang": "ta",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/scene-movie-223830"
+  },
+  {
+   "title": "Secret Soldier",
+   "date": "2026-12-04",
+   "platform": "SunNxt, BookMyShow",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/secret-soldier-movie-223575"
   },
   {
    "title": "Selling Sunset : Season 10",
