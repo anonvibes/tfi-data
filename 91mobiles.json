@@ -1,7 +1,135 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-05",
+ "changed": "2026-12-06",
  "entries": [
+  {
+   "title": "Aaram",
+   "date": "2026-12-11",
+   "platform": "Sony Liv",
+   "origLang": "ml",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/aaram-movie-223778"
+  },
+  {
+   "title": "Bad Day",
+   "date": "2026-12-11",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/bad-day-movie-224530"
+  },
+  {
+   "title": "Jean-Michel Basquiat",
+   "date": "2026-12-11",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/jeanmichel-basquiat-movie-224531"
+  },
+  {
+   "title": "Proxies",
+   "date": "2026-12-11",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/proxies-movie-224533"
+  },
+  {
+   "title": "Tantara",
+   "date": "2026-12-11",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/tantara-series-224534"
+  },
+  {
+   "title": "Tyson Fury",
+   "date": "2026-12-11",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/tyson-fury-movie-224438"
+  },
+  {
+   "title": "Tyson Fury vs. Anthony Joshua",
+   "date": "2026-12-11",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/tyson-fury-vs-anthony-joshua-movie-224520"
+  },
+  {
+   "title": "Permafrost",
+   "date": "2026-12-10",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/permafrost-movie-224519"
+  },
+  {
+   "title": "YOLANTHE : Season 2",
+   "date": "2026-12-10",
+   "platform": "",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/yolanthe-season-2-series-151499"
+  },
+  {
+   "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+   "date": "2026-12-09",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/gabbys-dollhouse-makers-and-bakers-holiday-series-224516"
+  },
+  {
+   "title": "Grifters",
+   "date": "2026-12-09",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/grifters-series-224517"
+  },
+  {
+   "title": "Maxton Hall - The World Between Us : Season 3",
+   "date": "2026-12-09",
+   "platform": "",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/maxton-hall-the-world-between-us-season-3-series-148010"
+  },
+  {
+   "title": "The Murder of JonBenét Ramsey",
+   "date": "2026-12-09",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/the-murder-of-jonbent-ramsey-series-224515"
+  },
+  {
+   "title": "The Riot",
+   "date": "2026-12-09",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/the-riot-series-224518"
+  },
+  {
+   "title": "The Baddest Speechwriter of All",
+   "date": "2026-12-08",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/the-baddest-speechwriter-of-all-movie-224539"
+  },
+  {
+   "title": "Tuiskoms : Season 2",
+   "date": "2026-12-08",
+   "platform": "",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/tuiskoms-season-2-series-151379"
+  },
   {
    "title": "Gift",
    "date": "2026-12-05",
@@ -481,14 +609,6 @@
    "origLang": null,
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/the-hunchback-soul-of-paris-movie-224216"
-  },
-  {
-   "title": "Tyson Fury",
-   "date": "2026-11-27",
-   "platform": "Netflix",
-   "origLang": "en",
-   "type": "film",
-   "ref": "https://www.91mobiles.com/entertainment/tyson-fury-movie-224438"
   },
   {
    "title": "Always on Call",
