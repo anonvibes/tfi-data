@@ -1,6 +1,6 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-06",
+ "changed": "2026-12-08",
  "entries": [
   {
    "title": "Aaram",
@@ -19,12 +19,68 @@
    "ref": "https://www.91mobiles.com/entertainment/bad-day-movie-224530"
   },
   {
+   "title": "Donga Naa Koduku",
+   "date": "2026-12-11",
+   "platform": "Netflix",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/donga-naa-koduku-movie-223548"
+  },
+  {
+   "title": "Dr. Hassan",
+   "date": "2026-12-11",
+   "platform": "JioHotstar",
+   "origLang": "hi",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/dr-hassan-series-224597"
+  },
+  {
+   "title": "Garfield",
+   "date": "2026-12-11",
+   "platform": "JioHotstar",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/garfield-series-224600"
+  },
+  {
+   "title": "How to Make a Killing",
+   "date": "2026-12-11",
+   "platform": "Zee5",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/rothchild-movie-184203"
+  },
+  {
+   "title": "In Waves",
+   "date": "2026-12-11",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/in-waves-movie-224598"
+  },
+  {
+   "title": "Itllu Arjuna",
+   "date": "2026-12-11",
+   "platform": "JioHotstar",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/itllu-arjuna-movie-222032"
+  },
+  {
    "title": "Jean-Michel Basquiat",
    "date": "2026-12-11",
    "platform": "Netflix",
    "origLang": "en",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/jeanmichel-basquiat-movie-224531"
+  },
+  {
+   "title": "John Doe",
+   "date": "2026-12-11",
+   "platform": "Netflix, BookMyShow",
+   "origLang": "ta",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/john-doe-movie-224338"
   },
   {
    "title": "Proxies",
@@ -67,6 +123,30 @@
    "ref": "https://www.91mobiles.com/entertainment/permafrost-movie-224519"
   },
   {
+   "title": "The Murder of JonBenét Ramsey",
+   "date": "2026-12-10",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/the-murder-of-jonbent-ramsey-series-224515"
+  },
+  {
+   "title": "Timberlake",
+   "date": "2026-12-10",
+   "platform": "Prime Video",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/timberlake-series-224599"
+  },
+  {
+   "title": "Who the Hell Is Hamish?",
+   "date": "2026-12-10",
+   "platform": "JioHotstar",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/who-the-hell-is-hamish-series-224601"
+  },
+  {
    "title": "YOLANTHE : Season 2",
    "date": "2026-12-10",
    "platform": "",
@@ -93,18 +173,10 @@
   {
    "title": "Maxton Hall - The World Between Us : Season 3",
    "date": "2026-12-09",
-   "platform": "",
+   "platform": "Prime Video",
    "origLang": "en",
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/maxton-hall-the-world-between-us-season-3-series-148010"
-  },
-  {
-   "title": "The Murder of JonBenét Ramsey",
-   "date": "2026-12-09",
-   "platform": "Netflix",
-   "origLang": "en",
-   "type": "series",
-   "ref": "https://www.91mobiles.com/entertainment/the-murder-of-jonbent-ramsey-series-224515"
   },
   {
    "title": "The Riot",
@@ -113,6 +185,14 @@
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/the-riot-series-224518"
+  },
+  {
+   "title": "Only Murders in the Building : Season 6",
+   "date": "2026-12-08",
+   "platform": "JioHotstar",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/only-murders-in-the-building-season-6-series-152070"
   },
   {
    "title": "The Baddest Speechwriter of All",
@@ -193,14 +273,6 @@
    "origLang": "en",
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/its-florida-man-season-3-series-151415"
-  },
-  {
-   "title": "Itllu Arjuna",
-   "date": "2026-12-04",
-   "platform": "Prime Video, BookMyShow",
-   "origLang": "te",
-   "type": "film",
-   "ref": "https://www.91mobiles.com/entertainment/itllu-arjuna-movie-222032"
   },
   {
    "title": "Love Is Blind: South Africa",
