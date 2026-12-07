@@ -81,7 +81,7 @@ async function match(video) {
   // The runtime has to fit (an upload may be trimmed a little, never much longer), and when the video's title names
   // actors ("| Suriya, Anushka |"), one of them has to be in the film's cast: a dubbed film with the same Telugu name
   // as an old Telugu film is not that film.
-  const actors = video.title.split(/\s*(?:\|\||\||｜)\s*/).slice(1).flatMap((s) => s.split(/\s*,\s*|\s+&\s+/))
+  const actors = video.title.split(/\s*(?:\|\||\||｜|\s-\s|–|—)\s*/).slice(1).flatMap((s) => s.split(/\s*,\s*|\s+&\s+/))
     .map(norm).filter((a) => a.length >= 4 && !/telugu|movie|video|volga|balaji|full|latest|new|hd|4k/.test(a));
   const fits = [];
   for (const m of te.slice(0, 4)) {
