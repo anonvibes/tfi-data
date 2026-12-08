@@ -179,5 +179,32 @@
       "title": "Chemistry of Kariyappa (2019)",
       "why": "Kannada film, dubbed"
     }
+  ],
+  "pinned_videos": [
+    {
+      "video": "hmUo85lOZsw",
+      "tmdb": 262487,
+      "note": "Rowdy (2014, RGV)"
+    },
+    {
+      "video": "Yo_FoLshjmA",
+      "tmdb": 279300,
+      "note": "Rakshasudu (1986), the user's call"
+    },
+    {
+      "video": "x_q_yIbLqFY",
+      "tmdb": 73996,
+      "note": "Vivaha Bhojanambu (1988), the user's call"
+    },
+    {
+      "video": "djhDp7LbuSs",
+      "tmdb": null,
+      "note": "Mugguru Monagalu: a dubbed Rajinikanth film (the user)"
+    },
+    {
+      "video": "ZyzEW1Vqlag",
+      "tmdb": null,
+      "note": "Shatruvu (Srikanth): not on TMDB"
+    }
   ]
 }

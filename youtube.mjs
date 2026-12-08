@@ -24,6 +24,8 @@ const channelFile = JSON.parse(readFileSync(new URL("./youtube-channels.json", i
 const channels = channelFile.channels;
 // TMDB films never to match (dubbed films, or another film of the same name), checked by hand
 const NOT_THESE = new Set((channelFile.not_these_films || []).map((x) => x.tmdb));
+// Videos sorted out by hand (same-name films): video id -> TMDB id, or null for "not a film we list" (e.g. dubbed)
+const PINNED = new Map((channelFile.pinned_videos || []).map((x) => [x.video, x.tmdb]));
 const outPath = new URL("./youtube.json", import.meta.url);
 const seenPath = new URL("./youtube-seen.json", import.meta.url);
 const prev = existsSync(outPath) ? JSON.parse(readFileSync(outPath, "utf8")) : { films: [] };
@@ -82,6 +84,12 @@ function careerStart(name) {
 
 // One video -> { tmdb } | { review: [...] } | { no: "why" }; `looked` when TMDB was asked (only those are remembered)
 async function match(video) {
+  if (PINNED.has(video.id)) {
+    const id = PINNED.get(video.id), d = id && await tmdb(`/movie/${id}`);
+    if (!d) return { no: "pinned: not listed" };
+    return { tmdb: { id: d.id, title: d.title, year: Number((d.release_date || "").slice(0, 4)) || null, poster: d.poster_path || null,
+      imdb: /^ttd+$/.test(d.imdb_id || "") ? d.imdb_id : null } };
+  }
   if (video.seconds < MIN_SECONDS) return { no: "short" };
   if (NOT_ORIGINAL.test(video.title)) return { no: "dubbed or other language" };
   if (NOT_A_FILM.test(video.title)) return { no: "not a full film" };
@@ -169,7 +177,7 @@ for (const ch of channels) {
   stats.videos += videos.length;
   for (const [i, v] of videos.entries()) {
     if (v.seconds >= MIN_SECONDS) stats.full_length++;
-    let m = seen[v.id];
+    let m = PINNED.has(v.id) ? null : seen[v.id];
     if (m?.tmdb && NOT_THESE.has(m.tmdb.id)) m = null; // look it up again without that film
     if (!m) {
       m = await match(v);
