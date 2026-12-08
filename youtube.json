@@ -1,12 +1,12 @@
 {
  "updated": "2026-12-08",
  "stats": {
-  "channels": 15,
-  "videos": 184577,
-  "full_length": 4451,
-  "matched": 1260,
-  "new_lookups": 2353,
-  "films": 787,
+  "channels": 16,
+  "videos": 185031,
+  "full_length": 4880,
+  "matched": 1320,
+  "new_lookups": 405,
+  "films": 841,
   "listed": {
    "UCoy3dQzEdq1y2zMnT4pdj3Q": 22452,
    "UC0FXfjJhmlEBjXDcBEkoNCg": 189,
@@ -22,7 +22,8 @@
    "UCgq-x7ZhHEDWuXkRK6lBaIw": 10510,
    "UC5TCLWjRRuk8fqDi_yg1qrg": 1000,
    "UC70o5gPX_JhOosmjwoAbKCA": 79201,
-   "UC3Dvbf4eEov7YORy5nEioTA": 225
+   "UC3Dvbf4eEov7YORy5nEioTA": 225,
+   "UCgFyj4ZYwFOhaosUvrYne_w": 454
   }
  },
  "films": [
@@ -125,6 +126,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1040718,
+   "title": "Harom Hara",
+   "year": 2024,
+   "poster": "/f023tEDQ1eOqPMrVO1vjOVj358f.jpg",
+   "imdb": "tt27726727",
+   "videos": [
+    {
+     "id": "vwGu05IK-ig",
+     "channel": "Bhavani HD Movies",
+     "seconds": 9136,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 972322,
    "title": "Yuvasena",
    "year": 2004,
@@ -173,6 +190,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1751358,
+   "title": "Forest Guard",
+   "year": 2026,
+   "poster": "/3zvR631lTyhX7wCp5Jr74HerT1I.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "LtMYEV897L0",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7604,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 1324173,
    "title": "Shivam Bhaje",
    "year": 2024,
@@ -189,6 +222,22 @@
      "id": "ZTuNrE_-Yik",
      "channel": "Mango Indian Films",
      "seconds": 7311,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1226831,
+   "title": "Lingoccha",
+   "year": 2023,
+   "poster": "/kjfAeJoitZawNW2wmoJaceT5Z1P.jpg",
+   "imdb": "tt29606533",
+   "videos": [
+    {
+     "id": "itZ87oq_4aI",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8277,
      "added": "2026-12-08"
     }
    ],
@@ -257,6 +306,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1414404,
+   "title": "Neeli Megha Shyama",
+   "year": 2025,
+   "poster": "/rbZNB3d7srZQIK9WRJf1cwVpeGg.jpg",
+   "imdb": "tt35279278",
+   "videos": [
+    {
+     "id": "8l5Lr6zCv-s",
+     "channel": "Bhavani HD Movies",
+     "seconds": 6889,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 466506,
    "title": "Mugguru Kodukulu",
    "year": 1988,
@@ -267,6 +332,22 @@
      "id": "mnRHIXWpSOI",
      "channel": "Padmalaya Studios",
      "seconds": 9192,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 897842,
+   "title": "Chalo Premiddam",
+   "year": 2021,
+   "poster": "/19eLBh0sGUFJD4NpWtA5Yp7Ltfy.jpg",
+   "imdb": "tt15840188",
+   "videos": [
+    {
+     "id": "hGeHaocwvkg",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8928,
      "added": "2026-12-08"
     }
    ],
@@ -312,6 +393,12 @@
      "channel": "Telugu Filmnagar",
      "seconds": 8177,
      "added": "2026-12-08"
+    },
+    {
+     "id": "O8dc6PvPAQ0",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8248,
+     "added": "2026-12-08"
     }
    ],
    "added": "2026-12-08"
@@ -355,6 +442,12 @@
      "id": "c1odt3RWD_Y",
      "channel": "Mango Indian Films",
      "seconds": 8714,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "k72-yfLzOGI",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8842,
      "added": "2026-12-08"
     }
    ],
@@ -559,6 +652,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1446009,
+   "title": "Jathara",
+   "year": 2024,
+   "poster": "/zJ0RYUDNXzmX3uU9rdTovIR3DVJ.jpg",
+   "imdb": "tt30647536",
+   "videos": [
+    {
+     "id": "TGYUw63xfuI",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7626,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 812067,
    "title": "One Small Word",
    "year": 1997,
@@ -585,6 +694,22 @@
      "id": "ZG2yh5Js6lQ",
      "channel": "Sri Sravanthi Movies",
      "seconds": 10402,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1226342,
+   "title": "Krishna Ghattam",
+   "year": 2023,
+   "poster": "/cgMZKCVMi3h7RGfXl5pvILRwfmY.jpg",
+   "imdb": "tt29058970",
+   "videos": [
+    {
+     "id": "YQrwC0Ywe6U",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8157,
      "added": "2026-12-08"
     }
    ],
@@ -703,6 +828,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 903142,
+   "title": "Thaggedhe Le",
+   "year": 2022,
+   "poster": "/3TQJwWUwwGLDcD5z353PzijEfKv.jpg",
+   "imdb": "tt15654654",
+   "videos": [
+    {
+     "id": "2IMdcoWY3Yk",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7578,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 306965,
    "title": "Operation Duryodhana",
    "year": 2007,
@@ -783,6 +924,22 @@
      "id": "oVsA6B1cweo",
      "channel": "Mango Indian Films",
      "seconds": 9793,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1034246,
+   "title": "Leharaayi",
+   "year": 2022,
+   "poster": "/sHNITvSaHCjS6Y88IzC7kX7MtV0.jpg",
+   "imdb": "tt22077514",
+   "videos": [
+    {
+     "id": "1RfjMwhWMeY",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8365,
      "added": "2026-12-08"
     }
    ],
@@ -963,6 +1120,22 @@
      "id": "PSRROdUmThY",
      "channel": "ETV Cinema",
      "seconds": 11537,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 806096,
+   "title": "Gamanam",
+   "year": 2021,
+   "poster": "/jBsSxJpdgEVF8cukDlPTLBXvG2.jpg",
+   "imdb": "tt13110808",
+   "videos": [
+    {
+     "id": "NNLImu8JUz0",
+     "channel": "Bhavani HD Movies",
+     "seconds": 6854,
      "added": "2026-12-08"
     }
    ],
@@ -2555,6 +2728,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 460456,
+   "title": "Andhhagadu",
+   "year": 2017,
+   "poster": "/wC6s9HxxZUZs4iFvVFd8OcpaMyJ.jpg",
+   "imdb": "tt6954416",
+   "videos": [
+    {
+     "id": "kZ5IWEpVGNI",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7812,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 496698,
    "title": "Hello Brother",
    "year": 1994,
@@ -2617,6 +2806,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 634514,
+   "title": "Vajra Kavachadhara Govinda",
+   "year": 2019,
+   "poster": "/sHWE9Yp4qP33VmeBLSuc3FGFtF2.jpg",
+   "imdb": "tt9561782",
+   "videos": [
+    {
+     "id": "I9Q4_bAJQHY",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8452,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 395075,
    "title": "Ankuram",
    "year": 1993,
@@ -2661,6 +2866,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 544758,
+   "title": "Aatagallu",
+   "year": 2018,
+   "poster": "/u0nqahU0HvnPzmxhhuAhMX1hPqd.jpg",
+   "imdb": "tt8396272",
+   "videos": [
+    {
+     "id": "fk2hd0mRH_Y",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8146,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 851780,
    "title": "Pelli Chesi Choodu",
    "year": 1988,
@@ -2671,6 +2892,22 @@
      "id": "3O2UGY4ZiTc",
      "channel": "ETV Cinema",
      "seconds": 8064,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 586414,
+   "title": "Chakkiligintha",
+   "year": 2014,
+   "poster": "/tLVRlYhC9iTSUs1yohYD9WuEzjw.jpg",
+   "imdb": "tt5908042",
+   "videos": [
+    {
+     "id": "LCvtF0LKvKI",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8587,
      "added": "2026-12-08"
     }
    ],
@@ -2693,6 +2930,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 730961,
+   "title": "Tommy",
+   "year": 2015,
+   "poster": "/8x0tJsZ4cPfQavrv08pLVQR5i0p.jpg",
+   "imdb": "tt10857276",
+   "videos": [
+    {
+     "id": "to0NqTy2kHY",
+     "channel": "Bhavani HD Movies",
+     "seconds": 6328,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 307538,
    "title": "Gorantha Deepam",
    "year": 1978,
@@ -2703,6 +2956,22 @@
      "id": "0YbH-pu1YWE",
      "channel": "ETV Cinema",
      "seconds": 8519,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 525184,
+   "title": "Hyderabad Love Story",
+   "year": 2018,
+   "poster": "/eMZxEGg5TfwDNBUCCh7IRvI2xpD.jpg",
+   "imdb": "tt8108210",
+   "videos": [
+    {
+     "id": "E-JRE4kbbZo",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8434,
      "added": "2026-12-08"
     }
    ],
@@ -2775,6 +3044,22 @@
      "id": "hs-XO7wjfUc",
      "channel": "ETV Cinema",
      "seconds": 9938,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 348123,
+   "title": "Boochamma Boochodu",
+   "year": 2014,
+   "poster": "/v2B9sImpgMN4LZWkxqBYNDdYyzn.jpg",
+   "imdb": "tt4087890",
+   "videos": [
+    {
+     "id": "UwEDUpBPdgc",
+     "channel": "Bhavani HD Movies",
+     "seconds": 6708,
      "added": "2026-12-08"
     }
    ],
@@ -3029,6 +3314,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 530198,
+   "title": "Sammohanam",
+   "year": 2018,
+   "poster": "/9uKASRvD0YckRMtS3y6wAL8tgnr.jpg",
+   "imdb": "tt8043092",
+   "videos": [
+    {
+     "id": "fBSjiV745_k",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8530,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 82782,
    "title": "Subhalagnam",
    "year": 1994,
@@ -3091,6 +3392,38 @@
    "added": "2026-12-08"
   },
   {
+   "id": 683043,
+   "title": "Nene Mukyamantri",
+   "year": 2019,
+   "poster": "/empjbWzkJKFeUs19UUYb1Je6pOS.jpg",
+   "imdb": "tt9768594",
+   "videos": [
+    {
+     "id": "T7XLAPnplKo",
+     "channel": "Bhavani HD Movies",
+     "seconds": 5962,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 551508,
+   "title": "Natakam",
+   "year": 2018,
+   "poster": "/q2RswSWig015YJX7vgikAADxYes.jpg",
+   "imdb": "tt9052864",
+   "videos": [
+    {
+     "id": "10pLBDE_x_Q",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8196,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 117086,
    "title": "Ela Cheppanu",
    "year": 2003,
@@ -3117,6 +3450,28 @@
      "id": "AyhvJ0-j8uo",
      "channel": "Shalimar Telugu & Hindi",
      "seconds": 7792,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 486105,
+   "title": "Dil Deewana",
+   "year": 2014,
+   "poster": null,
+   "imdb": "tt3510102",
+   "videos": [
+    {
+     "id": "RjpInJNjHP4",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7509,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "O49Gvj3MRss",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7518,
      "added": "2026-12-08"
     }
    ],
@@ -3219,6 +3574,38 @@
    "added": "2026-12-08"
   },
   {
+   "id": 226808,
+   "title": "Alias Janaki",
+   "year": 2013,
+   "poster": "/oUAf5ztbAOviQ24ZVXoDvMcENh2.jpg",
+   "imdb": "tt2806926",
+   "videos": [
+    {
+     "id": "s8XJbzMRRWQ",
+     "channel": "Bhavani HD Movies",
+     "seconds": 6119,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 528765,
+   "title": "Raju Gadu",
+   "year": 2018,
+   "poster": "/8xUEvJZWv7mVi3Z6gGPNcvIReVq.jpg",
+   "imdb": "tt7796428",
+   "videos": [
+    {
+     "id": "pySzOoSi4_M",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7521,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 70388,
    "title": "Josh",
    "year": 2009,
@@ -3236,6 +3623,38 @@
      "channel": "Shemaroo Telugu",
      "seconds": 10146,
      "added": "2026-12-07"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 447458,
+   "title": "Dwaraka",
+   "year": 2017,
+   "poster": "/u7XbdjwoyW5uUO0MbkbSSwM8L4b.jpg",
+   "imdb": "tt6025224",
+   "videos": [
+    {
+     "id": "DDWPxs8zTzg",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8242,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 508868,
+   "title": "Kirrak Party",
+   "year": 2018,
+   "poster": "/ApTle0mCfm51zXN6utuKxgtmV8n.jpg",
+   "imdb": "tt7756082",
+   "videos": [
+    {
+     "id": "Yb-xkghx_NI",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8842,
+     "added": "2026-12-08"
     }
    ],
    "added": "2026-12-08"
@@ -3279,6 +3698,76 @@
    "added": "2026-12-08"
   },
   {
+   "id": 502903,
+   "title": "Howrah Bridge",
+   "year": 2018,
+   "poster": "/h3ze3sHH8OfJEOjidMiiGFXtEVZ.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "Ss3G7PsWMmE",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7803,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 430121,
+   "title": "Selfie Raja",
+   "year": 2016,
+   "poster": "/9eYewK6xEkuNvqUnA7lyUi9uyk.jpg",
+   "imdb": "tt5884362",
+   "videos": [
+    {
+     "id": "WDN72QkW5KQ",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7208,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "JXBXiqMZjeA",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7199,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 506026,
+   "title": "Ayyo Rama",
+   "year": 2015,
+   "poster": null,
+   "imdb": "tt30443381",
+   "videos": [
+    {
+     "id": "R1-N0jGq7DI",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8069,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 174877,
+   "title": "Gundello Godari",
+   "year": 2013,
+   "poster": "/8I4aYeoU9Gnc4rAVYfBY9fpb6CG.jpg",
+   "imdb": "tt2327170",
+   "videos": [
+    {
+     "id": "igDkhbz8YlI",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7385,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 689296,
    "title": "Ladies Tailor",
    "year": 1986,
@@ -3295,6 +3784,70 @@
      "id": "UflQpYK3VgI",
      "channel": "Shalimar Telugu & Hindi",
      "seconds": 8208,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 466403,
+   "title": "Asura",
+   "year": 2015,
+   "poster": "/1g2XlKVjau0umSgMPZEpR96tHSr.jpg",
+   "imdb": "tt4786606",
+   "videos": [
+    {
+     "id": "3TAfds1tC34",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7455,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 402099,
+   "title": "Okka Ammayi Thappa",
+   "year": 2016,
+   "poster": "/1X1H1rLaAkXTag2Nau05zMBXOGh.jpg",
+   "imdb": "tt5795324",
+   "videos": [
+    {
+     "id": "yR1OwH_gmiI",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7939,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 588377,
+   "title": "Gatham",
+   "year": 2013,
+   "poster": "/sN4IpLivU2E7f1qExpcg284YWsL.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "QHWRUmi-6XE",
+     "channel": "Bhavani HD Movies",
+     "seconds": 6521,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 413342,
+   "title": "Bhale Manchi Roju",
+   "year": 2015,
+   "poster": "/x2z9LVEMNtyp0qBTgsvycqKeZrT.jpg",
+   "imdb": "tt5290794",
+   "videos": [
+    {
+     "id": "tEUBo4g9ixQ",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7873,
      "added": "2026-12-08"
     }
    ],
@@ -3341,6 +3894,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 412579,
+   "title": "Columbus",
+   "year": 2015,
+   "poster": "/bqwKceAkhKgWeQmaf3zJ9GunxQb.jpg",
+   "imdb": "tt5203734",
+   "videos": [
+    {
+     "id": "OvSQAyKXxEw",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7757,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 1357414,
    "title": "Maa Nanna Superhero",
    "year": 2024,
@@ -3364,6 +3933,38 @@
      "channel": "Shemaroo Telugu",
      "seconds": 7492,
      "added": "2026-12-07"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 468852,
+   "title": "Maa Abbayi",
+   "year": 2017,
+   "poster": "/adLdlG7kayp8HF6Op0nn9BIVMo6.jpg",
+   "imdb": "tt9638298",
+   "videos": [
+    {
+     "id": "wpA6QOmnZjg",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8377,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 446008,
+   "title": "Kittu Unnadu Jagratha",
+   "year": 2017,
+   "poster": "/wDmocktvFOWcE3MNK0SMKhLgY0I.jpg",
+   "imdb": "tt6750796",
+   "videos": [
+    {
+     "id": "SnUZ9rTwiEU",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7968,
+     "added": "2026-12-08"
     }
    ],
    "added": "2026-12-08"
@@ -3397,6 +3998,38 @@
      "id": "7h3Vo_PDb8E",
      "channel": "Mango Videos",
      "seconds": 10307,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 436402,
+   "title": "Trivikraman",
+   "year": 2016,
+   "poster": "/wxcl1vYJyzPbF017GLK96DRZJdN.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "VIyTv6Giqq8",
+     "channel": "Bhavani HD Movies",
+     "seconds": 6465,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 23792,
+   "title": "Kalavaramaye Madilo",
+   "year": 2009,
+   "poster": "/amBX0TtUMMHFkTaTBUpsabkU3BF.jpg",
+   "imdb": "tt1946278",
+   "videos": [
+    {
+     "id": "Rok7AYCiOhM",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8221,
      "added": "2026-12-08"
     }
    ],
@@ -3487,6 +4120,152 @@
    "added": "2026-12-08"
   },
   {
+   "id": 392939,
+   "title": "Eedo Rakam Aado Rakam",
+   "year": 2016,
+   "poster": "/3s3ERIlvhFBICJDk43pnzhX1k6j.jpg",
+   "imdb": "tt5638270",
+   "videos": [
+    {
+     "id": "U2aV2BCw49A",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7607,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 67902,
+   "title": "Aha Naa Pellanta",
+   "year": 2011,
+   "poster": "/qbnK83JmVItFaGwOPxeFTFv7RUB.jpg",
+   "imdb": "tt2071405",
+   "videos": [
+    {
+     "id": "65v0RRykxWY",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7904,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 249772,
+   "title": "1: Nenokkadine",
+   "year": 2014,
+   "poster": "/dYpqpA7BsDHeyAGs9AAEPhZmbck.jpg",
+   "imdb": "tt2375559",
+   "videos": [
+    {
+     "id": "h-BcTt_yu8Y",
+     "channel": "Bhavani HD Movies",
+     "seconds": 10484,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 60807,
+   "title": "Kick",
+   "year": 2009,
+   "poster": "/lei28oUtPXyzGjkf6YKaIlAscAV.jpg",
+   "imdb": "tt1579592",
+   "videos": [
+    {
+     "id": "h9kGfr7QzEE",
+     "channel": "Bhavani HD Movies",
+     "seconds": 9729,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 80925,
+   "title": "Bindaas",
+   "year": 2010,
+   "poster": "/zxVC4D7KM3MhgOfPH79HorJh0yx.jpg",
+   "imdb": "tt1582478",
+   "videos": [
+    {
+     "id": "j8kZpnJ5vZw",
+     "channel": "Volga Video",
+     "seconds": 6238,
+     "added": "2026-12-07"
+    },
+    {
+     "id": "Qti4VAeuqpQ",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8273,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 384420,
+   "title": "Krishna Gaadi Veera Prema Gaadha",
+   "year": 2016,
+   "poster": "/j3KdAebO7X5Y0yoIaYdKbQCGC5d.jpg",
+   "imdb": "tt5457840",
+   "videos": [
+    {
+     "id": "YL_Iit5S2zg",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8373,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 400761,
+   "title": "Jadoogadu",
+   "year": 2015,
+   "poster": "/cJXIqFhXkHazWWwAVN88W00rrfB.jpg",
+   "imdb": "tt4519680",
+   "videos": [
+    {
+     "id": "fEeYOBe5quA",
+     "channel": "Bhavani HD Movies",
+     "seconds": 9262,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 199547,
+   "title": "Ee Rojullo",
+   "year": 2012,
+   "poster": null,
+   "imdb": "tt2391817",
+   "videos": [
+    {
+     "id": "alA3-TLgewo",
+     "channel": "Telugu Filmnagar",
+     "seconds": 7487,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "HZeyddWuj2k",
+     "channel": "Shemaroo Telugu",
+     "seconds": 7798,
+     "added": "2026-12-07"
+    },
+    {
+     "id": "66a4DTlcrYI",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7781,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 409083,
    "title": "Kamalatho Naa Prayanam",
    "year": 2013,
@@ -3504,6 +4283,134 @@
      "channel": "Shemaroo Telugu",
      "seconds": 8390,
      "added": "2026-12-07"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 52522,
+   "title": "Prasthanam",
+   "year": 2010,
+   "poster": "/vn6zHyo4kASQ8mY6PIHBxiBSuS.jpg",
+   "imdb": "tt1603362",
+   "videos": [
+    {
+     "id": "vsEkWR12f8Y",
+     "channel": "Bhavani HD Movies",
+     "seconds": 10876,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 950654,
+   "title": "Posani Gentleman",
+   "year": 2009,
+   "poster": "/8XHojm6fL8fXThPExrneabewfEM.jpg",
+   "imdb": "tt1580002",
+   "videos": [
+    {
+     "id": "S79HRNviPTA",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7215,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 370286,
+   "title": "Mantra 2",
+   "year": 2015,
+   "poster": "/vczDZkCdAEkh4H1swtFeQ0dXE41.jpg",
+   "imdb": "tt4226854",
+   "videos": [
+    {
+     "id": "3XrcpaEUVfA",
+     "channel": "Bhavani HD Movies",
+     "seconds": 6564,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 264306,
+   "title": "Chandamama Kathalu",
+   "year": 2014,
+   "poster": "/jLEC5t7p3TWC23SeAFpmThzQyyH.jpg",
+   "imdb": "tt3496054",
+   "videos": [
+    {
+     "id": "FSKwkCOWUS4",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8167,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 307779,
+   "title": "Okkadine",
+   "year": 2013,
+   "poster": "/vJwiwwqiKeJ1L6LJDmm1xd7zsZR.jpg",
+   "imdb": "tt3401910",
+   "videos": [
+    {
+     "id": "0fKLoOz5IeQ",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7991,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 166460,
+   "title": "Routine Love Story",
+   "year": 2012,
+   "poster": "/8LJBL59O4UIjZpTmOnWlk8cEfmH.jpg",
+   "imdb": "tt2605686",
+   "videos": [
+    {
+     "id": "mCv9M8uexOU",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7464,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 253047,
+   "title": "Paandavulu Paandavulu Thummeda",
+   "year": 2014,
+   "poster": "/nQxRb9HOnVAlqTuBkGcxq8W4sa1.jpg",
+   "imdb": "tt3353850",
+   "videos": [
+    {
+     "id": "rd0P7CKdJ3s",
+     "channel": "Bhavani HD Movies",
+     "seconds": 9225,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 307614,
+   "title": "Rabhasa",
+   "year": 2014,
+   "poster": "/fMiG03i11lQ5E3Q0HWMnuemr59p.jpg",
+   "imdb": "tt3916762",
+   "videos": [
+    {
+     "id": "eOXiv1FG9hs",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8520,
+     "added": "2026-12-08"
     }
    ],
    "added": "2026-12-08"
@@ -3537,6 +4444,38 @@
      "id": "K0nA4N4uY20",
      "channel": "Mango Indian Films",
      "seconds": 10047,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 262561,
+   "title": "Weekend Love",
+   "year": 2014,
+   "poster": "/AlKRKISDKM7PYMLfFakTl4FR33A.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "cKjItXypmMs",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7891,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 331939,
+   "title": "Current Theega",
+   "year": 2014,
+   "poster": "/gEg51jUrZRyEoOWqtx3mVcaACHC.jpg",
+   "imdb": "tt4112334",
+   "videos": [
+    {
+     "id": "IzapBt6edmw",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7527,
      "added": "2026-12-08"
     }
    ],
@@ -5106,28 +6045,6 @@
      "channel": "Telugu Filmnagar",
      "seconds": 6116,
      "added": "2026-12-08"
-    }
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": 199547,
-   "title": "Ee Rojullo",
-   "year": 2012,
-   "poster": null,
-   "imdb": "tt2391817",
-   "videos": [
-    {
-     "id": "alA3-TLgewo",
-     "channel": "Telugu Filmnagar",
-     "seconds": 7487,
-     "added": "2026-12-08"
-    },
-    {
-     "id": "HZeyddWuj2k",
-     "channel": "Shemaroo Telugu",
-     "seconds": 7798,
-     "added": "2026-12-07"
     }
    ],
    "added": "2026-12-08"
@@ -12487,22 +13404,6 @@
    "added": "2026-12-07"
   },
   {
-   "id": 80925,
-   "title": "Bindaas",
-   "year": 2010,
-   "poster": "/zxVC4D7KM3MhgOfPH79HorJh0yx.jpg",
-   "imdb": "tt1582478",
-   "videos": [
-    {
-     "id": "j8kZpnJ5vZw",
-     "channel": "Volga Video",
-     "seconds": 6238,
-     "added": "2026-12-07"
-    }
-   ],
-   "added": "2026-12-07"
-  },
-  {
    "id": 1294414,
    "title": "Kaliyugam Pattanamlo",
    "year": 2024,
@@ -15474,6 +16375,15 @@
    "could_be": [
     "Rakshasudu (2019) tmdb 606224",
     "Rakshasudu (1986) tmdb 279300"
+   ]
+  },
+  {
+   "video": "hmUo85lOZsw",
+   "channel": "Bhavani HD Movies",
+   "title": "Rowdy Full Movie || RGV, Mohan Babu, Manchu Vishnu, Shanvi Srivastava",
+   "could_be": [
+    "Rowdy (2014) tmdb 262487",
+    "Rowdy (1984) tmdb 1444709"
    ]
   }
  ],

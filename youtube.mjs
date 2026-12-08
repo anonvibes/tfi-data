@@ -124,7 +124,7 @@ const rank = new Map();
 for (const ch of channels) {
   const file = `${uploadsDir}/${ch.id}.jsonl`;
   const videos = existsSync(file) ? jsonl(file).map((j) => ({ id: j.id, seconds: Number(j.duration) || 0, title: String(j.title || "") }))
-    .filter((v) => /^[A-Za-z0-9_-]{11}$/.test(v.id)) : [];
+    .filter(function (v) { return /^[A-Za-z0-9_-]{11}$/.test(v.id) && !this.has(v.id) && !!this.add(v.id); }, new Set()) : []; // 2 playlists may share videos
   const before = prev.stats?.listed?.[ch.id] || 0;
   if (!videos.length || videos.length < before * 0.5) { keepLastMonth(ch, `listed ${videos.length} videos (last month ${before}), kept last month's films`); continue; }
   listed[ch.id] = videos.length;

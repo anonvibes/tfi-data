@@ -1,5 +1,5 @@
 {
-  "note": "Official YouTube channels whose full Telugu movies go in the 'Free on YouTube' catalog. Approved by the user 2026-12-07 (all tiers). Only videos matching a Telugu-original TMDB film are used. 2026-12-08: the user dropped 13 tier-2/3 channels (TeluguOne, Ganesh Videos, Mallemala TV, Rose, Bhavani HD, Movie Time Cinema, v9, Telugu Movie Bazaar, Telugu Movie Center, Divya Media, Sri Venkateswara, SAV, iDream). \"playlist\": only that playlist is read (ETV Cinema: its Telugu Full Movies playlist).",
+  "note": "Official YouTube channels whose full Telugu movies go in the 'Free on YouTube' catalog. Approved by the user 2026-12-07 (all tiers). Only videos matching a Telugu-original TMDB film are used. 2026-12-08: the user dropped 13 tier-2/3 channels (TeluguOne, Ganesh Videos, Mallemala TV, Rose, Movie Time Cinema, v9, Telugu Movie Bazaar, Telugu Movie Center, Divya Media, Sri Venkateswara, SAV, iDream). \"playlist\": only that playlist is read (ETV Cinema: its Telugu Full Movies playlist). Bhavani HD Movies came back the same day with only its 2 full-movie playlists (a list of playlists is read together).",
   "channels": [
     {
       "name": "SriBalajiMovies",
@@ -76,6 +76,15 @@
       "id": "UC3Dvbf4eEov7YORy5nEioTA",
       "tier": 2,
       "playlist": "PLCtAoVIgrOPaXVMWI-_4ufGd1wZ3GDJK1"
+    },
+    {
+      "name": "Bhavani HD Movies",
+      "id": "UCgFyj4ZYwFOhaosUvrYne_w",
+      "tier": 3,
+      "playlist": [
+        "PLFBDLoOnasZtH81XFFT_rUha6RqZ0BO-R",
+        "PLFBDLoOnasZuSpdq5JRcs2vd6ICccdDBX"
+      ]
     }
   ]
 }
