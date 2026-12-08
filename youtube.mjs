@@ -67,6 +67,19 @@ const norm = (s) => String(s || "").toLowerCase().normalize("NFKD").replace(/[^a
   .map((w) => w.replace(/th/g, "t").replace(/dh/g, "d").replace(/w/g, "v").replace(/ov/g, "ou").replace(/ee/g, "i").replace(/oo/g, "u")
     .replace(/([a-z])\1+/g, "$1").replace(/(.{3,})u$/, "$1")).join("");
 
+// The year of an actor's first film as cast on TMDB (null when not found), once per name
+const careers = new Map();
+function careerStart(name) {
+  if (!careers.has(name)) careers.set(name, (async () => {
+    const p = (await tmdb("/search/person", { query: name }))?.results?.find((x) => x.known_for_department === "Acting");
+    if (!p) return null;
+    const years = ((await tmdb(`/person/${p.id}/movie_credits`))?.cast || [])
+      .map((c) => Number((c.release_date || "").slice(0, 4))).filter((v) => v > 1900);
+    return years.length ? Math.min(...years) : null;
+  })());
+  return careers.get(name);
+}
+
 // One video -> { tmdb } | { review: [...] } | { no: "why" }; `looked` when TMDB was asked (only those are remembered)
 async function match(video) {
   if (video.seconds < MIN_SECONDS) return { no: "short" };
@@ -92,8 +105,9 @@ async function match(video) {
   // The runtime has to fit (an upload may be trimmed a little, never much longer), and when the video's title names
   // actors ("| Suriya, Anushka |"), one of them has to be in the film's cast: a dubbed film with the same Telugu name
   // as an old Telugu film is not that film.
-  const actors = video.title.split(/\s*(?:\|\||\||｜|\s-\s|–|—)\s*/).slice(1).flatMap((s) => s.split(/\s*,\s*|\s+&\s+/))
-    .filter((a) => !/telugu|movie|video|volga|balaji|full|latest|new|hd|4k/i.test(a)).map(norm).filter((a) => a.length >= 4);
+  const named = video.title.split(/\s*(?:\|\||\||｜|\s-\s|–|—)\s*/).slice(1).flatMap((s) => s.split(/\s*,\s*|\s+&\s+/))
+    .map((a) => a.trim()).filter((a) => a && !/telugu|movie|video|volga|balaji|full|latest|new|hd|4k/i.test(a) && norm(a).length >= 4);
+  const actors = named.map(norm);
   const fits = [];
   for (const m of te.filter((x) => !NOT_THESE.has(x.id)).slice(0, 4)) {
     const d = await tmdb(`/movie/${m.id}`, { append_to_response: "credits" });
@@ -103,7 +117,18 @@ async function match(video) {
     const cast = (d.credits?.cast || []).slice(0, 15).map((c) => norm(c.name)).filter((c) => c.length >= 4);
     const castMatch = actors.filter((a) => cast.some((c) => c.includes(a) || a.includes(c))).length; // how many named actors are in it
     if (actors.length && cast.length && !castMatch) continue;
-    if (m.needCast && !castMatch) continue;
+    // ...except a bare old entry (no cast on TMDB, before 1985): many old Telugu films are only that ("Bhale Rangadu" 1969,
+    // English, US, no cast, no runtime), and an English film with the exact Telugu title of such an old film is unlikely.
+    const y = Number((d.release_date || "").slice(0, 4));
+    if (m.needCast && !castMatch && !(!cast.length && y && y < 1985)) continue;
+    // A film with no cast on TMDB can't be checked by cast, so by era: no actor the video names may have started acting
+    // more than 2 years after the film ("Preminchi Choodu | Rajendra Prasad" is not the 1965 film), and for a bare entry
+    // at least one of them has to have been acting by then ("Iddaru Ammayilu | Chandini" is not the 1972 film).
+    if (!cast.length && y && named.length) {
+      const starts = (await Promise.all(named.slice(0, 4).map(careerStart))).filter(Boolean);
+      if (starts.some((s) => s > y + 2)) continue;
+      if (m.needCast && !starts.some((s) => s <= y + 1)) continue;
+    }
     fits.push({ id: d.id, title: d.title, year: Number((d.release_date || "").slice(0, 4)) || null, poster: d.poster_path || null,
       imdb: /^tt\d+$/.test(d.imdb_id || "") ? d.imdb_id : null, castMatch });
   }
