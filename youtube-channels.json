@@ -1,33 +1,81 @@
 {
-  "note": "Official YouTube channels whose full Telugu movies go in the 'Free on YouTube' catalog. Approved by the user 2026-12-07 (all tiers). Only videos matching a Telugu-original TMDB film are used.",
+  "note": "Official YouTube channels whose full Telugu movies go in the 'Free on YouTube' catalog. Approved by the user 2026-12-07 (all tiers). Only videos matching a Telugu-original TMDB film are used. 2026-12-08: the user dropped 13 tier-2/3 channels (TeluguOne, Ganesh Videos, Mallemala TV, Rose, Bhavani HD, Movie Time Cinema, v9, Telugu Movie Bazaar, Telugu Movie Center, Divya Media, Sri Venkateswara, SAV, iDream). \"playlist\": only that playlist is read (ETV Cinema: its Telugu Full Movies playlist).",
   "channels": [
-    { "name": "SriBalajiMovies", "id": "UCoy3dQzEdq1y2zMnT4pdj3Q", "tier": 1 },
-    { "name": "Sri Balaji Full Movies", "id": "UC0FXfjJhmlEBjXDcBEkoNCg", "tier": 1 },
-    { "name": "Volga Video", "id": "UCIeNlITYK46VkR7yIuTL8GQ", "tier": 1 },
-    { "name": "Suresh Productions", "id": "UCU0PnZqMDQ0uvwacGzCX3NA", "tier": 1 },
-    { "name": "Shemaroo Telugu", "id": "UCUKw8_dn_bmxdfdFlv0Xnhw", "tier": 1 },
-    { "name": "Annapurna Studios", "id": "UCKA8af7IMMItFjqrYO9KgfQ", "tier": 1 },
-    { "name": "Telugu Filmnagar", "id": "UCintIUOJEktQBfhEI9XXpuw", "tier": 1 },
-    { "name": "Aditya Cinemalu", "id": "UC5LRI8bTY8_CUY9jJWac0fQ", "tier": 1 },
-    { "name": "Ultra Telugu", "id": "UC1rmLydHSWq-Bh2_3RIINHw", "tier": 1 },
-    { "name": "Sri Sravanthi Movies", "id": "UCFac7Oc-34UvLTDkcKtKMxA", "tier": 1 },
-    { "name": "Padmalaya Studios", "id": "UC1T9aw-GtgKNTPamVnC0mkw", "tier": 1 },
-    { "name": "Mango Videos", "id": "UCgq-x7ZhHEDWuXkRK6lBaIw", "tier": 2 },
-    { "name": "Mango Indian Films", "id": "UC5TCLWjRRuk8fqDi_yg1qrg", "tier": 2 },
-    { "name": "Shalimar Telugu & Hindi", "id": "UC70o5gPX_JhOosmjwoAbKCA", "tier": 2 },
-    { "name": "TeluguOne", "id": "UCXjhJbviBl0M4JAC3cxDXqA", "tier": 2 },
-    { "name": "Ganesh Videos", "id": "UCSKW26A9Ak3_UAmApyD1N2g", "tier": 2 },
-    { "name": "ETV Cinema", "id": "UC3Dvbf4eEov7YORy5nEioTA", "tier": 2 },
-    { "name": "Mallemala TV", "id": "UCULLmfWqhMOeiWEV6hkMSCg", "tier": 2 },
-    { "name": "Rose Telugu Movies", "id": "UCuH-bjtHaPUdJ9qqYGfssTQ", "tier": 3 },
-    { "name": "Bhavani HD Movies", "id": "UCgFyj4ZYwFOhaosUvrYne_w", "tier": 3 },
-    { "name": "Movie Time Cinema", "id": "UCquZY3GHBO9tyuVXaDfQErw", "tier": 3 },
-    { "name": "v9 Videos", "id": "UCTcm_nSNQDjBJHPuauH5DzQ", "tier": 3 },
-    { "name": "Telugu Movie Bazaar", "id": "UC6hJnPebqxBOvSYmRsQG56w", "tier": 3 },
-    { "name": "Telugu Movie Center", "id": "UChqvA7JrBL8TSEwNtK8XU-Q", "tier": 3 },
-    { "name": "Divya Media", "id": "UCb2Li6MyeDqX44_nT66qg-Q", "tier": 3 },
-    { "name": "Sri Venkateswara Movies", "id": "UCC0EDDTQ5D7yIrnHrKTK7_Q", "tier": 3 },
-    { "name": "SAV Entertainments", "id": "UCHWUqNsZF6YbmEeLfXCtxNg", "tier": 3 },
-    { "name": "iDream Telugu", "id": "UCkviUuHNw6PbBTCLn4AfjvA", "tier": 3 }
+    {
+      "name": "SriBalajiMovies",
+      "id": "UCoy3dQzEdq1y2zMnT4pdj3Q",
+      "tier": 1
+    },
+    {
+      "name": "Sri Balaji Full Movies",
+      "id": "UC0FXfjJhmlEBjXDcBEkoNCg",
+      "tier": 1
+    },
+    {
+      "name": "Volga Video",
+      "id": "UCIeNlITYK46VkR7yIuTL8GQ",
+      "tier": 1
+    },
+    {
+      "name": "Suresh Productions",
+      "id": "UCU0PnZqMDQ0uvwacGzCX3NA",
+      "tier": 1
+    },
+    {
+      "name": "Shemaroo Telugu",
+      "id": "UCUKw8_dn_bmxdfdFlv0Xnhw",
+      "tier": 1
+    },
+    {
+      "name": "Annapurna Studios",
+      "id": "UCKA8af7IMMItFjqrYO9KgfQ",
+      "tier": 1
+    },
+    {
+      "name": "Telugu Filmnagar",
+      "id": "UCintIUOJEktQBfhEI9XXpuw",
+      "tier": 1
+    },
+    {
+      "name": "Aditya Cinemalu",
+      "id": "UC5LRI8bTY8_CUY9jJWac0fQ",
+      "tier": 1
+    },
+    {
+      "name": "Ultra Telugu",
+      "id": "UC1rmLydHSWq-Bh2_3RIINHw",
+      "tier": 1
+    },
+    {
+      "name": "Sri Sravanthi Movies",
+      "id": "UCFac7Oc-34UvLTDkcKtKMxA",
+      "tier": 1
+    },
+    {
+      "name": "Padmalaya Studios",
+      "id": "UC1T9aw-GtgKNTPamVnC0mkw",
+      "tier": 1
+    },
+    {
+      "name": "Mango Videos",
+      "id": "UCgq-x7ZhHEDWuXkRK6lBaIw",
+      "tier": 2
+    },
+    {
+      "name": "Mango Indian Films",
+      "id": "UC5TCLWjRRuk8fqDi_yg1qrg",
+      "tier": 2
+    },
+    {
+      "name": "Shalimar Telugu & Hindi",
+      "id": "UC70o5gPX_JhOosmjwoAbKCA",
+      "tier": 2
+    },
+    {
+      "name": "ETV Cinema",
+      "id": "UC3Dvbf4eEov7YORy5nEioTA",
+      "tier": 2,
+      "playlist": "PLCtAoVIgrOPaXVMWI-_4ufGd1wZ3GDJK1"
+    }
   ]
 }

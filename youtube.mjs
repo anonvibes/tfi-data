@@ -118,6 +118,9 @@ const keepLastMonth = (ch, why) => {
     films.set(f.id, film);
   }
 };
+// A channel lists its newest upload first, and yt-dlp gives no upload dates: a film found on the same day as others
+// is placed by how near the top of its channel it is (so a first run is not A-Z).
+const rank = new Map();
 for (const ch of channels) {
   const file = `${uploadsDir}/${ch.id}.jsonl`;
   const videos = existsSync(file) ? jsonl(file).map((j) => ({ id: j.id, seconds: Number(j.duration) || 0, title: String(j.title || "") }))
@@ -127,7 +130,7 @@ for (const ch of channels) {
   listed[ch.id] = videos.length;
   stats.channels++;
   stats.videos += videos.length;
-  for (const v of videos) {
+  for (const [i, v] of videos.entries()) {
     if (v.seconds >= MIN_SECONDS) stats.full_length++;
     let m = seen[v.id];
     if (!m) {
@@ -141,6 +144,7 @@ for (const ch of channels) {
     if (!added.has(v.id)) added.set(v.id, today);
     if (!f.videos.some((x) => x.id === v.id)) f.videos.push({ id: v.id, channel: ch.name, seconds: v.seconds, added: added.get(v.id) });
     films.set(m.tmdb.id, f);
+    rank.set(m.tmdb.id, Math.min(rank.get(m.tmdb.id) ?? Infinity, i));
   }
 }
 
@@ -149,7 +153,7 @@ const tierOf = Object.fromEntries(channels.map((c) => [c.name, c.tier]));
 const list = [...films.values()]
   .map((f) => ({ ...f, videos: f.videos.sort((a, b) => tierOf[a.channel] - tierOf[b.channel] || b.added.localeCompare(a.added)) }))
   .map((f) => ({ ...f, added: f.videos.map((v) => v.added).sort().pop() }))
-  .sort((a, b) => b.added.localeCompare(a.added) || a.title.localeCompare(b.title));
+  .sort((a, b) => b.added.localeCompare(a.added) || (rank.get(a.id) ?? Infinity) - (rank.get(b.id) ?? Infinity) || a.title.localeCompare(b.title));
 
 // Channels to suggest: not approved, with 3 or more full-length uploads in the search for Telugu full movies.
 let suggested = [];
