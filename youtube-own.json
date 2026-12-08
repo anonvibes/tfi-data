@@ -1,0 +1,1423 @@
+{
+ "note": "Films the addon gives its own page (id tfiyt:<slug>) because TMDB doesn't have them: old Telugu classics from sources the user chose (Divya Media). Checked by hand 2026-12-08: title, year (Wikidata or known; null when unsure), cast from the video title. Possible dubs left out.",
+ "films": [
+  {
+   "slug": "kutumba-gauravam-1957",
+   "title": "Kutumba Gauravam",
+   "year": 1957,
+   "cast": [
+    "N. T. Rama Rao",
+    "Savitri"
+   ],
+   "videos": [
+    {
+     "id": "Edw6Cba7Hb4",
+     "channel": "Divya Media",
+     "seconds": 7787
+    }
+   ]
+  },
+  {
+   "slug": "vimala-1960",
+   "title": "Vimala",
+   "year": 1960,
+   "cast": [
+    "N. T. Rama Rao",
+    "Savitri",
+    "Gummadi",
+    "Relangi"
+   ],
+   "videos": [
+    {
+     "id": "0QJkpTSNkQY",
+     "channel": "Divya Media",
+     "seconds": 7728
+    }
+   ]
+  },
+  {
+   "slug": "taxi-ramudu-1961",
+   "title": "Taxi Ramudu",
+   "year": 1961,
+   "cast": [
+    "N. T. Rama Rao",
+    "Devika",
+    "Jaggaiah"
+   ],
+   "videos": [
+    {
+     "id": "nrZGnExcGng",
+     "channel": "Divya Media",
+     "seconds": 9195
+    }
+   ]
+  },
+  {
+   "slug": "ammayi-pelli-1974",
+   "title": "Ammayi Pelli",
+   "year": 1974,
+   "cast": [
+    "N. T. Rama Rao",
+    "Bhanumathi",
+    "Gummadi"
+   ],
+   "videos": [
+    {
+     "id": "9wt35raPx6Y",
+     "channel": "Divya Media",
+     "seconds": 8055
+    }
+   ]
+  },
+  {
+   "slug": "prameelarjuneeyam-1965",
+   "title": "Prameelarjuneeyam",
+   "year": 1965,
+   "cast": [
+    "N. T. Rama Rao",
+    "Saroja Devi",
+    "Kantha Rao"
+   ],
+   "videos": [
+    {
+     "id": "MSLv1n8M8aU",
+     "channel": "Divya Media",
+     "seconds": 9736
+    }
+   ]
+  },
+  {
+   "slug": "shri-krishna-vijayam-1971",
+   "title": "Shri Krishna Vijayam",
+   "year": 1971,
+   "cast": [
+    "N. T. Rama Rao",
+    "Kantha Rao",
+    "Jayalalitha",
+    "S. V. Ranga Rao"
+   ],
+   "videos": [
+    {
+     "id": "xiDJQGFMieM",
+     "channel": "Divya Media",
+     "seconds": 7602
+    }
+   ]
+  },
+  {
+   "slug": "uma-chandi-gowri-sankarula-katha-1968",
+   "title": "Uma Chandi Gowri Sankarula Katha",
+   "year": 1968,
+   "cast": [
+    "N. T. Rama Rao",
+    "Saroja Devi",
+    "Relangi",
+    "Ramana Reddy"
+   ],
+   "videos": [
+    {
+     "id": "d0_IYIFogAg",
+     "channel": "Divya Media",
+     "seconds": 9977
+    }
+   ]
+  },
+  {
+   "slug": "adrushta-jatakudu-1971",
+   "title": "Adrushta Jatakudu",
+   "year": 1971,
+   "cast": [
+    "N. T. Rama Rao",
+    "Vanisri"
+   ],
+   "videos": [
+    {
+     "id": "WxY-g9HsnrM",
+     "channel": "Divya Media",
+     "seconds": 8238
+    }
+   ]
+  },
+  {
+   "slug": "raju-peda-1954",
+   "title": "Raju Peda",
+   "year": 1954,
+   "cast": [
+    "N. T. Rama Rao",
+    "S. V. Ranga Rao",
+    "Relangi"
+   ],
+   "videos": [
+    {
+     "id": "Pn2G0b-6S3I",
+     "channel": "Divya Media",
+     "seconds": 8462
+    }
+   ]
+  },
+  {
+   "slug": "nindu-dampathulu-1971",
+   "title": "Nindu Dampathulu",
+   "year": 1971,
+   "cast": [
+    "N. T. Rama Rao",
+    "Savitri",
+    "Vijaya Nirmala"
+   ],
+   "videos": [
+    {
+     "id": "QevY8aDfbas",
+     "channel": "Divya Media",
+     "seconds": 11367
+    }
+   ]
+  },
+  {
+   "slug": "nene-monaganni-1968",
+   "title": "Nene Monaganni",
+   "year": 1968,
+   "cast": [
+    "N. T. Rama Rao",
+    "Geetanjali",
+    "Raja Babu"
+   ],
+   "videos": [
+    {
+     "id": "EvPG3kJCoE8",
+     "channel": "Divya Media",
+     "seconds": 9881
+    }
+   ]
+  },
+  {
+   "slug": "anna-thammudu-1958",
+   "title": "Anna Thammudu",
+   "year": 1958,
+   "cast": [
+    "N. T. Rama Rao",
+    "Jaggaiah",
+    "Relangi",
+    "Raja Sulochana"
+   ],
+   "videos": [
+    {
+     "id": "0RXM8v4ETlw",
+     "channel": "Divya Media",
+     "seconds": 8525
+    }
+   ]
+  },
+  {
+   "slug": "manchi-manasuku-manchi-rojulu-1958",
+   "title": "Manchi Manasuku Manchi Rojulu",
+   "year": 1958,
+   "cast": [
+    "N. T. Rama Rao",
+    "Rajasulochana",
+    "Girija"
+   ],
+   "videos": [
+    {
+     "id": "MuFBJI63NEQ",
+     "channel": "Divya Media",
+     "seconds": 10130
+    }
+   ]
+  },
+  {
+   "slug": "nindu-hrudayalu-1969",
+   "title": "Nindu Hrudayalu",
+   "year": 1969,
+   "cast": [
+    "N. T. Rama Rao",
+    "Sobhan Babu",
+    "Vanisri"
+   ],
+   "videos": [
+    {
+     "id": "-PgGAAk3q3w",
+     "channel": "Divya Media",
+     "seconds": 11022
+    }
+   ]
+  },
+  {
+   "slug": "nindu-manasulu-1967",
+   "title": "Nindu Manasulu",
+   "year": 1967,
+   "cast": [
+    "N. T. Rama Rao",
+    "Devika",
+    "Vanisri",
+    "Vijayalakshmi"
+   ],
+   "videos": [
+    {
+     "id": "bnvpbopVYQQ",
+     "channel": "Divya Media",
+     "seconds": 9681
+    }
+   ]
+  },
+  {
+   "slug": "kalisochina-adrustam-1968",
+   "title": "Kalisochina Adrustam",
+   "year": 1968,
+   "cast": [
+    "N. T. Rama Rao",
+    "Kanchana"
+   ],
+   "videos": [
+    {
+     "id": "Naliy-pivK4",
+     "channel": "Divya Media",
+     "seconds": 10244
+    }
+   ]
+  },
+  {
+   "slug": "dabbuku-lokam-dasoham-1973",
+   "title": "Dabbuku Lokam Dasoham",
+   "year": 1973,
+   "cast": [
+    "N. T. Rama Rao",
+    "Jamuna",
+    "S. V. Ranga Rao"
+   ],
+   "videos": [
+    {
+     "id": "SGpDQWrYgWQ",
+     "channel": "Divya Media",
+     "seconds": 10322
+    }
+   ]
+  },
+  {
+   "slug": "rechukka-pagati-chukka-1959",
+   "title": "Rechukka Pagati Chukka",
+   "year": 1959,
+   "cast": [
+    "N. T. Rama Rao",
+    "Janaki",
+    "S. V. Ranga Rao",
+    "Relangi",
+    "Girija"
+   ],
+   "videos": [
+    {
+     "id": "7IaCl3Zop-Y",
+     "channel": "Divya Media",
+     "seconds": 9864
+    }
+   ]
+  },
+  {
+   "slug": "cid-1965",
+   "title": "CID",
+   "year": 1965,
+   "cast": [
+    "N. T. Rama Rao",
+    "Jamuna",
+    "Gummadi",
+    "Rajanala",
+    "Mikkilineni"
+   ],
+   "videos": [
+    {
+     "id": "fyUTdzpyLLw",
+     "channel": "Divya Media",
+     "seconds": 9624
+    }
+   ]
+  },
+  {
+   "slug": "chandra-haram-1954",
+   "title": "Chandra Haram",
+   "year": 1954,
+   "cast": [
+    "N. T. Rama Rao",
+    "Savitri",
+    "Sriranjani",
+    "S. V. Ranga Rao"
+   ],
+   "videos": [
+    {
+     "id": "3ioXN-YsWEM",
+     "channel": "Divya Media",
+     "seconds": 8064
+    }
+   ]
+  },
+  {
+   "slug": "maa-inti-velugu",
+   "title": "Maa Inti Velugu",
+   "year": null,
+   "cast": [
+    "Krishna",
+    "Anjali Devi",
+    "Chandrakala"
+   ],
+   "videos": [
+    {
+     "id": "H2wseHwGaW8",
+     "channel": "Divya Media",
+     "seconds": 8645
+    }
+   ]
+  },
+  {
+   "slug": "chitikela-pandiri",
+   "title": "Chitikela Pandiri",
+   "year": null,
+   "cast": [
+    "Chandra Mohan",
+    "Prabha",
+    "Naresh"
+   ],
+   "videos": [
+    {
+     "id": "HRYiazN8VXU",
+     "channel": "Divya Media",
+     "seconds": 6775
+    }
+   ]
+  },
+  {
+   "slug": "o-seetha-katha-1974",
+   "title": "O Seetha Katha",
+   "year": 1974,
+   "cast": [
+    "Chandra Mohan",
+    "Roja Ramani",
+    "Kanta Rao"
+   ],
+   "videos": [
+    {
+     "id": "LHPtcqRpiqQ",
+     "channel": "Divya Media",
+     "seconds": 9052
+    }
+   ]
+  },
+  {
+   "slug": "aayudham",
+   "title": "Aayudham",
+   "year": null,
+   "cast": [
+    "Krishna",
+    "Ramesh Babu",
+    "Radha",
+    "Vani Vishwanath"
+   ],
+   "videos": [
+    {
+     "id": "r7_x4jSHmvQ",
+     "channel": "Divya Media",
+     "seconds": 7743
+    }
+   ]
+  },
+  {
+   "slug": "ganga-manga-1973",
+   "title": "Ganga Manga",
+   "year": 1973,
+   "cast": [
+    "Krishna",
+    "Sobhan Babu",
+    "Vanisri"
+   ],
+   "videos": [
+    {
+     "id": "XQoCGFhGdhQ",
+     "channel": "Divya Media",
+     "seconds": 8217
+    }
+   ]
+  },
+  {
+   "slug": "samajamlo-sthree",
+   "title": "Samajamlo Sthree",
+   "year": null,
+   "cast": [
+    "Suman",
+    "Vijayashanti",
+    "Bhanu Chander"
+   ],
+   "videos": [
+    {
+     "id": "-Pm3Rl7KWzY",
+     "channel": "Divya Media",
+     "seconds": 7822
+    }
+   ]
+  },
+  {
+   "slug": "sri-rama-katha-1969",
+   "title": "Sri Rama Katha",
+   "year": 1969,
+   "cast": [
+    "Padmanabham",
+    "Jayalalitha",
+    "Anjali Devi",
+    "Gummadi"
+   ],
+   "videos": [
+    {
+     "id": "61oCPrTSAhk",
+     "channel": "Divya Media",
+     "seconds": 8291
+    }
+   ]
+  },
+  {
+   "slug": "seeta-geeta-daatithe",
+   "title": "Seeta Geeta Daatithe",
+   "year": null,
+   "cast": [
+    "Sridhar",
+    "Chakrapani",
+    "Ravikondala Rao"
+   ],
+   "videos": [
+    {
+     "id": "Pad4Tr_SWCw",
+     "channel": "Divya Media",
+     "seconds": 7069
+    }
+   ]
+  },
+  {
+   "slug": "sri-saila-bramarambika-kataksham",
+   "title": "Sri Saila Bramarambika Kataksham",
+   "year": null,
+   "cast": [
+    "K.R Vijaya",
+    "Narasimha Raju"
+   ],
+   "videos": [
+    {
+     "id": "-XBpoZ6gMcs",
+     "channel": "Divya Media",
+     "seconds": 7682
+    }
+   ]
+  },
+  {
+   "slug": "pagabattina-paduchu-1971",
+   "title": "Pagabattina Paduchu",
+   "year": 1971,
+   "cast": [
+    "Anjali Devi",
+    "Sharada",
+    "Gummadi"
+   ],
+   "videos": [
+    {
+     "id": "ZqohvXWehG8",
+     "channel": "Divya Media",
+     "seconds": 8780
+    }
+   ]
+  },
+  {
+   "slug": "dharma-patni",
+   "title": "Dharma Patni",
+   "year": null,
+   "cast": [
+    "Jaggayya",
+    "Devika",
+    "Manjula"
+   ],
+   "videos": [
+    {
+     "id": "n-x8jnOLgw0",
+     "channel": "Divya Media",
+     "seconds": 9343
+    }
+   ]
+  },
+  {
+   "slug": "paduka-pattabhishekam",
+   "title": "Paduka Pattabhishekam",
+   "year": null,
+   "cast": [
+    "Kanta Rao",
+    "Krishna Kumari"
+   ],
+   "videos": [
+    {
+     "id": "lUV6MmYGhho",
+     "channel": "Divya Media",
+     "seconds": 7992
+    }
+   ]
+  },
+  {
+   "slug": "marapurani-talli",
+   "title": "Marapurani Talli",
+   "year": null,
+   "cast": [
+    "Krishna",
+    "Vanisri"
+   ],
+   "videos": [
+    {
+     "id": "QcCVx-CI4SM",
+     "channel": "Divya Media",
+     "seconds": 8618
+    }
+   ]
+  },
+  {
+   "slug": "gammathu-gudacharulu-1978",
+   "title": "Gammathu Gudacharulu",
+   "year": 1978,
+   "cast": [
+    "Satyanarayana",
+    "Mohan Babu",
+    "Raja Babu"
+   ],
+   "videos": [
+    {
+     "id": "Ut3YBzjQx5U",
+     "channel": "Divya Media",
+     "seconds": 7962
+    }
+   ]
+  },
+  {
+   "slug": "badai-basavayya",
+   "title": "Badai Basavayya",
+   "year": null,
+   "cast": [
+    "Chandra Mohan",
+    "Kavitha",
+    "Jayamalini",
+    "Chakravarthy"
+   ],
+   "videos": [
+    {
+     "id": "-OdUXy8sSG4",
+     "channel": "Divya Media",
+     "seconds": 7064
+    }
+   ]
+  },
+  {
+   "slug": "akhandudu-1970",
+   "title": "Akhandudu",
+   "year": 1970,
+   "cast": [
+    "Krishna",
+    "Bharathi",
+    "Raja Babu"
+   ],
+   "videos": [
+    {
+     "id": "IbsX2c5WNWc",
+     "channel": "Divya Media",
+     "seconds": 8801
+    }
+   ]
+  },
+  {
+   "slug": "saptha-swaralu-1969",
+   "title": "Saptha Swaralu",
+   "year": 1969,
+   "cast": [
+    "Kanta Rao",
+    "Vijayalalitha",
+    "Vijayanirmala"
+   ],
+   "videos": [
+    {
+     "id": "dbr0MtkNhpM",
+     "channel": "Divya Media",
+     "seconds": 9372
+    }
+   ]
+  },
+  {
+   "slug": "natakala-rayudu-1969",
+   "title": "Natakala Rayudu",
+   "year": 1969,
+   "cast": [
+    "Nagabhushanam",
+    "Kanchana",
+    "Satya Narayana"
+   ],
+   "videos": [
+    {
+     "id": "072dQ2qbn6E",
+     "channel": "Divya Media",
+     "seconds": 9183
+    }
+   ]
+  },
+  {
+   "slug": "edureetha-1963",
+   "title": "Edureetha",
+   "year": 1963,
+   "cast": [
+    "Kantha Rao",
+    "Krishna Kumari",
+    "Relangi"
+   ],
+   "videos": [
+    {
+     "id": "Pa9EYRr97Bo",
+     "channel": "Divya Media",
+     "seconds": 8632
+    }
+   ]
+  },
+  {
+   "slug": "devuni-gelichina-manavudu-1967",
+   "title": "Devuni Gelichina Manavudu",
+   "year": 1967,
+   "cast": [
+    "Kanta Rao",
+    "Vijayalalitha",
+    "Vanisri",
+    "Rajanala"
+   ],
+   "videos": [
+    {
+     "id": "WP6-M91N5BU",
+     "channel": "Divya Media",
+     "seconds": 5995
+    }
+   ]
+  },
+  {
+   "slug": "athagaru-kotha-kodalu-1968",
+   "title": "Athagaru Kotha Kodalu",
+   "year": 1968,
+   "cast": [
+    "Krishna",
+    "Vijaya Nirmala",
+    "Suryakantham"
+   ],
+   "videos": [
+    {
+     "id": "GVw02jswzt4",
+     "channel": "Divya Media",
+     "seconds": 9153
+    }
+   ]
+  },
+  {
+   "slug": "sri-vasavi-kanyaka-parameswari-mahathyam",
+   "title": "Sri Vasavi Kanyaka Parameswari Mahathyam",
+   "year": null,
+   "cast": [
+    "Narasimha Raju",
+    "Jayamalini"
+   ],
+   "videos": [
+    {
+     "id": "IBmgBDhwQ2A",
+     "channel": "Divya Media",
+     "seconds": 8281
+    }
+   ]
+  },
+  {
+   "slug": "devi-lalithamba",
+   "title": "Devi Lalithamba",
+   "year": null,
+   "cast": [
+    "K.R. Vijaya",
+    "Allu Ramalingaiah",
+    "Mukkamala"
+   ],
+   "videos": [
+    {
+     "id": "UvUzHmFBaMM",
+     "channel": "Divya Media",
+     "seconds": 7824
+    }
+   ]
+  },
+  {
+   "slug": "bhakta-dhruva-markandeya-1982",
+   "title": "Bhakta Dhruva Markandeya",
+   "year": 1982,
+   "cast": [
+    "Shobana",
+    "Vamsi Krishna"
+   ],
+   "videos": [
+    {
+     "id": "HkQve0Dg7FQ",
+     "channel": "Divya Media",
+     "seconds": 6253
+    }
+   ]
+  },
+  {
+   "slug": "maa-manchi-akkayya-1970",
+   "title": "Maa Manchi Akkayya",
+   "year": 1970,
+   "cast": [
+    "Krishna",
+    "Sobhan Babu",
+    "KR Vijaya",
+    "Rajasri"
+   ],
+   "videos": [
+    {
+     "id": "yGPN5DyC6YE",
+     "channel": "Divya Media",
+     "seconds": 8365
+    }
+   ]
+  },
+  {
+   "slug": "bhaagya-devatha-1959",
+   "title": "Bhaagya Devatha",
+   "year": 1959,
+   "cast": [
+    "Savitri",
+    "Jaggayya",
+    "Gemini Ganesan"
+   ],
+   "videos": [
+    {
+     "id": "kSJ_wuc9xFY",
+     "channel": "Divya Media",
+     "seconds": 9004
+    }
+   ]
+  },
+  {
+   "slug": "nenante-nene-1968",
+   "title": "Nenante Nene",
+   "year": 1968,
+   "cast": [
+    "Krishnam Raju",
+    "Krishna",
+    "Kanchana"
+   ],
+   "videos": [
+    {
+     "id": "-o2dTbMZnsY",
+     "channel": "Divya Media",
+     "seconds": 9569
+    }
+   ]
+  },
+  {
+   "slug": "gandara-gandadu-1969",
+   "title": "Gandara Gandadu",
+   "year": 1969,
+   "cast": [
+    "Kantha Rao",
+    "Rajanal",
+    "Anitha",
+    "Vijayalalitha"
+   ],
+   "videos": [
+    {
+     "id": "kIoUWQ1FMHw",
+     "channel": "Divya Media",
+     "seconds": 7778
+    }
+   ]
+  },
+  {
+   "slug": "kadali-vachina-kanaka-durga-1982",
+   "title": "Kadali Vachina Kanaka Durga",
+   "year": 1982,
+   "cast": [
+    "Kavitha",
+    "Prasad Babu"
+   ],
+   "videos": [
+    {
+     "id": "mF-LW6MK-Ko",
+     "channel": "Divya Media",
+     "seconds": 7364
+    }
+   ]
+  },
+  {
+   "slug": "sahasra-siracheda-apoorva-chinthamani-1960",
+   "title": "Sahasra Siracheda Apoorva Chinthamani",
+   "year": 1960,
+   "cast": [
+    "Kanta Rao",
+    "Devika",
+    "Rajanala"
+   ],
+   "videos": [
+    {
+     "id": "39k2_OkXa-0",
+     "channel": "Divya Media",
+     "seconds": 8242
+    }
+   ]
+  },
+  {
+   "slug": "panthalu-pattimpulu-1968",
+   "title": "Panthalu Pattimpulu",
+   "year": 1968,
+   "cast": [
+    "Sobhan Babu",
+    "Vanisri",
+    "Gummadi"
+   ],
+   "videos": [
+    {
+     "id": "lRZg1OgnrEE",
+     "channel": "Divya Media",
+     "seconds": 8822
+    }
+   ]
+  },
+  {
+   "slug": "monagallaku-monagadu-1966",
+   "title": "Monagallaku Monagadu",
+   "year": 1966,
+   "cast": [
+    "S. V. Ranga Rao",
+    "Krishna Kumari",
+    "Haranath",
+    "Chalam"
+   ],
+   "videos": [
+    {
+     "id": "ZmEc4akehrs",
+     "channel": "Divya Media",
+     "seconds": 8560
+    }
+   ]
+  },
+  {
+   "slug": "kathula-rathaiah-1972",
+   "title": "Kathula Rathaiah",
+   "year": 1972,
+   "cast": [
+    "Krishna",
+    "S. V. Ranga Rao",
+    "Vijaya Nirmala"
+   ],
+   "videos": [
+    {
+     "id": "QWUoy-t1Xxo",
+     "channel": "Divya Media",
+     "seconds": 6458
+    }
+   ]
+  },
+  {
+   "slug": "rojulu-marayi-1955",
+   "title": "Rojulu Marayi",
+   "year": 1955,
+   "cast": [
+    "Akkineni Nageswara Rao",
+    "Waheeda Rehman",
+    "Sowcar Janaki"
+   ],
+   "videos": [
+    {
+     "id": "F2DvVdlGgI0",
+     "channel": "Divya Media",
+     "seconds": 7997
+    }
+   ]
+  },
+  {
+   "slug": "bhulokamlo-yamalokam-1966",
+   "title": "Bhulokamlo Yamalokam",
+   "year": 1966,
+   "cast": [
+    "Rajashri",
+    "Kantha Rao"
+   ],
+   "videos": [
+    {
+     "id": "4DK4M07_YFo",
+     "channel": "Divya Media",
+     "seconds": 7476
+    }
+   ]
+  },
+  {
+   "slug": "manasu-mangalyam-1971",
+   "title": "Manasu Mangalyam",
+   "year": 1971,
+   "cast": [
+    "Akkineni Nageswara Rao",
+    "Jamuna",
+    "Anjali Devi"
+   ],
+   "videos": [
+    {
+     "id": "0hDh0gmTo9E",
+     "channel": "Divya Media",
+     "seconds": 8620
+    }
+   ]
+  },
+  {
+   "slug": "shanti-nivasam-1960",
+   "title": "Shanti Nivasam",
+   "year": 1960,
+   "cast": [
+    "Akkineni Nageswara Rao",
+    "Rajasulochana"
+   ],
+   "videos": [
+    {
+     "id": "aMzua8R_Cm4",
+     "channel": "Divya Media",
+     "seconds": 8542
+    }
+   ]
+  },
+  {
+   "slug": "bomma-borusa-1971",
+   "title": "Bomma Borusa",
+   "year": 1971,
+   "cast": [
+    "Ramakrishna",
+    "Chandra Mohan",
+    "S Varalakshmi"
+   ],
+   "videos": [
+    {
+     "id": "8AzP6fV-iqM",
+     "channel": "Divya Media",
+     "seconds": 9590
+    }
+   ]
+  },
+  {
+   "slug": "gandhi-puttina-desam-1973",
+   "title": "Gandhi Puttina Desam",
+   "year": 1973,
+   "cast": [
+    "Krishnam Raju",
+    "Jayanthi",
+    "Prabhakar Reddy"
+   ],
+   "videos": [
+    {
+     "id": "1oNSD8Z9W9w",
+     "channel": "Divya Media",
+     "seconds": 10538
+    }
+   ]
+  },
+  {
+   "slug": "babu-1975",
+   "title": "Babu",
+   "year": 1975,
+   "cast": [
+    "Sobhan Babu",
+    "Vanisri",
+    "Lakshmi"
+   ],
+   "videos": [
+    {
+     "id": "0kBitLKQ6Vw",
+     "channel": "Divya Media",
+     "seconds": 9167
+    }
+   ]
+  },
+  {
+   "slug": "kanne-vayasu",
+   "title": "Kanne Vayasu",
+   "year": null,
+   "cast": [
+    "Roja Ramani",
+    "Sharath Babu"
+   ],
+   "videos": [
+    {
+     "id": "Yaq61pEFDNI",
+     "channel": "Divya Media",
+     "seconds": 7652
+    }
+   ]
+  },
+  {
+   "slug": "thotalo-pilla-kotalo-rani-1964",
+   "title": "Thotalo Pilla Kotalo Rani",
+   "year": 1964,
+   "cast": [
+    "Kantha Rao",
+    "Vanisri"
+   ],
+   "videos": [
+    {
+     "id": "EovkwSjaXtw",
+     "channel": "Divya Media",
+     "seconds": 7964
+    }
+   ]
+  },
+  {
+   "slug": "bhale-kapuram-1982",
+   "title": "Bhale Kapuram",
+   "year": 1982,
+   "cast": [
+    "Jayasudha",
+    "Chandra Mohan"
+   ],
+   "videos": [
+    {
+     "id": "UJtlTqZraXk",
+     "channel": "Divya Media",
+     "seconds": 7650
+    }
+   ]
+  },
+  {
+   "slug": "srimathi-1966",
+   "title": "Srimathi",
+   "year": 1966,
+   "cast": [
+    "Sharada",
+    "Kanta Rao",
+    "Allu Rama Lingaiah"
+   ],
+   "videos": [
+    {
+     "id": "ST-JueP4s1c",
+     "channel": "Divya Media",
+     "seconds": 8080
+    }
+   ]
+  },
+  {
+   "slug": "pakkinti-ammayi-1981",
+   "title": "Pakkinti Ammayi",
+   "year": 1981,
+   "cast": [
+    "Jayasudha",
+    "Chandra Mohan"
+   ],
+   "videos": [
+    {
+     "id": "UyTHc5kz8vY",
+     "channel": "Divya Media",
+     "seconds": 7861
+    }
+   ]
+  },
+  {
+   "slug": "simha-garjana-1978",
+   "title": "Simha Garjana",
+   "year": 1978,
+   "cast": [
+    "Krishna",
+    "Latha",
+    "Mohan Babu",
+    "Anjali Devi"
+   ],
+   "videos": [
+    {
+     "id": "BW4O22eJ88A",
+     "channel": "Divya Media",
+     "seconds": 7631
+    }
+   ]
+  },
+  {
+   "slug": "swarga-seema-1945",
+   "title": "Swarga Seema",
+   "year": 1945,
+   "cast": [
+    "Chittor V Nagaiah",
+    "Jayamma",
+    "Bhanumathi"
+   ],
+   "videos": [
+    {
+     "id": "n84k51Qfp78",
+     "channel": "Divya Media",
+     "seconds": 7156
+    }
+   ]
+  },
+  {
+   "slug": "bhakta-potana-1943",
+   "title": "Bhakta Potana",
+   "year": 1943,
+   "cast": [
+    "Chittor V Nagaiah",
+    "Hemalatha Devi"
+   ],
+   "videos": [
+    {
+     "id": "sjLzNfY-SxU",
+     "channel": "Divya Media",
+     "seconds": 10522
+    }
+   ]
+  },
+  {
+   "slug": "inspector-bharya-1972",
+   "title": "Inspector Bharya",
+   "year": 1972,
+   "cast": [
+    "Krishna",
+    "Krishnam Raju"
+   ],
+   "videos": [
+    {
+     "id": "vbu6yH4-wqY",
+     "channel": "Divya Media",
+     "seconds": 9554
+    }
+   ]
+  },
+  {
+   "slug": "mugguru-ammayila-mogudu-1983",
+   "title": "Mugguru Ammayila Mogudu",
+   "year": 1983,
+   "cast": [
+    "Chandra Mohan",
+    "Chakravarthy",
+    "Relangi Narasimha Rao"
+   ],
+   "videos": [
+    {
+     "id": "ub2yBYjVBio",
+     "channel": "Divya Media",
+     "seconds": 7584
+    }
+   ]
+  },
+  {
+   "slug": "oka-naari-vanda-tupakulu-1973",
+   "title": "Oka Naari Vanda Tupakulu",
+   "year": 1973,
+   "cast": [
+    "Vijaya Lalitha",
+    "Sowcar Janaki"
+   ],
+   "videos": [
+    {
+     "id": "zweeQC-TPk8",
+     "channel": "Divya Media",
+     "seconds": 9280
+    }
+   ]
+  },
+  {
+   "slug": "neram-nadhi-kadhu-akalidhi-1976",
+   "title": "Neram Nadhi Kadhu Akalidhi",
+   "year": 1976,
+   "cast": [
+    "N. T. Rama Rao",
+    "Manjula",
+    "Murali Mohan",
+    "Kanta Rao"
+   ],
+   "videos": [
+    {
+     "id": "NKh1Kc1jzVU",
+     "channel": "Divya Media",
+     "seconds": 7878
+    }
+   ]
+  },
+  {
+   "slug": "aasha-jyothi",
+   "title": "Aasha Jyothi",
+   "year": null,
+   "cast": [
+    "Murali Mohan",
+    "Sujatha",
+    "Sarath Babu"
+   ],
+   "videos": [
+    {
+     "id": "mt00S6L2cSw",
+     "channel": "Divya Media",
+     "seconds": 7134
+    }
+   ]
+  },
+  {
+   "slug": "devudichina-bartha",
+   "title": "Devudichina Bartha",
+   "year": null,
+   "cast": [
+    "Kantha Rao",
+    "Rajanala",
+    "Rajasree",
+    "Satyanarayana"
+   ],
+   "videos": [
+    {
+     "id": "vUpYfkdyY6M",
+     "channel": "Divya Media",
+     "seconds": 7027
+    }
+   ]
+  },
+  {
+   "slug": "raju-rani-jackie",
+   "title": "Raju Rani Jackie",
+   "year": null,
+   "cast": [
+    "Chandra Mohan",
+    "Radhika",
+    "Rajendra Prasad"
+   ],
+   "videos": [
+    {
+     "id": "m0YHcGwPrcg",
+     "channel": "Divya Media",
+     "seconds": 7922
+    }
+   ]
+  },
+  {
+   "slug": "anna-chellelu",
+   "title": "Anna Chellelu",
+   "year": null,
+   "cast": [
+    "Sobhan Babu",
+    "Radhika",
+    "Jeevitha",
+    "Gummadi"
+   ],
+   "videos": [
+    {
+     "id": "Q6JkgOjKKSI",
+     "channel": "Divya Media",
+     "seconds": 6740
+    }
+   ]
+  },
+  {
+   "slug": "ragile-hrudayalu-1980",
+   "title": "Ragile Hrudayalu",
+   "year": 1980,
+   "cast": [
+    "Krishna",
+    "Jayaprada",
+    "Mohan Babu"
+   ],
+   "videos": [
+    {
+     "id": "fg7SSb6b9zU",
+     "channel": "Divya Media",
+     "seconds": 7696
+    }
+   ]
+  },
+  {
+   "slug": "sri-rajeswari-vilas-coffee-club-1976",
+   "title": "Sri Rajeswari Vilas Coffee Club",
+   "year": 1976,
+   "cast": [
+    "Krishna",
+    "Jayaprada",
+    "Kongara Jaggaiah"
+   ],
+   "videos": [
+    {
+     "id": "2KCyiTPxomY",
+     "channel": "Divya Media",
+     "seconds": 8346
+    }
+   ]
+  },
+  {
+   "slug": "muthaiduva",
+   "title": "Muthaiduva",
+   "year": null,
+   "cast": [
+    "Krishna",
+    "Jayachitra",
+    "Jaya Malini",
+    "Chandra Mohan"
+   ],
+   "videos": [
+    {
+     "id": "HW0AODjV8rg",
+     "channel": "Divya Media",
+     "seconds": 7999
+    }
+   ]
+  },
+  {
+   "slug": "muhurtha-balam-1969",
+   "title": "Muhurtha Balam",
+   "year": 1969,
+   "cast": [
+    "Krishna",
+    "Vijaya Nirmala",
+    "Jamuna",
+    "Jyothi Lakshmi"
+   ],
+   "videos": [
+    {
+     "id": "Zw3rAmCrMjU",
+     "channel": "Divya Media",
+     "seconds": 8215
+    }
+   ]
+  },
+  {
+   "slug": "maa-inti-kodalu-1972",
+   "title": "Maa Inti Kodalu",
+   "year": 1972,
+   "cast": [
+    "Harinath",
+    "Jamuna",
+    "Vanisri",
+    "Padmanabham"
+   ],
+   "videos": [
+    {
+     "id": "GIX1g2IezMY",
+     "channel": "Divya Media",
+     "seconds": 8040
+    }
+   ]
+  },
+  {
+   "slug": "prachanda-bharatham",
+   "title": "Prachanda Bharatham",
+   "year": null,
+   "cast": [
+    "Krishnam Raju",
+    "Gautami",
+    "Gummadi",
+    "Kota Srinivasa Rao"
+   ],
+   "videos": [
+    {
+     "id": "__ipLVBEbxw",
+     "channel": "Divya Media",
+     "seconds": 7103
+    }
+   ]
+  },
+  {
+   "slug": "loguttu-perumallakeruka",
+   "title": "Loguttu Perumallakeruka",
+   "year": null,
+   "cast": [
+    "Sobhan Babu",
+    "Geethanjali",
+    "Vanisri"
+   ],
+   "videos": [
+    {
+     "id": "nT9Kxklpw0A",
+     "channel": "Divya Media",
+     "seconds": 7832
+    }
+   ]
+  }
+ ]
+}

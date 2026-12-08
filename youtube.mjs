@@ -166,6 +166,7 @@ const keepLastMonth = (ch, why) => {
 // A channel lists its newest upload first, and yt-dlp gives no upload dates: a film found on the same day as others
 // is placed by how near the top of its channel it is (so a first run is not A-Z).
 const rank = new Map();
+const readChannels = new Set(), allListed = new Set(); // channels read this time, and every video they list
 for (const ch of channels) {
   const file = `${uploadsDir}/${ch.id}.jsonl`;
   const videos = existsSync(file) ? jsonl(file).map((j) => ({ id: j.id, seconds: Number(j.duration) || 0, title: String(j.title || "") }))
@@ -173,6 +174,8 @@ for (const ch of channels) {
   const before = prev.stats?.listed?.[ch.id] || 0;
   if (!videos.length || videos.length < before * 0.5) { keepLastMonth(ch, `listed ${videos.length} videos (last month ${before}), kept last month's films`); continue; }
   listed[ch.id] = videos.length;
+  readChannels.add(ch.name);
+  for (const v of videos) allListed.add(v.id);
   stats.channels++;
   stats.videos += videos.length;
   for (const [i, v] of videos.entries()) {
@@ -223,6 +226,16 @@ for (const ch of channels) {
   if (before >= 5 && now < before * 0.5) vanished.push(`${ch.name}: ${before} -> ${now} films`);
 }
 
-writeFileSync(outPath, JSON.stringify({ updated: today, stats: { ...stats, films: list.length, listed }, films: list, review, suggested_channels: suggested, vanished, kept_from_last_month: kept }, null, 1) + "\n");
+// Films TMDB doesn't have, checked by hand (youtube-own.json): the addon gives them their own page. An upload that a
+// channel no longer lists (when that channel was read this time) is dropped; a film with no upload left is left out.
+const ownFile = new URL("./youtube-own.json", import.meta.url);
+const own = (existsSync(ownFile) ? JSON.parse(readFileSync(ownFile, "utf8")).films : []).map((f) => {
+  const was = (prev.own || []).find((p) => p.slug === f.slug);
+  const videos = f.videos.filter((v) => !readChannels.has(v.channel) || allListed.has(v.id));
+  return { ...f, videos, added: was?.added || today };
+}).filter((f) => f.videos.length);
+stats.own = own.length;
+
+writeFileSync(outPath, JSON.stringify({ updated: today, stats: { ...stats, films: list.length, listed }, films: list, own, review, suggested_channels: suggested, vanished, kept_from_last_month: kept }, null, 1) + "\n");
 writeFileSync(seenPath, JSON.stringify(seen) + "\n");
 console.log(JSON.stringify({ ...stats, films: list.length, review: review.length, suggested: suggested.length, vanished, kept }));
