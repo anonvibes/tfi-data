@@ -4,9 +4,9 @@
   "channels": 22,
   "videos": 186969,
   "full_length": 6613,
-  "matched": 1760,
-  "new_lookups": 255,
-  "films": 1107,
+  "matched": 1915,
+  "new_lookups": 3524,
+  "films": 1210,
   "listed": {
    "UCoy3dQzEdq1y2zMnT4pdj3Q": 22452,
    "UC0FXfjJhmlEBjXDcBEkoNCg": 189,
@@ -72,6 +72,22 @@
      "id": "3_ZSY1oI82o",
      "channel": "Telugu Movie Bazaar",
      "seconds": 9259,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 279320,
+   "title": "Devanthakudu",
+   "year": 1984,
+   "poster": "/4sVGH7YnEYmNsb1tu51cIeBqr2i.jpg",
+   "imdb": "tt0245865",
+   "videos": [
+    {
+     "id": "87fZIdgiDGw",
+     "channel": "v9 Videos",
+     "seconds": 7973,
      "added": "2026-12-08"
     }
    ],
@@ -154,6 +170,22 @@
      "id": "d4VHnfwpuYI",
      "channel": "Telugu Movie Bazaar",
      "seconds": 10510,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 817412,
+   "title": "Aastiparulu",
+   "year": 1966,
+   "poster": "/2QCBxIxtkSZpEuOCMCg1yglYZym.jpg",
+   "imdb": "tt0260676",
+   "videos": [
+    {
+     "id": "2DEx8pN0zk4",
+     "channel": "ETV Cinema",
+     "seconds": 9218,
      "added": "2026-12-08"
     }
    ],
@@ -258,6 +290,22 @@
      "id": "r-Sj3banWHc",
      "channel": "iDream Telugu",
      "seconds": 6881,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 279508,
+   "title": "Varasudochadu",
+   "year": 1988,
+   "poster": "/5kqOa5gJjlqy1UxRCrozoM24YCq.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "ffs3OXqPvfQ",
+     "channel": "ETV Cinema",
+     "seconds": 8852,
      "added": "2026-12-08"
     }
    ],
@@ -472,6 +520,12 @@
    "poster": "/zyycUZfeuYafeEr3f4JriVDtw58.jpg",
    "imdb": null,
    "videos": [
+    {
+     "id": "aLYZypDzYdY",
+     "channel": "Volga Video",
+     "seconds": 9289,
+     "added": "2026-12-08"
+    },
     {
      "id": "1yy-buuGjeQ",
      "channel": "iDream Telugu",
@@ -1420,6 +1474,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1403449,
+   "title": "Gruhapravesam",
+   "year": 1982,
+   "poster": "/gLt9Hvk76fCg1QxKnVFMprgruVF.jpg",
+   "imdb": "tt1244553",
+   "videos": [
+    {
+     "id": "6PmTo8Kt4I0",
+     "channel": "ETV Cinema",
+     "seconds": 8628,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 987973,
    "title": "Koduku Diddina Kapuram",
    "year": 1989,
@@ -1536,6 +1606,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 137637,
+   "title": "Ooha Chithram",
+   "year": 2009,
+   "poster": null,
+   "imdb": null,
+   "videos": [
+    {
+     "id": "c6fZWGaUyac",
+     "channel": "Sri Venkateswara Movies",
+     "seconds": 7772,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 1599369,
    "title": "Tene Manasulu",
    "year": 1965,
@@ -1570,6 +1656,28 @@
      "id": "IQlL8nwm3N4",
      "channel": "Divya Media",
      "seconds": 9938,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 519186,
+   "title": "Lajja",
+   "year": 2016,
+   "poster": "/1LFGgoZnE8VbrJ5NGv0e4hE3EME.jpg",
+   "imdb": "tt5465308",
+   "videos": [
+    {
+     "id": "V0kzPtp-LgA",
+     "channel": "SriBalajiMovies",
+     "seconds": 7871,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "in4gq0Lksek",
+     "channel": "Sri Balaji Full Movies",
+     "seconds": 8362,
      "added": "2026-12-08"
     }
    ],
@@ -1670,6 +1778,28 @@
      "id": "AV7fWDh_xDs",
      "channel": "Telugu Filmnagar",
      "seconds": 8128,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 279342,
+   "title": "Palletoori Monagadu",
+   "year": 1983,
+   "poster": "/dItDdfddSwo1AfaeHQfH7t4FyPa.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "NZGDYkrZ2Hc",
+     "channel": "v9 Videos",
+     "seconds": 7373,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "OKjM_qgQN9c",
+     "channel": "iDream Telugu",
+     "seconds": 7396,
      "added": "2026-12-08"
     }
    ],
@@ -2304,6 +2434,28 @@
    "added": "2026-12-08"
   },
   {
+   "id": 231002,
+   "title": "Rambantu",
+   "year": 1995,
+   "poster": "/jNgNfJ0ozOE4qLfdoNnG69LLT2m.jpg",
+   "imdb": "tt0249904",
+   "videos": [
+    {
+     "id": "fUkOCAo1KxE",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 7806,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "0Wj-2vSzHvg",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 9120,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 1160103,
    "title": "Chesina basalu",
    "year": null,
@@ -2314,6 +2466,28 @@
      "id": "C6IjhWzF2tE",
      "channel": "ETV Cinema",
      "seconds": 8742,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 281923,
+   "title": "Veera Telangana",
+   "year": 2010,
+   "poster": "/6MI31W9vLU15HyAqTDEcEacF12T.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "tC54DcJyPZc",
+     "channel": "SriBalajiMovies",
+     "seconds": 9568,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "vvu_Bz-mVgM",
+     "channel": "Sri Balaji Full Movies",
+     "seconds": 9568,
      "added": "2026-12-08"
     }
    ],
@@ -2420,6 +2594,34 @@
      "id": "E3xwng4zofU",
      "channel": "Sri Venkateswara Movies",
      "seconds": 8800,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 226290,
+   "title": "Sri Krishnarjuna Yuddhamu",
+   "year": 1963,
+   "poster": "/vIK1ZxyTTlflC6anp1vNW2JLAEx.jpg",
+   "imdb": "tt0265799",
+   "videos": [
+    {
+     "id": "XCl3pq5r73E",
+     "channel": "Mango Indian Films",
+     "seconds": 8929,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "O2qNd4a8sYA",
+     "channel": "ETV Cinema",
+     "seconds": 9967,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "nuV1jaxFvW8",
+     "channel": "Divya Media",
+     "seconds": 8965,
      "added": "2026-12-08"
     }
    ],
@@ -2558,6 +2760,28 @@
      "id": "4Sq40II9FfE",
      "channel": "v9 Videos",
      "seconds": 8603,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1265891,
+   "title": "Maa Voori Magaadu",
+   "year": 1987,
+   "poster": "/mU2lG65AJO1ij7qBYFzyBd4kMpZ.jpg",
+   "imdb": "tt0196585",
+   "videos": [
+    {
+     "id": "lIysWBNvLVg",
+     "channel": "v9 Videos",
+     "seconds": 8043,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "yo9gXkBQgTs",
+     "channel": "Sri Venkateswara Movies",
+     "seconds": 8069,
      "added": "2026-12-08"
     }
    ],
@@ -2712,6 +2936,12 @@
      "id": "pPZPC5romXw",
      "channel": "Shalimar Telugu & Hindi",
      "seconds": 8551,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "1J3iVoRAshE",
+     "channel": "v9 Videos",
+     "seconds": 8114,
      "added": "2026-12-08"
     },
     {
@@ -2916,6 +3146,34 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1788611,
+   "title": "Ee Prasnaku Baduledi",
+   "year": 1986,
+   "poster": null,
+   "imdb": null,
+   "videos": [
+    {
+     "id": "87zttMCkvs0",
+     "channel": "ETV Cinema",
+     "seconds": 7317,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "966CZyYbgZ4",
+     "channel": "ETV Cinema",
+     "seconds": 7317,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "NRNxBa0t0AI",
+     "channel": "v9 Videos",
+     "seconds": 6894,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 676787,
    "title": "Vaddu Bava Tappu",
    "year": 1995,
@@ -3048,6 +3306,28 @@
      "id": "PzupuHeEy5U",
      "channel": "Divya Media",
      "seconds": 10533,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 279479,
+   "title": "Saahasa Veerudu Saagara Kanya",
+   "year": 1996,
+   "poster": "/AeSToYqGSK3cFu4eQ1qFZv9NHSr.jpg",
+   "imdb": "tt0368233",
+   "videos": [
+    {
+     "id": "aYWBrSHDX3E",
+     "channel": "Telugu Filmnagar",
+     "seconds": 8353,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "KvNT3GUzquM",
+     "channel": "Sri Venkateswara Movies",
+     "seconds": 8340,
      "added": "2026-12-08"
     }
    ],
@@ -3258,6 +3538,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 528954,
+   "title": "Pelli Pandiri",
+   "year": 1998,
+   "poster": "/gEgqVEmCS5NgGDO7fkp4fNU85I0.jpg",
+   "imdb": "tt1579859",
+   "videos": [
+    {
+     "id": "na0y3tyST48",
+     "channel": "v9 Videos",
+     "seconds": 8631,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 531011,
    "title": "Chala Bagundi",
    "year": 2000,
@@ -3302,6 +3598,28 @@
      "id": "q_Nayu5f1Z0",
      "channel": "Divya Media",
      "seconds": 8031,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1167572,
+   "title": "Devathalaraa Deevinchandi",
+   "year": 1977,
+   "poster": null,
+   "imdb": "tt1382613",
+   "videos": [
+    {
+     "id": "02R69iBOufw",
+     "channel": "v9 Videos",
+     "seconds": 8115,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "hsdkkjYj6jU",
+     "channel": "Divya Media",
+     "seconds": 7896,
      "added": "2026-12-08"
     }
    ],
@@ -3912,6 +4230,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 685655,
+   "title": "Chalaki Mogudu Chadastapu Pellam",
+   "year": 1989,
+   "poster": "/nN6wTLVWtGC3DDQAVQP1fF1LDFS.jpg",
+   "imdb": "tt0271420",
+   "videos": [
+    {
+     "id": "7if9N1F3M6s",
+     "channel": "ETV Cinema",
+     "seconds": 6481,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 812383,
    "title": "Trisulam",
    "year": 1983,
@@ -4068,6 +4402,22 @@
      "id": "qm3pkp8IGiI",
      "channel": "Sri Sravanthi Movies",
      "seconds": 9697,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 725645,
+   "title": "Antha Mana Manchike",
+   "year": 2000,
+   "poster": null,
+   "imdb": "tt1575512",
+   "videos": [
+    {
+     "id": "NjkW2FXrIgo",
+     "channel": "ETV Cinema",
+     "seconds": 8349,
      "added": "2026-12-08"
     }
    ],
@@ -4408,22 +4758,6 @@
    "added": "2026-12-08"
   },
   {
-   "id": 226290,
-   "title": "Sri Krishnarjuna Yuddhamu",
-   "year": 1963,
-   "poster": "/vIK1ZxyTTlflC6anp1vNW2JLAEx.jpg",
-   "imdb": "tt0265799",
-   "videos": [
-    {
-     "id": "O2qNd4a8sYA",
-     "channel": "ETV Cinema",
-     "seconds": 9967,
-     "added": "2026-12-08"
-    }
-   ],
-   "added": "2026-12-08"
-  },
-  {
    "id": 279115,
    "title": "Big Boss",
    "year": 1995,
@@ -4574,6 +4908,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 277842,
+   "title": "Seethakoka Chiluka",
+   "year": 2006,
+   "poster": "/d1OmDofMuzvGEEabxHMaFgmNJ8y.jpg",
+   "imdb": "tt3470630",
+   "videos": [
+    {
+     "id": "ryX52lCoZZA",
+     "channel": "Sri Venkateswara Movies",
+     "seconds": 8316,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 82255,
    "title": "Nuvvu Naaku Nachav",
    "year": 2001,
@@ -4650,6 +5000,22 @@
      "id": "mN7tshscgUc",
      "channel": "ETV Cinema",
      "seconds": 6990,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1717251,
+   "title": "Mama Bagunnava",
+   "year": 1997,
+   "poster": "/4vB1SGozlqX1naKS4QIEr8pq3iw.jpg",
+   "imdb": "tt0276314",
+   "videos": [
+    {
+     "id": "VrWvRYozv2w",
+     "channel": "Sri Venkateswara Movies",
+     "seconds": 8114,
      "added": "2026-12-08"
     }
    ],
@@ -4736,6 +5102,38 @@
    "added": "2026-12-08"
   },
   {
+   "id": 995409,
+   "title": "Priyamaina Srivaaru",
+   "year": 1997,
+   "poster": "/AGKTcU2xx5Um3eBq6ONEzXwTcG.jpg",
+   "imdb": "tt0490200",
+   "videos": [
+    {
+     "id": "Yz1U2qQ0BFk",
+     "channel": "Sri Venkateswara Movies",
+     "seconds": 8349,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1492325,
+   "title": "Chali Cheemalu",
+   "year": 1978,
+   "poster": "/cOVLFuAg7pxaX9JPbIetl0RFSIv.jpg",
+   "imdb": "tt8706622",
+   "videos": [
+    {
+     "id": "kYuH2fO8hR8",
+     "channel": "Divya Media",
+     "seconds": 7150,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 1602920,
    "title": "Kaboye Alludu",
    "year": 1987,
@@ -4762,6 +5160,28 @@
      "id": "444ACrza8Fo",
      "channel": "v9 Videos",
      "seconds": 7196,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1691906,
+   "title": "Suryudu",
+   "year": 1998,
+   "poster": "/fLNltj3QpZnaxKDhdTgbokz9PCQ.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "PQjpwQ5kNMo",
+     "channel": "SriBalajiMovies",
+     "seconds": 8832,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "KhcPANo_QDQ",
+     "channel": "Sri Balaji Full Movies",
+     "seconds": 8832,
      "added": "2026-12-08"
     }
    ],
@@ -4816,6 +5236,22 @@
      "id": "s-P4betn0Po",
      "channel": "v9 Videos",
      "seconds": 6243,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 848750,
+   "title": "Swayam krushi",
+   "year": 2011,
+   "poster": "/x1devBYRxGtaqSi9e7lwx4jnyHM.jpg",
+   "imdb": "tt4108736",
+   "videos": [
+    {
+     "id": "tlM0T-J--XM",
+     "channel": "Volga Video",
+     "seconds": 7667,
      "added": "2026-12-08"
     }
    ],
@@ -4880,6 +5316,28 @@
    "added": "2026-12-08"
   },
   {
+   "id": 81149,
+   "title": "Anjali I Love You",
+   "year": 2004,
+   "poster": "/6xJsFZtaEI4tvmmddXwLzB0Azsl.jpg",
+   "imdb": "tt5544790",
+   "videos": [
+    {
+     "id": "jC6fwlTisuM",
+     "channel": "SriBalajiMovies",
+     "seconds": 9117,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "2LbEZE--G-Q",
+     "channel": "Sri Balaji Full Movies",
+     "seconds": 9117,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 866612,
    "title": "Kokila",
    "year": 1990,
@@ -4896,6 +5354,22 @@
      "id": "jq_WSQ4i3Ps",
      "channel": "Divya Media",
      "seconds": 7985,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 82721,
+   "title": "Yamagola Malli Modalaindi",
+   "year": 2007,
+   "poster": "/ao9NWy1SaMKMcqQtE2UpC7Es3vt.jpg",
+   "imdb": "tt1583410",
+   "videos": [
+    {
+     "id": "d0W0QaMrhbE",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 8460,
      "added": "2026-12-08"
     }
    ],
@@ -5028,6 +5502,28 @@
    "added": "2026-12-08"
   },
   {
+   "id": 200029,
+   "title": "Athili Sathibabu LKG",
+   "year": 2007,
+   "poster": "/2sOXv6fRwMmnfD8au8ukl4Ww4gZ.jpg",
+   "imdb": "tt1258121",
+   "videos": [
+    {
+     "id": "kqSb32tfASU",
+     "channel": "SriBalajiMovies",
+     "seconds": 9087,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "mLvMHWXSJQU",
+     "channel": "Sri Balaji Full Movies",
+     "seconds": 9087,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 1788736,
    "title": "Karu Diddina Kapuram",
    "year": 1986,
@@ -5076,6 +5572,34 @@
      "id": "mKHcXTD7SMo",
      "channel": "Divya Media",
      "seconds": 6931,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 580818,
+   "title": "Tata Birla Madhyalo Laila",
+   "year": 2006,
+   "poster": "/wZqXsCPAyZDOopG0MCSGx1xLrKs.jpg",
+   "imdb": "tt0951385",
+   "videos": [
+    {
+     "id": "HFEsM_uk1Ik",
+     "channel": "SriBalajiMovies",
+     "seconds": 8911,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "I-bLZcnApGU",
+     "channel": "SriBalajiMovies",
+     "seconds": 8792,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "jQQmIfakMHI",
+     "channel": "Sri Balaji Full Movies",
+     "seconds": 8912,
      "added": "2026-12-08"
     }
    ],
@@ -5198,6 +5722,28 @@
    "added": "2026-12-08"
   },
   {
+   "id": 23773,
+   "title": "Rechipo",
+   "year": 2009,
+   "poster": "/EbjYVU2rEVUXMn8uVoGZlv1mFW.jpg",
+   "imdb": "tt1608631",
+   "videos": [
+    {
+     "id": "HYHRqmrR94s",
+     "channel": "SriBalajiMovies",
+     "seconds": 8957,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "T7TRweqbuok",
+     "channel": "Sri Balaji Full Movies",
+     "seconds": 9120,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 279127,
    "title": "State Rowdy",
    "year": 1989,
@@ -5284,6 +5830,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1717249,
+   "title": "Joker Mama Super Alludu",
+   "year": 1992,
+   "poster": "/kxP4eoZkZKrjgRcCFh6ssXkkCxc.jpg",
+   "imdb": "tt1579587",
+   "videos": [
+    {
+     "id": "wgkTVbUxclQ",
+     "channel": "ETV Cinema",
+     "seconds": 7648,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 933270,
    "title": "Kalam Marindi",
    "year": 1972,
@@ -5316,28 +5878,6 @@
      "id": "hkGK400wXv4",
      "channel": "ETV Cinema",
      "seconds": 8724,
-     "added": "2026-12-08"
-    }
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": 1788611,
-   "title": "Ee Prasnaku Baduledi",
-   "year": 1986,
-   "poster": null,
-   "imdb": null,
-   "videos": [
-    {
-     "id": "966CZyYbgZ4",
-     "channel": "ETV Cinema",
-     "seconds": 7317,
-     "added": "2026-12-08"
-    },
-    {
-     "id": "NRNxBa0t0AI",
-     "channel": "v9 Videos",
-     "seconds": 6894,
      "added": "2026-12-08"
     }
    ],
@@ -5532,6 +6072,12 @@
      "id": "bTUA6d4Pw-8",
      "channel": "ETV Cinema",
      "seconds": 7398,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "bH-a6BmHAN4",
+     "channel": "v9 Videos",
+     "seconds": 7387,
      "added": "2026-12-08"
     }
    ],
@@ -5949,6 +6495,12 @@
      "channel": "ETV Cinema",
      "seconds": 8295,
      "added": "2026-12-08"
+    },
+    {
+     "id": "eEu-WOZybWI",
+     "channel": "v9 Videos",
+     "seconds": 8118,
+     "added": "2026-12-08"
     }
    ],
    "added": "2026-12-08"
@@ -6148,6 +6700,28 @@
      "id": "to0NqTy2kHY",
      "channel": "Bhavani HD Movies",
      "seconds": 6328,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 577529,
+   "title": "Murali Krishnudu",
+   "year": 1988,
+   "poster": null,
+   "imdb": "tt0779746",
+   "videos": [
+    {
+     "id": "EAZxmH7mu1U",
+     "channel": "ETV Cinema",
+     "seconds": 7835,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "2wVveeWjmRU",
+     "channel": "v9 Videos",
+     "seconds": 7005,
      "added": "2026-12-08"
     }
    ],
@@ -6488,6 +7062,28 @@
      "id": "NELLZJgNUjQ",
      "channel": "Telugu Filmnagar",
      "seconds": 8082,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 322358,
+   "title": "Muvva Gopaludu",
+   "year": 1987,
+   "poster": "/yRbIbLsMkaFP0ndXkEahZzmyBH4.jpg",
+   "imdb": "tt0779747",
+   "videos": [
+    {
+     "id": "Lca5xOfOgQY",
+     "channel": "ETV Cinema",
+     "seconds": 8269,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "lPGMtboxoig",
+     "channel": "v9 Videos",
+     "seconds": 7379,
      "added": "2026-12-08"
     }
    ],
@@ -6854,6 +7450,46 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1688410,
+   "title": "Aadivaram Adavallaku Selavu",
+   "year": 2007,
+   "poster": "/uh3dxn0tUbaaF6K3BBXgzAwQRbt.jpg",
+   "imdb": "tt1579923",
+   "videos": [
+    {
+     "id": "iD86LNzMqSI",
+     "channel": "Telugu Filmnagar",
+     "seconds": 8217,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "LbOdZc1voSI",
+     "channel": "Telugu Filmnagar",
+     "seconds": 8217,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "rsWIjd_wjAE",
+     "channel": "Mango Videos",
+     "seconds": 8217,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "yfpxR_SSwjA",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 6574,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "GmYXZ9-HugA",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 7888,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 279463,
    "title": "Vasantham",
    "year": 2003,
@@ -6918,6 +7554,22 @@
      "id": "wiYCbNa7R_o",
      "channel": "Sri Sravanthi Movies",
      "seconds": 8539,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 77037,
+   "title": "Maavichiguru",
+   "year": 1996,
+   "poster": "/yongJ2K6AjoASdiJNA6oP533f8w.jpg",
+   "imdb": "tt0293858",
+   "videos": [
+    {
+     "id": "_Q3KKCvVjhc",
+     "channel": "Sri Sravanthi Movies",
+     "seconds": 8470,
      "added": "2026-12-08"
     }
    ],
@@ -7230,6 +7882,28 @@
    "added": "2026-12-08"
   },
   {
+   "id": 232312,
+   "title": "Yamaho Yama",
+   "year": 2012,
+   "poster": "/mA9Qzdpydli4ioE9sazGLMn4yjm.jpg",
+   "imdb": "tt2486238",
+   "videos": [
+    {
+     "id": "FCSfDGNWwy0",
+     "channel": "Telugu Filmnagar",
+     "seconds": 8556,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "MYMe3jQl9VI",
+     "channel": "Bhavani HD Movies",
+     "seconds": 8910,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 279499,
    "title": "Ontari Poratam",
    "year": 1989,
@@ -7256,6 +7930,22 @@
      "id": "CujmS9Q8GFw",
      "channel": "v9 Videos",
      "seconds": 9622,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 395714,
+   "title": "Meghasandesam",
+   "year": 1982,
+   "poster": "/qWvyiMC0LMJ2SlOt2IdaoxCtcie.jpg",
+   "imdb": "tt0251834",
+   "videos": [
+    {
+     "id": "g5eNR6UUnFE",
+     "channel": "v9 Videos",
+     "seconds": 8279,
      "added": "2026-12-08"
     }
    ],
@@ -7626,6 +8316,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 395723,
+   "title": "Oorummadi Brathukulu",
+   "year": 1976,
+   "poster": null,
+   "imdb": null,
+   "videos": [
+    {
+     "id": "nIGsIodhUtY",
+     "channel": "v9 Videos",
+     "seconds": 6173,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 80276,
    "title": "Dookudu",
    "year": 2011,
@@ -7964,6 +8670,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 977408,
+   "title": "Eenadu",
+   "year": 2009,
+   "poster": "/lNIz02aOQKj4i4nXcXIeqJlSBbQ.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "bErwz8W0nqM",
+     "channel": "Ultra Telugu",
+     "seconds": 6299,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 384420,
    "title": "Krishna Gaadi Veera Prema Gaadha",
    "year": 2016,
@@ -8162,6 +8884,22 @@
      "id": "0fKLoOz5IeQ",
      "channel": "Bhavani HD Movies",
      "seconds": 7991,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 308034,
+   "title": "Chinnadana Nee Kosam",
+   "year": 2014,
+   "poster": "/aU8JNpWSNj9SVPLfSbInM5zhU5f.jpg",
+   "imdb": "tt4305766",
+   "videos": [
+    {
+     "id": "qYXHN4Fezlg",
+     "channel": "Bhavani HD Movies",
+     "seconds": 7966,
      "added": "2026-12-08"
     }
    ],
@@ -8990,6 +9728,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1301215,
+   "title": "Punadhirallu",
+   "year": 1979,
+   "poster": "/6MlMfkdWlLnAZY2AV7kyQryAxtI.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "F7cif0vAnaI",
+     "channel": "v9 Videos",
+     "seconds": 7295,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 782495,
    "title": "Rakthabishekam",
    "year": 1988,
@@ -9000,6 +9754,22 @@
      "id": "9TiG2tBNi0M",
      "channel": "v9 Videos",
      "seconds": 8371,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1749289,
+   "title": "Nenu Maa Aavida",
+   "year": 1981,
+   "poster": null,
+   "imdb": "tt9783640",
+   "videos": [
+    {
+     "id": "vdwIHwl7S_o",
+     "channel": "v9 Videos",
+     "seconds": 7193,
      "added": "2026-12-08"
     }
    ],
@@ -9152,6 +9922,34 @@
    "added": "2026-12-08"
   },
   {
+   "id": 279314,
+   "title": "Adavi Donga",
+   "year": 1985,
+   "poster": "/8WbzrsoLLijHZEoHMNHILSoo6yJ.jpg",
+   "imdb": "tt0245683",
+   "videos": [
+    {
+     "id": "IKWG0ywqD54",
+     "channel": "Volga Video",
+     "seconds": 7879,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "J9NFfistBx8",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 7706,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "bD7rR-vyVyw",
+     "channel": "v9 Videos",
+     "seconds": 7680,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 951232,
    "title": "Bhale Thammudu",
    "year": 1969,
@@ -9159,9 +9957,31 @@
    "imdb": null,
    "videos": [
     {
+     "id": "EZ5qPZUppl4",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 9745,
+     "added": "2026-12-08"
+    },
+    {
      "id": "NXkwbqGwIUs",
      "channel": "v9 Videos",
      "seconds": 9744,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 319776,
+   "title": "Nammina Bantu",
+   "year": 1960,
+   "poster": "/fbCO8Sx4xpQYQlCviQ00hCS4buT.jpg",
+   "imdb": "tt0261095",
+   "videos": [
+    {
+     "id": "x7eSc_WfVMI",
+     "channel": "v9 Videos",
+     "seconds": 9185,
      "added": "2026-12-08"
     }
    ],
@@ -9426,6 +10246,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1229858,
+   "title": "Girija Kalyanam",
+   "year": 1990,
+   "poster": null,
+   "imdb": "tt1362544",
+   "videos": [
+    {
+     "id": "X_sF2VpQ9Lg",
+     "channel": "v9 Videos",
+     "seconds": 9375,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 672449,
    "title": "3 Monkeys",
    "year": 2020,
@@ -9492,6 +10328,22 @@
      "id": "4v4ReIUHBxM",
      "channel": "Mango Indian Films",
      "seconds": 7670,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 901176,
+   "title": "Naga Pratista",
+   "year": null,
+   "poster": null,
+   "imdb": null,
+   "videos": [
+    {
+     "id": "g4GHdw9XBFA",
+     "channel": "v9 Videos",
+     "seconds": 7097,
      "added": "2026-12-08"
     }
    ],
@@ -9640,6 +10492,44 @@
      "id": "B-qzUguFfH8",
      "channel": "Mango Videos",
      "seconds": 8509,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 319791,
+   "title": "Rani Rathnaprabha",
+   "year": 1955,
+   "poster": null,
+   "imdb": "tt0327109",
+   "videos": [
+    {
+     "id": "V_dxROXBn7o",
+     "channel": "v9 Videos",
+     "seconds": 7582,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 66342,
+   "title": "Rudraveena",
+   "year": 1988,
+   "poster": "/eJrcSDsXmHrazUeQfCluZLqd0uT.jpg",
+   "imdb": "tt0155124",
+   "videos": [
+    {
+     "id": "gt9zL2QI7JU",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 9523,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "CPHAblirztI",
+     "channel": "v9 Videos",
+     "seconds": 9776,
      "added": "2026-12-08"
     }
    ],
@@ -9990,6 +10880,28 @@
    "added": "2026-12-08"
   },
   {
+   "id": 308048,
+   "title": "Jathagadu",
+   "year": 1981,
+   "poster": null,
+   "imdb": null,
+   "videos": [
+    {
+     "id": "l6HoVscSFFk",
+     "channel": "v9 Videos",
+     "seconds": 8239,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "XnlGUuZC5rk",
+     "channel": "v9 Videos",
+     "seconds": 8329,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 995465,
    "title": "Iddaru Dongalu",
    "year": 1984,
@@ -10000,6 +10912,22 @@
      "id": "rd49jGLzBVQ",
      "channel": "v9 Videos",
      "seconds": 9200,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 279488,
+   "title": "Abbaigaru",
+   "year": 1993,
+   "poster": null,
+   "imdb": "tt1579515",
+   "videos": [
+    {
+     "id": "DYioWvsPNkY",
+     "channel": "v9 Videos",
+     "seconds": 8644,
      "added": "2026-12-08"
     }
    ],
@@ -10416,6 +11344,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1536511,
+   "title": "Ugadi",
+   "year": 1997,
+   "poster": "/gOivn5WgrhA8QqAxqwTPkpcYcwj.jpg",
+   "imdb": "tt4899460",
+   "videos": [
+    {
+     "id": "4p1pIp_6qik",
+     "channel": "Mango Indian Films",
+     "seconds": 8684,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 85810,
    "title": "Konchem Ishtam Konchem Kashtam",
    "year": 2009,
@@ -10442,6 +11386,22 @@
      "id": "htLrtWEi61w",
      "channel": "v9 Videos",
      "seconds": 7673,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 499373,
+   "title": "Rangula Ratnam",
+   "year": 2018,
+   "poster": "/b7eUTB0MVr4R5Dwno4Ej1aqyi9T.jpg",
+   "imdb": "tt7820526",
+   "videos": [
+    {
+     "id": "Qha4d_T9InU",
+     "channel": "Annapurna Studios",
+     "seconds": 8069,
      "added": "2026-12-08"
     }
    ],
@@ -10660,6 +11620,28 @@
    "added": "2026-12-08"
   },
   {
+   "id": 279126,
+   "title": "Rudranetra",
+   "year": 1989,
+   "poster": "/n0JyOoTR8OfRef0YBVmv8CBMjae.jpg",
+   "imdb": "tt0246204",
+   "videos": [
+    {
+     "id": "tdwWrt7qoc0",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 7505,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "QsgVJhBk8I4",
+     "channel": "v9 Videos",
+     "seconds": 6761,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 528922,
    "title": "Balarama Krishnulu",
    "year": 1992,
@@ -10746,6 +11728,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 514731,
+   "title": "Hare Krishna Hello Radha",
+   "year": 1980,
+   "poster": "/K3QpNe2SUYCpK0tG0uJ7NPO6cW.jpg",
+   "imdb": "tt1431072",
+   "videos": [
+    {
+     "id": "GHfrFr3BPTk",
+     "channel": "v9 Videos",
+     "seconds": 6919,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 793308,
    "title": "Hum Tum",
    "year": 2014,
@@ -10816,6 +11814,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1174976,
+   "title": "Chuttalunnaru Jagrattha",
+   "year": 1980,
+   "poster": "/mpeGlGqlLDhkmsk12mEkCR67Lmb.jpg",
+   "imdb": "tt0186922",
+   "videos": [
+    {
+     "id": "v8NI9i7ObSA",
+     "channel": "v9 Videos",
+     "seconds": 8039,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 81236,
    "title": "Solo",
    "year": 2011,
@@ -10826,6 +11840,22 @@
      "id": "F40juk1lX5E",
      "channel": "Aditya Cinemalu",
      "seconds": 8879,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 676429,
+   "title": "thoorpu sindhooram",
+   "year": 1990,
+   "poster": "/5myDCPTYYpxTMGzJaWASqQsG3Ik.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "-2T8f5cI9Yg",
+     "channel": "v9 Videos",
+     "seconds": 8406,
      "added": "2026-12-08"
     }
    ],
@@ -10848,6 +11878,40 @@
    "added": "2026-12-08"
   },
   {
+   "id": 224061,
+   "title": "Atharintiki Daaredi",
+   "year": 2013,
+   "poster": "/htv7AcIhJc94dPmbkhVdZ5tFET7.jpg",
+   "imdb": "tt3042926",
+   "videos": [
+    {
+     "id": "ugxtL2OcP9k",
+     "channel": "Shemaroo Telugu",
+     "seconds": 10218,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "x1opevHolNk",
+     "channel": "Telugu Filmnagar",
+     "seconds": 10217,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "lcWLYBj7Jhc",
+     "channel": "Telugu Filmnagar",
+     "seconds": 10247,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "GnntkJpmflk",
+     "channel": "Mango Videos",
+     "seconds": 10217,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 307998,
    "title": "Aathma Bandham",
    "year": 1991,
@@ -10858,6 +11922,38 @@
      "id": "6o72SdiNh38",
      "channel": "v9 Videos",
      "seconds": 7343,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1696827,
+   "title": "Donga Pelli",
+   "year": 1988,
+   "poster": "/41QooU3siX9a4rhXxn2A7vfm5LX.jpg",
+   "imdb": "tt7834540",
+   "videos": [
+    {
+     "id": "KXEuxM1S1Yw",
+     "channel": "v9 Videos",
+     "seconds": 8456,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1668138,
+   "title": "Jackie",
+   "year": 1985,
+   "poster": "/d5mWbyPbT5unB1ouQYUWWN79wr1.jpg",
+   "imdb": "tt0155769",
+   "videos": [
+    {
+     "id": "3qc9uYnAYbQ",
+     "channel": "v9 Videos",
+     "seconds": 7545,
      "added": "2026-12-08"
     }
    ],
@@ -10908,6 +12004,22 @@
      "id": "WixfhZ0041Q",
      "channel": "v9 Videos",
      "seconds": 8796,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 458641,
+   "title": "Rarandoi Veduka Chudham",
+   "year": 2017,
+   "poster": "/ovRSMT038jFnIRmOaCGF8DgNK7C.jpg",
+   "imdb": "tt6185674",
+   "videos": [
+    {
+     "id": "BslcqqAOmRQ",
+     "channel": "Annapurna Studios",
+     "seconds": 8662,
      "added": "2026-12-08"
     }
    ],
@@ -11050,6 +12162,50 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1278334,
+   "title": "Bakara",
+   "year": 2013,
+   "poster": null,
+   "imdb": "tt6915170",
+   "videos": [
+    {
+     "id": "N71BZoKcQP4",
+     "channel": "Mango Indian Films",
+     "seconds": 7439,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 307189,
+   "title": "Agent Gopi",
+   "year": 1978,
+   "poster": null,
+   "imdb": "tt1321329",
+   "videos": [
+    {
+     "id": "896RfpRLJs0",
+     "channel": "Mango Indian Films",
+     "seconds": 6820,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "zBRdDetQTEo",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 7758,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "Vb8cqOi8yMk",
+     "channel": "v9 Videos",
+     "seconds": 7758,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 643162,
    "title": "Seetha Kalyanam",
    "year": 1976,
@@ -11104,6 +12260,22 @@
      "id": "lFaSt-TvKAA",
      "channel": "v9 Videos",
      "seconds": 8027,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 279351,
+   "title": "Chattaniki Kallu Levu",
+   "year": 1981,
+   "poster": "/o0zHKEzYuLiMWEXV4vpSISlKvP5.jpg",
+   "imdb": "tt0245830",
+   "videos": [
+    {
+     "id": "WTqfBLX0zvE",
+     "channel": "Mango Indian Films",
+     "seconds": 7901,
      "added": "2026-12-08"
     }
    ],
@@ -11176,16 +12348,32 @@
    "added": "2026-12-08"
   },
   {
-   "id": 1265891,
-   "title": "Maa Voori Magaadu",
-   "year": 1987,
-   "poster": "/mU2lG65AJO1ij7qBYFzyBd4kMpZ.jpg",
-   "imdb": "tt0196585",
+   "id": 1688424,
+   "title": "Kante Koothurne Kanu",
+   "year": 1998,
+   "poster": "/n64SaeZP0SmNCFJWWMiPavOEXjj.jpg",
+   "imdb": null,
    "videos": [
     {
-     "id": "lIysWBNvLVg",
+     "id": "CRsn7fZ7fF4",
      "channel": "v9 Videos",
-     "seconds": 8043,
+     "seconds": 7986,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1793322,
+   "title": "College Bullodu",
+   "year": 1992,
+   "poster": null,
+   "imdb": "tt0263220",
+   "videos": [
+    {
+     "id": "ooL_-LQ6Sbg",
+     "channel": "v9 Videos",
+     "seconds": 7406,
      "added": "2026-12-08"
     }
    ],
@@ -11344,6 +12532,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1604679,
+   "title": "Bangaru Bava",
+   "year": 1980,
+   "poster": "/hQlA83Xx4pJIp8mRwDMd2bUIXD6.jpg",
+   "imdb": "tt0186853",
+   "videos": [
+    {
+     "id": "S6Rh1fesCnE",
+     "channel": "v9 Videos",
+     "seconds": 6740,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 1275801,
    "title": "Mayalodu",
    "year": 1993,
@@ -11394,6 +12598,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1168655,
+   "title": "Moratodu Namogudu",
+   "year": 1992,
+   "poster": null,
+   "imdb": "tt0318430",
+   "videos": [
+    {
+     "id": "qO9t5Tk9yxA",
+     "channel": "v9 Videos",
+     "seconds": 7306,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 690107,
    "title": "Jayam Manade",
    "year": 1956,
@@ -11404,6 +12624,22 @@
      "id": "6sSizMI02bo",
      "channel": "v9 Videos",
      "seconds": 9602,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 787056,
+   "title": "President Gari Abbayi",
+   "year": 1987,
+   "poster": null,
+   "imdb": "tt0260294",
+   "videos": [
+    {
+     "id": "9UeBD33gmC4",
+     "channel": "Mango Indian Films",
+     "seconds": 8538,
      "added": "2026-12-08"
     }
    ],
@@ -11838,6 +13074,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 765935,
+   "title": "Vendi Thera",
+   "year": 1995,
+   "poster": null,
+   "imdb": null,
+   "videos": [
+    {
+     "id": "Y6zDHWvEV3E",
+     "channel": "v9 Videos",
+     "seconds": 5605,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 1629179,
    "title": "Tandava Krishnudu",
    "year": 1984,
@@ -11958,6 +13210,28 @@
      "id": "f6qhJEt3DTs",
      "channel": "v9 Videos",
      "seconds": 8263,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 279329,
+   "title": "Mahanagaramlo Mayagadu",
+   "year": 1984,
+   "poster": "/qu2KAuGlM0cnqIX84xzHg45V69S.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "82GEWtjNKHs",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 7318,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "OcMmDq-PWew",
+     "channel": "v9 Videos",
+     "seconds": 8238,
      "added": "2026-12-08"
     }
    ],
@@ -12242,6 +13516,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 78840,
+   "title": "Pedarayudu",
+   "year": 1995,
+   "poster": "/n0o8SkHQh8BuDEgXUhRlEYTrV7q.jpg",
+   "imdb": "tt0305952",
+   "videos": [
+    {
+     "id": "qoVnvzkIzSQ",
+     "channel": "v9 Videos",
+     "seconds": 9342,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 1231827,
    "title": "Nakshatra Poratam",
    "year": 1993,
@@ -12344,6 +13634,22 @@
      "id": "jhsBeCx2kKI",
      "channel": "v9 Videos",
      "seconds": 7812,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 611437,
+   "title": "Chemistry of Kariyappa",
+   "year": 2019,
+   "poster": "/zHRcTAHOzV8tbwiGvSwUnnCDw6l.jpg",
+   "imdb": "tt9738388",
+   "videos": [
+    {
+     "id": "ulW-4PxA-Yo",
+     "channel": "Volga Video",
+     "seconds": 7562,
      "added": "2026-12-08"
     }
    ],
@@ -12760,6 +14066,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 578050,
+   "title": "Vajram",
+   "year": 1995,
+   "poster": null,
+   "imdb": "tt0268003",
+   "videos": [
+    {
+     "id": "Rd4-sCow_j4",
+     "channel": "v9 Videos",
+     "seconds": 7524,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 479855,
    "title": "Oye Ninne",
    "year": 2017,
@@ -12840,6 +14162,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 228078,
+   "title": "Shopping Mall",
+   "year": 2010,
+   "poster": "/paLvMyQRQiECxnxBVAloUZPK6ZW.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "VWHChBtjfss",
+     "channel": "Aditya Cinemalu",
+     "seconds": 8826,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 308019,
    "title": "Eduruleni Manishi",
    "year": 2001,
@@ -12863,6 +14201,28 @@
      "channel": "Shalimar Telugu & Hindi",
      "seconds": 8587,
      "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 298536,
+   "title": "Oka Laila Kosam",
+   "year": 2014,
+   "poster": "/2R7f9UNDO1eeViLfkK5rXcCMh3L.jpg",
+   "imdb": "tt3399462",
+   "videos": [
+    {
+     "id": "IFyhgPKpApo",
+     "channel": "Annapurna Studios",
+     "seconds": 8776,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "xQVqKoPsF2c",
+     "channel": "Volga Video",
+     "seconds": 8735,
+     "added": "2026-12-07"
     }
    ],
    "added": "2026-12-08"
@@ -12906,6 +14266,28 @@
      "id": "7zg1OwMpE_0",
      "channel": "Telugu Filmnagar",
      "seconds": 7443,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1666259,
+   "title": "Sri Katna Leelalu",
+   "year": 1985,
+   "poster": "/a73Gx2HhA7VD8xNxMN6gtSOWcH1.jpg",
+   "imdb": "tt10665280",
+   "videos": [
+    {
+     "id": "ukUw_lLUGDw",
+     "channel": "Suresh Productions",
+     "seconds": 9080,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "aqcKzOgnxgk",
+     "channel": "Suresh Productions",
+     "seconds": 8738,
      "added": "2026-12-08"
     }
    ],
@@ -12966,6 +14348,28 @@
      "id": "MrPMCkFnQok",
      "channel": "Mango Videos",
      "seconds": 6258,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 307988,
+   "title": "Agni Putrudu",
+   "year": 1987,
+   "poster": null,
+   "imdb": "tt0257375",
+   "videos": [
+    {
+     "id": "4fLel5m_6jo",
+     "channel": "Annapurna Studios",
+     "seconds": 8032,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "nhAvvAGIIik",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 8032,
      "added": "2026-12-08"
     }
    ],
@@ -13149,6 +14553,40 @@
      "channel": "Telugu Filmnagar",
      "seconds": 6878,
      "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 455358,
+   "title": "Naanna Nenu Naa Boyfriends",
+   "year": 2016,
+   "poster": "/qjEnhed7IEOIhmhvorJzpAeMpPg.jpg",
+   "imdb": "tt6323258",
+   "videos": [
+    {
+     "id": "V4MctfqCIAs",
+     "channel": "Telugu Filmnagar",
+     "seconds": 7984,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "p4ERvkAob9o",
+     "channel": "Telugu Filmnagar",
+     "seconds": 7979,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "bvfz-dI6ySg",
+     "channel": "Telugu Filmnagar",
+     "seconds": 7976,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "1XMrZU7pVXc",
+     "channel": "Shemaroo Telugu",
+     "seconds": 7979,
+     "added": "2026-12-07"
     }
    ],
    "added": "2026-12-08"
@@ -13350,6 +14788,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1371569,
+   "title": "Nata Ratnalu",
+   "year": 2024,
+   "poster": "/q16g7LYduFBItMqt7ifmVGbHunZ.jpg",
+   "imdb": "tt26937930",
+   "videos": [
+    {
+     "id": "lYxzQywAXiw",
+     "channel": "Volga Video",
+     "seconds": 6348,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 800685,
    "title": "Akshara",
    "year": 2021,
@@ -13450,6 +14904,28 @@
    "added": "2026-12-08"
   },
   {
+   "id": 839207,
+   "title": "Ardha Shathabdham",
+   "year": 2021,
+   "poster": "/dUOLkgn2qJiKRyBDHxwbB1sp0LA.jpg",
+   "imdb": "tt12637548",
+   "videos": [
+    {
+     "id": "492wmEw2UV8",
+     "channel": "Telugu Filmnagar",
+     "seconds": 6980,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "zK_uOrn0ZWA",
+     "channel": "Mango Videos",
+     "seconds": 6980,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 610482,
    "title": "Agent Sai Srinivasa Athreya",
    "year": 2019,
@@ -13466,6 +14942,34 @@
      "id": "aUI6ZpDfdtE",
      "channel": "Telugu Filmnagar",
      "seconds": 8734,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1636481,
+   "title": "Dharmasthali",
+   "year": null,
+   "poster": "/yNrOrbbokcXSpvzE98lpJSuKpd8.jpg",
+   "imdb": "tt16710662",
+   "videos": [
+    {
+     "id": "xiMhSbMWbmA",
+     "channel": "Shemaroo Telugu",
+     "seconds": 7192,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "GJPEQ1oCB5I",
+     "channel": "Telugu Filmnagar",
+     "seconds": 7192,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "FSxVHkMYkjc",
+     "channel": "Telugu Filmnagar",
+     "seconds": 7192,
      "added": "2026-12-08"
     }
    ],
@@ -13896,6 +15400,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 463186,
+   "title": "Pelliki Mundu Prema Katha",
+   "year": 2017,
+   "poster": "/uYrdsMc9OzPXd9jJmVAXYrH2NeW.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "3fzHW2JhLMg",
+     "channel": "Volga Video",
+     "seconds": 6693,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 488824,
    "title": "Prematho Mee Karthik",
    "year": 2017,
@@ -14178,6 +15698,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 285936,
+   "title": "Amrutham Chandamama Lo",
+   "year": 2014,
+   "poster": "/erRVcb0vfcOsxHwPaW7z5bZTVPG.jpg",
+   "imdb": "tt6854376",
+   "videos": [
+    {
+     "id": "hAv1TquPfcw",
+     "channel": "Telugu Filmnagar",
+     "seconds": 8359,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 791390,
    "title": "30 Rojullo Preminchadam Ela?",
    "year": 2021,
@@ -14318,6 +15854,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1194996,
+   "title": "Chandamama Raave",
+   "year": 2017,
+   "poster": "/hnNiXoyRAEdNyUfbuGTVn4Jf3iw.jpg",
+   "imdb": "tt7822506",
+   "videos": [
+    {
+     "id": "FeBsmUwBZt4",
+     "channel": "Telugu Filmnagar",
+     "seconds": 7943,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 804916,
    "title": "Gurtunda Seetakalam",
    "year": 2022,
@@ -14344,6 +15896,44 @@
      "id": "DAC1tx4RSss",
      "channel": "Telugu Filmnagar",
      "seconds": 7445,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 401902,
+   "title": "Vennello Hai hai",
+   "year": 2016,
+   "poster": "/6ktYLj7Mb71jQD5arClNHyjo1W.jpg",
+   "imdb": "tt7842086",
+   "videos": [
+    {
+     "id": "yh2ica3Lerc",
+     "channel": "Volga Video",
+     "seconds": 6457,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1355435,
+   "title": "Surigadu",
+   "year": 1992,
+   "poster": "/3o9nN1tQl20bJlf1xWARhRVMQs7.jpg",
+   "imdb": "tt0262781",
+   "videos": [
+    {
+     "id": "IjLiE27hNKc",
+     "channel": "Suresh Productions",
+     "seconds": 8173,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "gI8yanL_VWw",
+     "channel": "Suresh Productions",
+     "seconds": 8137,
      "added": "2026-12-08"
     }
    ],
@@ -14420,6 +16010,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 307769,
+   "title": "Mr. Nookayya",
+   "year": 2012,
+   "poster": "/oS5IMIRVsiO7LBSO56ilCCNVvW4.jpg",
+   "imdb": "tt2304835",
+   "videos": [
+    {
+     "id": "XNxVq5u_RKg",
+     "channel": "Volga Video",
+     "seconds": 8105,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 1267571,
    "title": "Palletoori Pilla",
    "year": 1950,
@@ -14430,6 +16036,22 @@
      "id": "uppbKc7puTw",
      "channel": "Telugu Filmnagar",
      "seconds": 10920,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 779733,
+   "title": "Bhale Donga",
+   "year": 1989,
+   "poster": "/A6zATf8yUsXVMz85zZRqWMsxwbz.jpg",
+   "imdb": "tt1300343",
+   "videos": [
+    {
+     "id": "HgqcC6dyWqo",
+     "channel": "Volga Video",
+     "seconds": 9048,
      "added": "2026-12-08"
     }
    ],
@@ -14480,16 +16102,28 @@
    "added": "2026-12-08"
   },
   {
-   "id": 279479,
-   "title": "Saahasa Veerudu Saagara Kanya",
-   "year": 1996,
-   "poster": "/AeSToYqGSK3cFu4eQ1qFZv9NHSr.jpg",
-   "imdb": "tt0368233",
+   "id": 300752,
+   "title": "Oka Criminal Premakatha",
+   "year": 2014,
+   "poster": null,
+   "imdb": null,
    "videos": [
     {
-     "id": "aYWBrSHDX3E",
+     "id": "eG1Wq5VO4F4",
+     "channel": "Shemaroo Telugu",
+     "seconds": 6983,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "piXXqT5VfqY",
+     "channel": "Shemaroo Telugu",
+     "seconds": 6983,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "ODDfLPfbZgw",
      "channel": "Telugu Filmnagar",
-     "seconds": 8353,
+     "seconds": 7018,
      "added": "2026-12-08"
     }
    ],
@@ -14610,6 +16244,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 1684384,
+   "title": "Genius",
+   "year": 2012,
+   "poster": "/8k6XbDrI1Tm98YXruXjfO0KxD6y.jpg",
+   "imdb": "tt6925204",
+   "videos": [
+    {
+     "id": "5UeA1j9wmpE",
+     "channel": "Telugu Filmnagar",
+     "seconds": 8572,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 307716,
    "title": "Akka Chellelu",
    "year": 1970,
@@ -14620,6 +16270,38 @@
      "id": "qYWSW7gDjlU",
      "channel": "Mango Videos",
      "seconds": 8800,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 808723,
+   "title": "Rendu Jella Seetha",
+   "year": 1983,
+   "poster": null,
+   "imdb": "tt0261227",
+   "videos": [
+    {
+     "id": "7KjEU86bf3M",
+     "channel": "Shemaroo Telugu",
+     "seconds": 7499,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1142232,
+   "title": "Boys and Girls",
+   "year": 2007,
+   "poster": "/gIYDFAXjvffMqjdR026mdTjgGRo.jpg",
+   "imdb": "tt4779430",
+   "videos": [
+    {
+     "id": "Pit6Yh9h1lI",
+     "channel": "Shemaroo Telugu",
+     "seconds": 6305,
      "added": "2026-12-08"
     }
    ],
@@ -14684,6 +16366,22 @@
      "id": "ij5_LLl3WLw",
      "channel": "Telugu Filmnagar",
      "seconds": 8556,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 568137,
+   "title": "Anaganaga O Premakatha",
+   "year": 2018,
+   "poster": "/rncalz67UfzTNMuEoMNmtzXri9y.jpg",
+   "imdb": "tt9461496",
+   "videos": [
+    {
+     "id": "3svz_oBkTP4",
+     "channel": "Telugu Filmnagar",
+     "seconds": 7509,
      "added": "2026-12-08"
     }
    ],
@@ -14804,6 +16502,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 279363,
+   "title": "Mogudu Kaavali",
+   "year": 1980,
+   "poster": "/5SIXMPsLJRLeRLPgJV8j8U9s2bN.jpg",
+   "imdb": "tt0246081",
+   "videos": [
+    {
+     "id": "vvctz9msxrA",
+     "channel": "Mango Videos",
+     "seconds": 7467,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 281616,
    "title": "Raraju",
    "year": 2006,
@@ -14878,6 +16592,22 @@
      "id": "Cf2n-23zEzc",
      "channel": "Mango Videos",
      "seconds": 9875,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1301220,
+   "title": "Chandipriya",
+   "year": 1980,
+   "poster": "/7VFl1hZAzTFm8ZNNhaVSRHhBzyW.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "MXPKfP_aVr0",
+     "channel": "Mango Videos",
+     "seconds": 8662,
      "added": "2026-12-08"
     }
    ],
@@ -15068,6 +16798,28 @@
    "added": "2026-12-08"
   },
   {
+   "id": 729872,
+   "title": "3 mukhi",
+   "year": 2018,
+   "poster": "/pKnRSc92665iSAfdJQeS2B0MwaG.jpg",
+   "imdb": "tt8302502",
+   "videos": [
+    {
+     "id": "Ymrp-q_j7Ok",
+     "channel": "Telugu Filmnagar",
+     "seconds": 6856,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "TX3JP5_Lbqw",
+     "channel": "Telugu Filmnagar",
+     "seconds": 6884,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 716960,
    "title": "Sriramudinta Srikrishnudanta",
    "year": 2017,
@@ -15154,6 +16906,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 598822,
+   "title": "Nuvvu Thopu Raa",
+   "year": 2019,
+   "poster": "/7cm9qv6vBuYo25oF2UjBrlPsEtg.jpg",
+   "imdb": "tt7693236",
+   "videos": [
+    {
+     "id": "HtXTbrYqWmI",
+     "channel": "Telugu Filmnagar",
+     "seconds": 8459,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 604042,
    "title": "Vetapalem",
    "year": 2016,
@@ -15164,6 +16932,22 @@
      "id": "VlQal8ElD6Y",
      "channel": "Telugu Filmnagar",
      "seconds": 7578,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 1232503,
+   "title": "Egise Taara Juvvalu",
+   "year": 2017,
+   "poster": null,
+   "imdb": "tt10017460",
+   "videos": [
+    {
+     "id": "AFuDlXYmD-E",
+     "channel": "Telugu Filmnagar",
+     "seconds": 5785,
      "added": "2026-12-08"
     }
    ],
@@ -15250,6 +17034,22 @@
      "id": "0K_OmWXyiAo",
      "channel": "Telugu Filmnagar",
      "seconds": 6384,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 428663,
+   "title": "Bommala Ramaram",
+   "year": 2016,
+   "poster": null,
+   "imdb": "tt7909868",
+   "videos": [
+    {
+     "id": "iK4KPFTl_hU",
+     "channel": "Telugu Filmnagar",
+     "seconds": 8080,
      "added": "2026-12-08"
     }
    ],
@@ -15352,6 +17152,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 730237,
+   "title": "Samaram",
+   "year": 2019,
+   "poster": "/3TUWnBiphAgoCgiLoEuAywBXLHO.jpg",
+   "imdb": "tt11472256",
+   "videos": [
+    {
+     "id": "v-lzzIpFTOI",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 9124,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 1360945,
    "title": "Neti Bharatam",
    "year": 1983,
@@ -15394,6 +17210,22 @@
      "id": "VAaXYrhXlTE",
      "channel": "Shalimar Telugu & Hindi",
      "seconds": 7504,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 302236,
+   "title": "Palnati Yudham",
+   "year": 1966,
+   "poster": "/cCdaZhcaeDpNBpUr3sF42ICWCIZ.jpg",
+   "imdb": "tt0259485",
+   "videos": [
+    {
+     "id": "cb23w_aFZu8",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 11086,
      "added": "2026-12-08"
     }
    ],
@@ -15512,6 +17344,38 @@
    "added": "2026-12-08"
   },
   {
+   "id": 676782,
+   "title": "Chilakapacha Kapuram",
+   "year": 1995,
+   "poster": "/v8knN5BS5eUJYypJoettAemz38W.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "XGhKlE9jxME",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 8087,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 279321,
+   "title": "Allulu Vasthunnaru",
+   "year": 1984,
+   "poster": "/hJRdBZHNN3m6raqDgnxvo99Ll4m.jpg",
+   "imdb": "tt0245705",
+   "videos": [
+    {
+     "id": "pGs_E9Wt2gU",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 7764,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 137443,
    "title": "Navvule Navvulu",
    "year": 2007,
@@ -15538,6 +17402,22 @@
      "id": "-ysXfBkLtGQ",
      "channel": "Shalimar Telugu & Hindi",
      "seconds": 7648,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 308078,
+   "title": "Taraka Ramudu",
+   "year": 1997,
+   "poster": "/5m28iMuLl9DFDuQ6aOTxBzLLy17.jpg",
+   "imdb": "tt1579887",
+   "videos": [
+    {
+     "id": "LtDJgjIXhX4",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 8039,
      "added": "2026-12-08"
     }
    ],
@@ -15614,6 +17494,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 808788,
+   "title": "Mogudu Pellalu",
+   "year": 1985,
+   "poster": null,
+   "imdb": "tt0276337",
+   "videos": [
+    {
+     "id": "b1aBtt7HPac",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 7955,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 279299,
    "title": "Veta",
    "year": 1986,
@@ -15656,6 +17552,22 @@
      "id": "8kWXQjv2WlE",
      "channel": "Shalimar Telugu & Hindi",
      "seconds": 9040,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 80939,
+   "title": "Ankusham",
+   "year": 1990,
+   "poster": "/zgtQJLgKTh3o78r9VhFrDBtV2lE.jpg",
+   "imdb": "tt0250213",
+   "videos": [
+    {
+     "id": "LD8i9q4jKP4",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 7810,
      "added": "2026-12-08"
     }
    ],
@@ -15774,22 +17686,6 @@
    "added": "2026-12-08"
   },
   {
-   "id": 66342,
-   "title": "Rudraveena",
-   "year": 1988,
-   "poster": "/eJrcSDsXmHrazUeQfCluZLqd0uT.jpg",
-   "imdb": "tt0155124",
-   "videos": [
-    {
-     "id": "gt9zL2QI7JU",
-     "channel": "Shalimar Telugu & Hindi",
-     "seconds": 9523,
-     "added": "2026-12-08"
-    }
-   ],
-   "added": "2026-12-08"
-  },
-  {
    "id": 1810601,
    "title": "Ragile Gundelu",
    "year": 1985,
@@ -15800,6 +17696,22 @@
      "id": "5I7klA06a6M",
      "channel": "Shalimar Telugu & Hindi",
      "seconds": 7656,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 305861,
+   "title": "Shubhodayam",
+   "year": 1980,
+   "poster": "/tZ3zuiVMr6Pc0CopEShSBWfEs4f.jpg",
+   "imdb": "tt0269922",
+   "videos": [
+    {
+     "id": "hVtb1ykvu2s",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 8734,
      "added": "2026-12-08"
     }
    ],
@@ -15976,6 +17888,38 @@
      "id": "LKwHwiZulBI",
      "channel": "Shalimar Telugu & Hindi",
      "seconds": 8385,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 137448,
+   "title": "Nee Sukhame Ne Koruthunna",
+   "year": 2008,
+   "poster": "/ukpaXwiDZPk5eGs9zIOpKmYFsvL.jpg",
+   "imdb": "tt1321440",
+   "videos": [
+    {
+     "id": "ujzYENDjGNw",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 8548,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 308102,
+   "title": "Kubusam",
+   "year": 2002,
+   "poster": "/7Wx6gxn9zfXKc26S7gctJFsTEh0.jpg",
+   "imdb": null,
+   "videos": [
+    {
+     "id": "UZGwNmFCXxU",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 9122,
      "added": "2026-12-08"
     }
    ],
@@ -16286,6 +18230,22 @@
    "added": "2026-12-08"
   },
   {
+   "id": 307742,
+   "title": "Ammayilu Abbayilu",
+   "year": 2003,
+   "poster": "/i9I5aFU8x8VIgemiYl9TPwJB55q.jpg",
+   "imdb": "tt3402570",
+   "videos": [
+    {
+     "id": "8su7b0rUO2k",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 9721,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": 1191779,
    "title": "Evandi Aavida Vachindi",
    "year": 1993,
@@ -16312,22 +18272,6 @@
      "id": "_CqNyYfcreo",
      "channel": "Shalimar Telugu & Hindi",
      "seconds": 8753,
-     "added": "2026-12-08"
-    }
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": 279126,
-   "title": "Rudranetra",
-   "year": 1989,
-   "poster": "/n0JyOoTR8OfRef0YBVmv8CBMjae.jpg",
-   "imdb": "tt0246204",
-   "videos": [
-    {
-     "id": "tdwWrt7qoc0",
-     "channel": "Shalimar Telugu & Hindi",
-     "seconds": 7505,
      "added": "2026-12-08"
     }
    ],
@@ -16648,6 +18592,54 @@
      "id": "pJsLxCwwzSM",
      "channel": "Shalimar Telugu & Hindi",
      "seconds": 9640,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 281864,
+   "title": "SriSailam",
+   "year": 2008,
+   "poster": null,
+   "imdb": null,
+   "videos": [
+    {
+     "id": "r8nZwbVaR3U",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 9090,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 117039,
+   "title": "Chedugudu",
+   "year": 2008,
+   "poster": null,
+   "imdb": "tt1582484",
+   "videos": [
+    {
+     "id": "-6DE0kVd5K4",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 8235,
+     "added": "2026-12-08"
+    }
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": 303908,
+   "title": "Maa Iddari Madya",
+   "year": 2006,
+   "poster": "/pwJq5Y5mRH7FOvogZetFByxVmP4.jpg",
+   "imdb": "tt1311074",
+   "videos": [
+    {
+     "id": "Z30xQlIkYQ8",
+     "channel": "Shalimar Telugu & Hindi",
+     "seconds": 7105,
      "added": "2026-12-08"
     }
    ],
@@ -19422,22 +21414,6 @@
    "added": "2026-12-07"
   },
   {
-   "id": 455358,
-   "title": "Naanna Nenu Naa Boyfriends",
-   "year": 2016,
-   "poster": "/qjEnhed7IEOIhmhvorJzpAeMpPg.jpg",
-   "imdb": "tt6323258",
-   "videos": [
-    {
-     "id": "1XMrZU7pVXc",
-     "channel": "Shemaroo Telugu",
-     "seconds": 7979,
-     "added": "2026-12-07"
-    }
-   ],
-   "added": "2026-12-07"
-  },
-  {
    "id": 626994,
    "title": "Yuvaraju",
    "year": 1982,
@@ -21056,22 +23032,6 @@
    "added": "2026-12-07"
   },
   {
-   "id": 298536,
-   "title": "Oka Laila Kosam",
-   "year": 2014,
-   "poster": "/2R7f9UNDO1eeViLfkK5rXcCMh3L.jpg",
-   "imdb": "tt3399462",
-   "videos": [
-    {
-     "id": "xQVqKoPsF2c",
-     "channel": "Volga Video",
-     "seconds": 8735,
-     "added": "2026-12-07"
-    }
-   ],
-   "added": "2026-12-07"
-  },
-  {
    "id": 87681,
    "title": "Major Chandrakanth",
    "year": 1993,
@@ -21681,6 +23641,15 @@
    "could_be": [
     "Rakshasudu (2019) tmdb 606224",
     "Rakshasudu (1986) tmdb 279300"
+   ]
+  },
+  {
+   "video": "djhDp7LbuSs",
+   "channel": "Mango Videos",
+   "title": "Mugguru Monagalu Telugu Full Movie",
+   "could_be": [
+    "Mugguru Monagallu (1994) tmdb 279116",
+    "Mugguru Monagallu (2021) tmdb 880913"
    ]
   },
   {

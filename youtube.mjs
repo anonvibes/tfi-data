@@ -58,8 +58,11 @@ export function parseTitle(t) {
   const alt = clean(name.replace(/\b(old|classic|horror|thriller|action|love|romantic|comedy|family|drama|entertainer|crime|suspense|emotional|south|indian)\b/gi, " "));
   return { name, alt: alt !== name ? alt : null, year: year ? Number(year) : null };
 }
-const norm = (s) => String(s || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]/g, "")
-  .replace(/aa/g, "a").replace(/ee/g, "i").replace(/oo/g, "u").replace(/th/g, "t").replace(/dh/g, "d").replace(/w/g, "v");
+// Telugu names are spelt many ways in English: "Yudham" / "Yuddhamu", "Gowri" / "Gouri". Each word: th->t, dh->d,
+// w->v, ov->ou, ee->i, oo->u, doubled letters once (aa->a), and a final "u" dropped.
+const norm = (s) => String(s || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9 ]/g, "").split(/\s+/)
+  .map((w) => w.replace(/th/g, "t").replace(/dh/g, "d").replace(/w/g, "v").replace(/ov/g, "ou").replace(/ee/g, "i").replace(/oo/g, "u")
+    .replace(/([a-z])\1+/g, "$1").replace(/(.{3,})u$/, "$1")).join("");
 
 // One video -> { tmdb } | { review: [...] } | { no: "why" }; `looked` when TMDB was asked (only those are remembered)
 async function match(video) {
@@ -69,12 +72,17 @@ async function match(video) {
   const { name: asIs, alt, year } = parseTitle(video.title);
   if (asIs.length < 2) return { no: "no title" };
   let te = [], name = asIs;
-  for (const q of [asIs, alt].filter((x) => x && x.length >= 2)) {
+  // Last try: the name without its last word, as TMDB finds nothing when one word is spelt differently ("Sri
+  // Krishnarjuna Yudham" finds nothing; "Sri Krishnarjuna" finds "Sri Krishnarjuna Yuddhamu"). The title still has to be the same.
+  const words = asIs.split(" "), shorter = words.length >= 2 ? words.slice(0, -1).join(" ") : null;
+  for (const [q, want] of [[asIs, asIs], [alt, alt], [shorter, asIs]].filter(([x]) => x && x.length >= 2)) {
     const r = await tmdb("/search/movie", { query: q, ...(year ? { year } : {}) });
     // the same title, or its part before a colon ("Baahubali 2" is "Baahubali 2: The Conclusion")
-    const same = (t) => !!t && (norm(t) === norm(q) || norm(t.split(/\s*[:–]\s*/)[0]) === norm(q));
-    te = (r?.results || []).filter((m) => m.original_language === "te" && (same(m.title) || same(m.original_title)));
-    name = q;
+    const same = (t) => !!t && (norm(t) === norm(want) || norm(t.split(/\s*[:–]\s*/)[0]) === norm(want));
+    // TMDB marks some old Telugu films English or no language ("Bhale Rangadu" 1969): they count only when the cast confirms it (below)
+    te = (r?.results || []).filter((m) => ["te", "en", "xx", ""].includes(m.original_language || "") && (same(m.title) || same(m.original_title)))
+      .map((m) => ({ ...m, needCast: m.original_language !== "te" }));
+    name = want;
     if (te.length) break;
   }
   if (!te.length) return { looked: true, no: `no Telugu film "${name}"${year ? ` (${year})` : ""}` };
@@ -82,7 +90,7 @@ async function match(video) {
   // actors ("| Suriya, Anushka |"), one of them has to be in the film's cast: a dubbed film with the same Telugu name
   // as an old Telugu film is not that film.
   const actors = video.title.split(/\s*(?:\|\||\||｜|\s-\s|–|—)\s*/).slice(1).flatMap((s) => s.split(/\s*,\s*|\s+&\s+/))
-    .map(norm).filter((a) => a.length >= 4 && !/telugu|movie|video|volga|balaji|full|latest|new|hd|4k/.test(a));
+    .filter((a) => !/telugu|movie|video|volga|balaji|full|latest|new|hd|4k/i.test(a)).map(norm).filter((a) => a.length >= 4);
   const fits = [];
   for (const m of te.slice(0, 4)) {
     const d = await tmdb(`/movie/${m.id}`, { append_to_response: "credits" });
@@ -92,6 +100,7 @@ async function match(video) {
     const cast = (d.credits?.cast || []).slice(0, 15).map((c) => norm(c.name)).filter((c) => c.length >= 4);
     const castMatch = actors.filter((a) => cast.some((c) => c.includes(a) || a.includes(c))).length; // how many named actors are in it
     if (actors.length && cast.length && !castMatch) continue;
+    if (m.needCast && !castMatch) continue;
     fits.push({ id: d.id, title: d.title, year: Number((d.release_date || "").slice(0, 4)) || null, poster: d.poster_path || null,
       imdb: /^tt\d+$/.test(d.imdb_id || "") ? d.imdb_id : null, castMatch });
   }
