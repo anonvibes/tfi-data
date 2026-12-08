@@ -1,5 +1,5 @@
 {
- "note": "Films the addon gives its own page (id tfiyt:<slug>) because TMDB doesn't have them: old Telugu classics from sources the user chose (Divya Media). Checked by hand 2026-12-08: title, year (Wikidata or known; null when unsure), cast from the video title. Possible dubs left out.",
+ "note": "Films the addon gives its own page (id tfiyt:<slug>) because TMDB doesn't have them: old Telugu classics from sources the user chose (Divya Media). Checked by hand 2026-12-08: title, year (Wikidata or known; the rest given by the user 2026-12-08), cast from the video title. Possible dubs left out.",
  "films": [
   {
    "slug": "kutumba-gauravam-1957",
@@ -349,9 +349,9 @@
    ]
   },
   {
-   "slug": "maa-inti-velugu",
+   "slug": "maa-inti-velugu-1972",
    "title": "Maa Inti Velugu",
-   "year": null,
+   "year": 1972,
    "cast": [
     "Krishna",
     "Anjali Devi",
@@ -366,9 +366,9 @@
    ]
   },
   {
-   "slug": "chitikela-pandiri",
+   "slug": "chitikela-pandiri-1993",
    "title": "Chitikela Pandiri",
-   "year": null,
+   "year": 1993,
    "cast": [
     "Chandra Mohan",
     "Prabha",
@@ -400,9 +400,9 @@
    ]
   },
   {
-   "slug": "aayudham",
+   "slug": "aayudham-1990",
    "title": "Aayudham",
-   "year": null,
+   "year": 1990,
    "cast": [
     "Krishna",
     "Ramesh Babu",
@@ -435,9 +435,9 @@
    ]
   },
   {
-   "slug": "samajamlo-sthree",
+   "slug": "samajamlo-sthree-1986",
    "title": "Samajamlo Sthree",
-   "year": null,
+   "year": 1986,
    "cast": [
     "Suman",
     "Vijayashanti",
@@ -470,9 +470,9 @@
    ]
   },
   {
-   "slug": "seeta-geeta-daatithe",
+   "slug": "seeta-geeta-daatithe-1977",
    "title": "Seeta Geeta Daatithe",
-   "year": null,
+   "year": 1977,
    "cast": [
     "Sridhar",
     "Chakrapani",
@@ -487,9 +487,9 @@
    ]
   },
   {
-   "slug": "sri-saila-bramarambika-kataksham",
+   "slug": "sri-saila-bramarambika-kataksham-1991",
    "title": "Sri Saila Bramarambika Kataksham",
-   "year": null,
+   "year": 1991,
    "cast": [
     "K.R Vijaya",
     "Narasimha Raju"
@@ -520,9 +520,9 @@
    ]
   },
   {
-   "slug": "dharma-patni",
+   "slug": "dharma-patni-1969",
    "title": "Dharma Patni",
-   "year": null,
+   "year": 1969,
    "cast": [
     "Jaggayya",
     "Devika",
@@ -537,9 +537,9 @@
    ]
   },
   {
-   "slug": "paduka-pattabhishekam",
+   "slug": "paduka-pattabhishekam-1966",
    "title": "Paduka Pattabhishekam",
-   "year": null,
+   "year": 1966,
    "cast": [
     "Kanta Rao",
     "Krishna Kumari"
@@ -553,9 +553,9 @@
    ]
   },
   {
-   "slug": "marapurani-talli",
+   "slug": "marapurani-talli-1972",
    "title": "Marapurani Talli",
-   "year": null,
+   "year": 1972,
    "cast": [
     "Krishna",
     "Vanisri"
@@ -586,9 +586,9 @@
    ]
   },
   {
-   "slug": "badai-basavayya",
+   "slug": "badai-basavayya-1980",
    "title": "Badai Basavayya",
-   "year": null,
+   "year": 1980,
    "cast": [
     "Chandra Mohan",
     "Kavitha",
@@ -707,9 +707,9 @@
    ]
   },
   {
-   "slug": "sri-vasavi-kanyaka-parameswari-mahathyam",
+   "slug": "sri-vasavi-kanyaka-parameswari-mahathyam-1980",
    "title": "Sri Vasavi Kanyaka Parameswari Mahathyam",
-   "year": null,
+   "year": 1980,
    "cast": [
     "Narasimha Raju",
     "Jayamalini"
@@ -723,9 +723,9 @@
    ]
   },
   {
-   "slug": "devi-lalithamba",
+   "slug": "devi-lalithamba-1973",
    "title": "Devi Lalithamba",
-   "year": null,
+   "year": 1973,
    "cast": [
     "K.R. Vijaya",
     "Allu Ramalingaiah",
@@ -1028,9 +1028,9 @@
    ]
   },
   {
-   "slug": "kanne-vayasu",
+   "slug": "kanne-vayasu-1973",
    "title": "Kanne Vayasu",
-   "year": null,
+   "year": 1973,
    "cast": [
     "Roja Ramani",
     "Sharath Babu"
@@ -1227,9 +1227,9 @@
    ]
   },
   {
-   "slug": "aasha-jyothi",
+   "slug": "aasha-jyothi-1981",
    "title": "Aasha Jyothi",
-   "year": null,
+   "year": 1981,
    "cast": [
     "Murali Mohan",
     "Sujatha",
@@ -1244,9 +1244,9 @@
    ]
   },
   {
-   "slug": "devudichina-bartha",
+   "slug": "devudichina-bartha-1968",
    "title": "Devudichina Bartha",
-   "year": null,
+   "year": 1968,
    "cast": [
     "Kantha Rao",
     "Rajanala",
@@ -1262,9 +1262,9 @@
    ]
   },
   {
-   "slug": "raju-rani-jackie",
+   "slug": "raju-rani-jackie-1983",
    "title": "Raju Rani Jackie",
-   "year": null,
+   "year": 1983,
    "cast": [
     "Chandra Mohan",
     "Radhika",
@@ -1279,9 +1279,9 @@
    ]
   },
   {
-   "slug": "anna-chellelu",
+   "slug": "anna-chellelu-1988",
    "title": "Anna Chellelu",
-   "year": null,
+   "year": 1988,
    "cast": [
     "Sobhan Babu",
     "Radhika",
@@ -1331,9 +1331,9 @@
    ]
   },
   {
-   "slug": "muthaiduva",
+   "slug": "muthaiduva-1979",
    "title": "Muthaiduva",
-   "year": null,
+   "year": 1979,
    "cast": [
     "Krishna",
     "Jayachitra",
@@ -1385,9 +1385,9 @@
    ]
   },
   {
-   "slug": "prachanda-bharatham",
+   "slug": "prachanda-bharatham-1988",
    "title": "Prachanda Bharatham",
-   "year": null,
+   "year": 1988,
    "cast": [
     "Krishnam Raju",
     "Gautami",
@@ -1403,9 +1403,9 @@
    ]
   },
   {
-   "slug": "loguttu-perumallakeruka",
+   "slug": "loguttu-perumallakeruka-1966",
    "title": "Loguttu Perumallakeruka",
-   "year": null,
+   "year": 1966,
    "cast": [
     "Sobhan Babu",
     "Geethanjali",

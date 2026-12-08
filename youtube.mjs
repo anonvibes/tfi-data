@@ -199,7 +199,8 @@ for (const ch of channels) {
 
 // Newest first: a film is as new as its newest upload. Within a film, the upload from the top-tier channel first.
 const tierOf = Object.fromEntries(channels.map((c) => [c.name, c.tier]));
-const list = [...films.values()]
+// Years TMDB doesn't give (no release date), found by hand: youtube-channels.json "film_years" { tmdb id: { year } }
+const list = [...films.values()].map((f) => ({ ...f, year: f.year || channelFile.film_years?.[f.id]?.year || null }))
   .map((f) => ({ ...f, videos: f.videos.sort((a, b) => tierOf[a.channel] - tierOf[b.channel] || b.added.localeCompare(a.added)) }))
   .map((f) => ({ ...f, added: f.videos.map((v) => v.added).sort().pop() }))
   .sort((a, b) => b.added.localeCompare(a.added) || (rank.get(a.id) ?? Infinity) - (rank.get(b.id) ?? Infinity) || a.title.localeCompare(b.title));

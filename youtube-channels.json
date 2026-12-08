@@ -206,5 +206,67 @@
       "tmdb": null,
       "note": "Shatruvu (Srikanth): not on TMDB"
     }
-  ]
+  ],
+  "film_years": {
+    "429767": {
+      "year": 2013,
+      "title": "Pelli Pustakam",
+      "src": "Wikipedia, Pelli Pustakam (2013 film)"
+    },
+    "684150": {
+      "year": 2009,
+      "title": "Indumathi",
+      "src": "Wikipedia, Telugu films of 2009"
+    },
+    "901176": {
+      "year": 2002,
+      "title": "Naga Pratista",
+      "src": "Wikipedia, Telugu films of 2002"
+    },
+    "930440": {
+      "year": 2011,
+      "title": "Keratam",
+      "src": "Wikipedia, Telugu films of 2011"
+    },
+    "935297": {
+      "year": 1999,
+      "title": "Swapna Lokam",
+      "src": "Wikipedia, Telugu films of 1999"
+    },
+    "1160103": {
+      "year": 1980,
+      "title": "Chesina Basalu",
+      "src": "Wikipedia, Telugu films of 1980"
+    },
+    "1370311": {
+      "year": 1976,
+      "title": "Raja (Sobhan Babu, K. Raghavendra Rao)",
+      "src": "known"
+    },
+    "1636481": {
+      "year": 2022,
+      "title": "Dharmasthali",
+      "src": "the user"
+    },
+    "1682401": {
+      "year": 1975,
+      "title": "Devudu Chesina Pelli",
+      "src": "Wikipedia, Telugu films of 1975"
+    },
+    "1751013": {
+      "year": 1979,
+      "title": "Muddula Koduku (ANR, Sridevi)",
+      "src": "the user"
+    },
+    "1822681": {
+      "year": 1960,
+      "title": "Deepavali",
+      "src": "Wikipedia, Deepavali (1960 film)"
+    },
+    "1836653": {
+      "year": 1995,
+      "title": "Errodu",
+      "src": "the user"
+    }
+  }
 }

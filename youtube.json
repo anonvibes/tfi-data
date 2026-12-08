@@ -2571,7 +2571,7 @@
   {
    "id": 1160103,
    "title": "Chesina basalu",
-   "year": null,
+   "year": 1980,
    "poster": null,
    "imdb": "tt1360857",
    "videos": [
@@ -2609,7 +2609,7 @@
   {
    "id": 1822681,
    "title": "Deepavali",
-   "year": null,
+   "year": 1960,
    "poster": null,
    "imdb": "tt0331986",
    "videos": [
@@ -3927,7 +3927,7 @@
   {
    "id": 1836653,
    "title": "Errodu",
-   "year": null,
+   "year": 1995,
    "poster": "/lUeIulr4a7WwLCRyIcrhZlTpwQQ.jpg",
    "imdb": "tt1579763",
    "videos": [
@@ -6015,7 +6015,7 @@
   {
    "id": 1682401,
    "title": "Devudu Chesina Pelli",
-   "year": null,
+   "year": 1975,
    "poster": null,
    "imdb": null,
    "videos": [
@@ -6691,7 +6691,7 @@
   {
    "id": 1370311,
    "title": "Raja",
-   "year": null,
+   "year": 1976,
    "poster": null,
    "imdb": "tt0258070",
    "videos": [
@@ -9441,7 +9441,7 @@
   {
    "id": 935297,
    "title": "Swapna Lokam",
-   "year": null,
+   "year": 1999,
    "poster": null,
    "imdb": null,
    "videos": [
@@ -10691,7 +10691,7 @@
   {
    "id": 901176,
    "title": "Naga Pratista",
-   "year": null,
+   "year": 2002,
    "poster": null,
    "imdb": null,
    "videos": [
@@ -15415,7 +15415,7 @@
   {
    "id": 1636481,
    "title": "Dharmasthali",
-   "year": null,
+   "year": 2022,
    "poster": "/yNrOrbbokcXSpvzE98lpJSuKpd8.jpg",
    "imdb": "tt16710662",
    "videos": [
@@ -16903,7 +16903,7 @@
   {
    "id": 1751013,
    "title": "Muddula Koduku",
-   "year": null,
+   "year": 1979,
    "poster": null,
    "imdb": "tt0263763",
    "videos": [
@@ -17441,7 +17441,7 @@
   {
    "id": 429767,
    "title": "Pelli Pustakam",
-   "year": null,
+   "year": 2013,
    "poster": null,
    "imdb": "tt8890144",
    "videos": [
@@ -18445,7 +18445,7 @@
   {
    "id": 684150,
    "title": "Indumathi",
-   "year": null,
+   "year": 2009,
    "poster": "/nNV1px6qiQXHCmltHtITBRUjhnk.jpg",
    "imdb": "tt8736910",
    "videos": [
@@ -19705,7 +19705,7 @@
   {
    "id": 930440,
    "title": "Keratam",
-   "year": null,
+   "year": 2011,
    "poster": null,
    "imdb": null,
    "videos": [
@@ -24446,9 +24446,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "maa-inti-velugu",
+   "slug": "maa-inti-velugu-1972",
    "title": "Maa Inti Velugu",
-   "year": null,
+   "year": 1972,
    "cast": [
     "Krishna",
     "Anjali Devi",
@@ -24464,9 +24464,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "chitikela-pandiri",
+   "slug": "chitikela-pandiri-1993",
    "title": "Chitikela Pandiri",
-   "year": null,
+   "year": 1993,
    "cast": [
     "Chandra Mohan",
     "Prabha",
@@ -24500,9 +24500,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "aayudham",
+   "slug": "aayudham-1990",
    "title": "Aayudham",
-   "year": null,
+   "year": 1990,
    "cast": [
     "Krishna",
     "Ramesh Babu",
@@ -24537,9 +24537,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "samajamlo-sthree",
+   "slug": "samajamlo-sthree-1986",
    "title": "Samajamlo Sthree",
-   "year": null,
+   "year": 1986,
    "cast": [
     "Suman",
     "Vijayashanti",
@@ -24574,9 +24574,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "seeta-geeta-daatithe",
+   "slug": "seeta-geeta-daatithe-1977",
    "title": "Seeta Geeta Daatithe",
-   "year": null,
+   "year": 1977,
    "cast": [
     "Sridhar",
     "Chakrapani",
@@ -24592,9 +24592,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "sri-saila-bramarambika-kataksham",
+   "slug": "sri-saila-bramarambika-kataksham-1991",
    "title": "Sri Saila Bramarambika Kataksham",
-   "year": null,
+   "year": 1991,
    "cast": [
     "K.R Vijaya",
     "Narasimha Raju"
@@ -24627,9 +24627,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "dharma-patni",
+   "slug": "dharma-patni-1969",
    "title": "Dharma Patni",
-   "year": null,
+   "year": 1969,
    "cast": [
     "Jaggayya",
     "Devika",
@@ -24645,9 +24645,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "paduka-pattabhishekam",
+   "slug": "paduka-pattabhishekam-1966",
    "title": "Paduka Pattabhishekam",
-   "year": null,
+   "year": 1966,
    "cast": [
     "Kanta Rao",
     "Krishna Kumari"
@@ -24662,9 +24662,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "marapurani-talli",
+   "slug": "marapurani-talli-1972",
    "title": "Marapurani Talli",
-   "year": null,
+   "year": 1972,
    "cast": [
     "Krishna",
     "Vanisri"
@@ -24697,9 +24697,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "badai-basavayya",
+   "slug": "badai-basavayya-1980",
    "title": "Badai Basavayya",
-   "year": null,
+   "year": 1980,
    "cast": [
     "Chandra Mohan",
     "Kavitha",
@@ -24825,9 +24825,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "sri-vasavi-kanyaka-parameswari-mahathyam",
+   "slug": "sri-vasavi-kanyaka-parameswari-mahathyam-1980",
    "title": "Sri Vasavi Kanyaka Parameswari Mahathyam",
-   "year": null,
+   "year": 1980,
    "cast": [
     "Narasimha Raju",
     "Jayamalini"
@@ -24842,9 +24842,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "devi-lalithamba",
+   "slug": "devi-lalithamba-1973",
    "title": "Devi Lalithamba",
-   "year": null,
+   "year": 1973,
    "cast": [
     "K.R. Vijaya",
     "Allu Ramalingaiah",
@@ -25165,9 +25165,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "kanne-vayasu",
+   "slug": "kanne-vayasu-1973",
    "title": "Kanne Vayasu",
-   "year": null,
+   "year": 1973,
    "cast": [
     "Roja Ramani",
     "Sharath Babu"
@@ -25376,9 +25376,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "aasha-jyothi",
+   "slug": "aasha-jyothi-1981",
    "title": "Aasha Jyothi",
-   "year": null,
+   "year": 1981,
    "cast": [
     "Murali Mohan",
     "Sujatha",
@@ -25394,9 +25394,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "devudichina-bartha",
+   "slug": "devudichina-bartha-1968",
    "title": "Devudichina Bartha",
-   "year": null,
+   "year": 1968,
    "cast": [
     "Kantha Rao",
     "Rajanala",
@@ -25413,9 +25413,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "raju-rani-jackie",
+   "slug": "raju-rani-jackie-1983",
    "title": "Raju Rani Jackie",
-   "year": null,
+   "year": 1983,
    "cast": [
     "Chandra Mohan",
     "Radhika",
@@ -25431,9 +25431,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "anna-chellelu",
+   "slug": "anna-chellelu-1988",
    "title": "Anna Chellelu",
-   "year": null,
+   "year": 1988,
    "cast": [
     "Sobhan Babu",
     "Radhika",
@@ -25486,9 +25486,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "muthaiduva",
+   "slug": "muthaiduva-1979",
    "title": "Muthaiduva",
-   "year": null,
+   "year": 1979,
    "cast": [
     "Krishna",
     "Jayachitra",
@@ -25543,9 +25543,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "prachanda-bharatham",
+   "slug": "prachanda-bharatham-1988",
    "title": "Prachanda Bharatham",
-   "year": null,
+   "year": 1988,
    "cast": [
     "Krishnam Raju",
     "Gautami",
@@ -25562,9 +25562,9 @@
    "added": "2026-12-08"
   },
   {
-   "slug": "loguttu-perumallakeruka",
+   "slug": "loguttu-perumallakeruka-1966",
    "title": "Loguttu Perumallakeruka",
-   "year": null,
+   "year": 1966,
    "cast": [
     "Sobhan Babu",
     "Geethanjali",
