@@ -20,7 +20,10 @@ const MIN_SECONDS = 90 * 60;
 const today = new Date().toISOString().slice(0, 10);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-const channels = JSON.parse(readFileSync(new URL("./youtube-channels.json", import.meta.url), "utf8")).channels;
+const channelFile = JSON.parse(readFileSync(new URL("./youtube-channels.json", import.meta.url), "utf8"));
+const channels = channelFile.channels;
+// TMDB films never to match (dubbed films, or another film of the same name), checked by hand
+const NOT_THESE = new Set((channelFile.not_these_films || []).map((x) => x.tmdb));
 const outPath = new URL("./youtube.json", import.meta.url);
 const seenPath = new URL("./youtube-seen.json", import.meta.url);
 const prev = existsSync(outPath) ? JSON.parse(readFileSync(outPath, "utf8")) : { films: [] };
@@ -92,7 +95,7 @@ async function match(video) {
   const actors = video.title.split(/\s*(?:\|\||\||｜|\s-\s|–|—)\s*/).slice(1).flatMap((s) => s.split(/\s*,\s*|\s+&\s+/))
     .filter((a) => !/telugu|movie|video|volga|balaji|full|latest|new|hd|4k/i.test(a)).map(norm).filter((a) => a.length >= 4);
   const fits = [];
-  for (const m of te.slice(0, 4)) {
+  for (const m of te.filter((x) => !NOT_THESE.has(x.id)).slice(0, 4)) {
     const d = await tmdb(`/movie/${m.id}`, { append_to_response: "credits" });
     if (!d) continue;
     const rt = (d.runtime || 0) * 60;
@@ -142,6 +145,7 @@ for (const ch of channels) {
   for (const [i, v] of videos.entries()) {
     if (v.seconds >= MIN_SECONDS) stats.full_length++;
     let m = seen[v.id];
+    if (m?.tmdb && NOT_THESE.has(m.tmdb.id)) m = null; // look it up again without that film
     if (!m) {
       m = await match(v);
       if (m.looked) { stats.new_lookups++; if (!m.review) seen[v.id] = m.tmdb ? { tmdb: m.tmdb } : { no: m.no }; }

@@ -4,9 +4,9 @@
   "channels": 22,
   "videos": 186969,
   "full_length": 6613,
-  "matched": 1915,
-  "new_lookups": 3524,
-  "films": 1210,
+  "matched": 1911,
+  "new_lookups": 9,
+  "films": 1206,
   "listed": {
    "UCoy3dQzEdq1y2zMnT4pdj3Q": 22452,
    "UC0FXfjJhmlEBjXDcBEkoNCg": 189,
@@ -5236,22 +5236,6 @@
      "id": "s-P4betn0Po",
      "channel": "v9 Videos",
      "seconds": 6243,
-     "added": "2026-12-08"
-    }
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": 848750,
-   "title": "Swayam krushi",
-   "year": 2011,
-   "poster": "/x1devBYRxGtaqSi9e7lwx4jnyHM.jpg",
-   "imdb": "tt4108736",
-   "videos": [
-    {
-     "id": "tlM0T-J--XM",
-     "channel": "Volga Video",
-     "seconds": 7667,
      "added": "2026-12-08"
     }
    ],
@@ -11846,22 +11830,6 @@
    "added": "2026-12-08"
   },
   {
-   "id": 676429,
-   "title": "thoorpu sindhooram",
-   "year": 1990,
-   "poster": "/5myDCPTYYpxTMGzJaWASqQsG3Ik.jpg",
-   "imdb": null,
-   "videos": [
-    {
-     "id": "-2T8f5cI9Yg",
-     "channel": "v9 Videos",
-     "seconds": 8406,
-     "added": "2026-12-08"
-    }
-   ],
-   "added": "2026-12-08"
-  },
-  {
    "id": 54404,
    "title": "Simha",
    "year": 2010,
@@ -13640,22 +13608,6 @@
    "added": "2026-12-08"
   },
   {
-   "id": 611437,
-   "title": "Chemistry of Kariyappa",
-   "year": 2019,
-   "poster": "/zHRcTAHOzV8tbwiGvSwUnnCDw6l.jpg",
-   "imdb": "tt9738388",
-   "videos": [
-    {
-     "id": "ulW-4PxA-Yo",
-     "channel": "Volga Video",
-     "seconds": 7562,
-     "added": "2026-12-08"
-    }
-   ],
-   "added": "2026-12-08"
-  },
-  {
    "id": 592746,
    "title": "Vinara Sodara Veera Kumara",
    "year": 2019,
@@ -14156,22 +14108,6 @@
      "id": "u_rJjdptKZc",
      "channel": "Shalimar Telugu & Hindi",
      "seconds": 9026,
-     "added": "2026-12-08"
-    }
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": 228078,
-   "title": "Shopping Mall",
-   "year": 2010,
-   "poster": "/paLvMyQRQiECxnxBVAloUZPK6ZW.jpg",
-   "imdb": null,
-   "videos": [
-    {
-     "id": "VWHChBtjfss",
-     "channel": "Aditya Cinemalu",
-     "seconds": 8826,
      "added": "2026-12-08"
     }
    ],

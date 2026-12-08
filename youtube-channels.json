@@ -157,5 +157,27 @@
         "PLEWYo4EvHTNhbWWyU7vSxIdMlWJkmfRGI"
       ]
     }
+  ],
+  "not_these_films": [
+    {
+      "tmdb": 848750,
+      "title": "Swayam krushi (2011)",
+      "why": "Kannada film; the uploads are Chiranjeevi's 1987 Swayam Krushi"
+    },
+    {
+      "tmdb": 228078,
+      "title": "Shopping Mall (2010)",
+      "why": "Tamil Angadi Theru, dubbed"
+    },
+    {
+      "tmdb": 676429,
+      "title": "thoorpu sindhooram (1990)",
+      "why": "Tamil film (Karthik, Khushbu), dubbed"
+    },
+    {
+      "tmdb": 611437,
+      "title": "Chemistry of Kariyappa (2019)",
+      "why": "Kannada film, dubbed"
+    }
   ]
 }
