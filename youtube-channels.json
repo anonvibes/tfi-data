@@ -1,5 +1,5 @@
 {
-  "note": "Official YouTube channels whose full Telugu movies go in the 'Free on YouTube' catalog. Approved by the user 2026-12-07 (all tiers). Only videos matching a Telugu-original TMDB film are used. 2026-12-08: the user dropped 13 tier-2/3 channels (TeluguOne, Ganesh Videos, Mallemala TV, Rose, Movie Time Cinema, v9, Telugu Movie Bazaar, Telugu Movie Center, Divya Media, Sri Venkateswara, SAV, iDream). \"playlist\": only that playlist is read (ETV Cinema: its Telugu Full Movies playlist). Bhavani HD Movies came back the same day with only its 2 full-movie playlists (a list of playlists is read together).",
+  "note": "Official YouTube channels whose full Telugu movies go in the 'Free on YouTube' catalog. Approved by the user 2026-12-07 (all tiers). Only videos matching a Telugu-original TMDB film are used. 2026-12-08: the user dropped 13 tier-2/3 channels (TeluguOne, Ganesh Videos, Mallemala TV, Rose, Movie Time Cinema, Sri Venkateswara, SAV, iDream). \"playlist\": only that playlist is read (ETV Cinema: its Telugu Full Movies playlist). Bhavani HD Movies came back the same day with only its 2 full-movie playlists (a list of playlists is read together). Also back the same day, only by the playlists the user gave: v9 Videos (1), Telugu Movie Bazaar (2), Telugu Movie Center (1), Divya Media (21, old classics).",
   "channels": [
     {
       "name": "SriBalajiMovies",
@@ -84,6 +84,59 @@
       "playlist": [
         "PLFBDLoOnasZtH81XFFT_rUha6RqZ0BO-R",
         "PLFBDLoOnasZuSpdq5JRcs2vd6ICccdDBX"
+      ]
+    },
+    {
+      "name": "v9 Videos",
+      "id": "UCTcm_nSNQDjBJHPuauH5DzQ",
+      "tier": 3,
+      "playlist": [
+        "PLv-ycSPYDusFyPRocnNDZzcILC-np3GEW"
+      ]
+    },
+    {
+      "name": "Telugu Movie Bazaar",
+      "id": "UC6hJnPebqxBOvSYmRsQG56w",
+      "tier": 3,
+      "playlist": [
+        "PL_yrkhIVNDh7du7MDF_HH2p1mv8Q14H4u",
+        "PL_yrkhIVNDh6cidyYNYkU_rqm9EMdyI28"
+      ]
+    },
+    {
+      "name": "Telugu Movie Center",
+      "id": "UChqvA7JrBL8TSEwNtK8XU-Q",
+      "tier": 3,
+      "playlist": [
+        "PLbDKc67-ma7VCNOoXO_fYHjG9H2yjN-48"
+      ]
+    },
+    {
+      "name": "Divya Media",
+      "id": "UCb2Li6MyeDqX44_nT66qg-Q",
+      "tier": 3,
+      "playlist": [
+        "PL3w0pGe5tg-VPFW-tBNnYj6wEtdz3J74j",
+        "PL3w0pGe5tg-XSe97Ym72VL543bFuhLj1B",
+        "PL3w0pGe5tg-ULTwfC9tluHuM2JUShmgR5",
+        "PL3w0pGe5tg-WIX7nlKfxZ1EH1e5Upz9kf",
+        "PL3w0pGe5tg-UlISNNmBXOacYWlQ4Exw0O",
+        "PL3w0pGe5tg-VyTleZApjNuR37HYaifBwL",
+        "PL3w0pGe5tg-Wj_Arzc-0lJF-CvpmbjM65",
+        "PL3w0pGe5tg-WwpJqcPk4C4x88zA4O1yOI",
+        "PL3w0pGe5tg-WfsknfCI90td7-q-80PB2z",
+        "PL3w0pGe5tg-VpPDAw9OLnvMoxXli_wR_z",
+        "PL3w0pGe5tg-Uq8DQHho0RQTC4OoYJ7Bmt",
+        "PL3w0pGe5tg-W_Ug31m4dzuflnbW5UVZJb",
+        "PL3w0pGe5tg-UEB_svDkZB8uoLMT1Fc5_2",
+        "PL3w0pGe5tg-WDvy9XfJVinTrVYl3Bgl-F",
+        "PL3w0pGe5tg-UaxA80t1vo_Vdg4d-2znsh",
+        "PL3w0pGe5tg-VU7XrywMION6JXBQpLVTSS",
+        "PL3w0pGe5tg-Ude17f1N0e57inSbL361-X",
+        "PL3w0pGe5tg-X_zMLzqdk8iiF3DECdKNOY",
+        "PL3w0pGe5tg-Va-x5_am_NzR7IEbRLLdWg",
+        "PL3w0pGe5tg-WaYkYSjFd8yX9-C-8ang4N",
+        "PL3w0pGe5tg-WEyVVKgn3aUTE7or4EDexW"
       ]
     }
   ]
