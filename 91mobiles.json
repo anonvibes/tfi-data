@@ -1,6 +1,6 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-08",
+ "changed": "2026-12-09",
  "entries": [
   {
    "title": "Aaram",
@@ -81,6 +81,14 @@
    "origLang": "ta",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/john-doe-movie-224338"
+  },
+  {
+   "title": "L&O - Law and Order",
+   "date": "2026-12-11",
+   "platform": "ManoramaMax",
+   "origLang": "ml",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/law-order-movie-223821"
   },
   {
    "title": "Proxies",
