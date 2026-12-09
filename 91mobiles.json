@@ -1,6 +1,6 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-09",
+ "changed": "2026-12-10",
  "entries": [
   {
    "title": "Aaram",
@@ -33,6 +33,14 @@
    "origLang": "hi",
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/dr-hassan-series-224597"
+  },
+  {
+   "title": "Fall 2: Deadpoint",
+   "date": "2026-12-11",
+   "platform": "Prime Video",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/fall-2-deadpoint-movie-223267"
   },
   {
    "title": "Garfield",
@@ -91,12 +99,28 @@
    "ref": "https://www.91mobiles.com/entertainment/law-order-movie-223821"
   },
   {
+   "title": "Prahaar - The Untold Story of Ujjwal Nikam",
+   "date": "2026-12-11",
+   "platform": "Netflix",
+   "origLang": "hi",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/prahaar-the-untold-story-of-ujjwal-nikam-movie-223213"
+  },
+  {
    "title": "Proxies",
    "date": "2026-12-11",
    "platform": "Netflix",
    "origLang": null,
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/proxies-movie-224533"
+  },
+  {
+   "title": "Shabari",
+   "date": "2026-12-11",
+   "platform": "Prime Video, BookMyShow",
+   "origLang": "kn",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/shabari-movie-224114"
   },
   {
    "title": "Tantara",
@@ -121,6 +145,14 @@
    "origLang": "en",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/tyson-fury-vs-anthony-joshua-movie-224520"
+  },
+  {
+   "title": "Bouma",
+   "date": "2026-12-10",
+   "platform": "Netflix, BookMyShow",
+   "origLang": "ml",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/bouma-movie-224196"
   },
   {
    "title": "Permafrost",
