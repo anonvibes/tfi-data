@@ -1,0 +1,7521 @@
+{
+ "note": "Hand decisions for YouTube videos, made by the user. videos: video id -> {tmdb} (this TMDB film), {own:{title,year,cast}} (own page tfiyt:<slug>, slug from title-year unless given) or {out:reason} (left out). film_years: years for TMDB films that have no date. not_these_films: TMDB films never to match.",
+ "videos": {
+  "hmUo85lOZsw": {
+   "tmdb": 262487,
+   "note": "Rowdy (2014, RGV)"
+  },
+  "Yo_FoLshjmA": {
+   "tmdb": 279300,
+   "note": "Rakshasudu (1986), the user's call"
+  },
+  "x_q_yIbLqFY": {
+   "tmdb": 73996,
+   "note": "Vivaha Bhojanambu (1988), the user's call"
+  },
+  "djhDp7LbuSs": {
+   "out": "Mugguru Monagalu: a dubbed Rajinikanth film (the user)"
+  },
+  "ZyzEW1Vqlag": {
+   "out": "Shatruvu (Srikanth): not on TMDB"
+  },
+  "d_98VsHF8XA": {
+   "tmdb": 80859,
+   "note": "Anthapuram on YouTube = Anthahpuram (1998) on TMDB: spelling"
+  },
+  "Edw6Cba7Hb4": {
+   "own": {
+    "title": "Kutumba Gauravam",
+    "year": 1957,
+    "cast": [
+     "N. T. Rama Rao",
+     "Savitri"
+    ]
+   }
+  },
+  "0QJkpTSNkQY": {
+   "own": {
+    "title": "Vimala",
+    "year": 1960,
+    "cast": [
+     "N. T. Rama Rao",
+     "Savitri",
+     "Gummadi",
+     "Relangi"
+    ]
+   }
+  },
+  "nrZGnExcGng": {
+   "own": {
+    "title": "Taxi Ramudu",
+    "year": 1961,
+    "cast": [
+     "N. T. Rama Rao",
+     "Devika",
+     "Jaggaiah"
+    ]
+   }
+  },
+  "9wt35raPx6Y": {
+   "own": {
+    "title": "Ammayi Pelli",
+    "year": 1974,
+    "cast": [
+     "N. T. Rama Rao",
+     "Bhanumathi",
+     "Gummadi"
+    ]
+   }
+  },
+  "MSLv1n8M8aU": {
+   "own": {
+    "title": "Prameelarjuneeyam",
+    "year": 1965,
+    "cast": [
+     "N. T. Rama Rao",
+     "Saroja Devi",
+     "Kantha Rao"
+    ]
+   }
+  },
+  "xiDJQGFMieM": {
+   "own": {
+    "title": "Shri Krishna Vijayam",
+    "year": 1971,
+    "cast": [
+     "N. T. Rama Rao",
+     "Kantha Rao",
+     "Jayalalitha",
+     "S. V. Ranga Rao"
+    ]
+   }
+  },
+  "d0_IYIFogAg": {
+   "own": {
+    "title": "Uma Chandi Gowri Sankarula Katha",
+    "year": 1968,
+    "cast": [
+     "N. T. Rama Rao",
+     "Saroja Devi",
+     "Relangi",
+     "Ramana Reddy"
+    ]
+   }
+  },
+  "WxY-g9HsnrM": {
+   "own": {
+    "title": "Adrushta Jatakudu",
+    "year": 1971,
+    "cast": [
+     "N. T. Rama Rao",
+     "Vanisri"
+    ]
+   }
+  },
+  "Pn2G0b-6S3I": {
+   "own": {
+    "title": "Raju Peda",
+    "year": 1954,
+    "cast": [
+     "N. T. Rama Rao",
+     "S. V. Ranga Rao",
+     "Relangi"
+    ]
+   }
+  },
+  "QevY8aDfbas": {
+   "own": {
+    "title": "Nindu Dampathulu",
+    "year": 1971,
+    "cast": [
+     "N. T. Rama Rao",
+     "Savitri",
+     "Vijaya Nirmala"
+    ]
+   }
+  },
+  "EvPG3kJCoE8": {
+   "own": {
+    "title": "Nene Monaganni",
+    "year": 1968,
+    "cast": [
+     "N. T. Rama Rao",
+     "Geetanjali",
+     "Raja Babu"
+    ]
+   }
+  },
+  "0RXM8v4ETlw": {
+   "own": {
+    "title": "Anna Thammudu",
+    "year": 1958,
+    "cast": [
+     "N. T. Rama Rao",
+     "Jaggaiah",
+     "Relangi",
+     "Raja Sulochana"
+    ]
+   }
+  },
+  "MuFBJI63NEQ": {
+   "own": {
+    "title": "Manchi Manasuku Manchi Rojulu",
+    "year": 1958,
+    "cast": [
+     "N. T. Rama Rao",
+     "Rajasulochana",
+     "Girija"
+    ]
+   }
+  },
+  "-PgGAAk3q3w": {
+   "tmdb": 420502,
+   "note": "own page before; TMDB has it (same film as another upload)"
+  },
+  "bnvpbopVYQQ": {
+   "own": {
+    "title": "Nindu Manasulu",
+    "year": 1967,
+    "cast": [
+     "N. T. Rama Rao",
+     "Devika",
+     "Vanisri",
+     "Vijayalakshmi"
+    ]
+   }
+  },
+  "Naliy-pivK4": {
+   "own": {
+    "title": "Kalisochina Adrustam",
+    "year": 1968,
+    "cast": [
+     "N. T. Rama Rao",
+     "Kanchana"
+    ]
+   }
+  },
+  "SGpDQWrYgWQ": {
+   "own": {
+    "title": "Dabbuku Lokam Dasoham",
+    "year": 1973,
+    "cast": [
+     "N. T. Rama Rao",
+     "Jamuna",
+     "S. V. Ranga Rao"
+    ]
+   }
+  },
+  "7IaCl3Zop-Y": {
+   "own": {
+    "title": "Rechukka Pagati Chukka",
+    "year": 1959,
+    "cast": [
+     "N. T. Rama Rao",
+     "Janaki",
+     "S. V. Ranga Rao",
+     "Relangi",
+     "Girija"
+    ]
+   }
+  },
+  "fyUTdzpyLLw": {
+   "tmdb": 1687910,
+   "note": "own page before; TMDB has it (same film as another upload)"
+  },
+  "3ioXN-YsWEM": {
+   "tmdb": 307441,
+   "note": "own page before; TMDB has it (same film as another upload)"
+  },
+  "H2wseHwGaW8": {
+   "own": {
+    "title": "Maa Inti Velugu",
+    "year": 1972,
+    "cast": [
+     "Krishna",
+     "Anjali Devi",
+     "Chandrakala"
+    ]
+   }
+  },
+  "HRYiazN8VXU": {
+   "own": {
+    "title": "Chitikela Pandiri",
+    "year": 1993,
+    "cast": [
+     "Chandra Mohan",
+     "Prabha",
+     "Naresh"
+    ]
+   }
+  },
+  "LHPtcqRpiqQ": {
+   "tmdb": 1360941,
+   "note": "own page before; TMDB has it (same film as another upload)"
+  },
+  "r7_x4jSHmvQ": {
+   "own": {
+    "title": "Aayudham",
+    "year": 1990,
+    "cast": [
+     "Krishna",
+     "Ramesh Babu",
+     "Radha",
+     "Vani Vishwanath"
+    ]
+   }
+  },
+  "XQoCGFhGdhQ": {
+   "own": {
+    "title": "Ganga Manga",
+    "year": 1973,
+    "cast": [
+     "Krishna",
+     "Sobhan Babu",
+     "Vanisri"
+    ]
+   }
+  },
+  "-Pm3Rl7KWzY": {
+   "own": {
+    "title": "Samajamlo Sthree",
+    "year": 1986,
+    "cast": [
+     "Suman",
+     "Vijayashanti",
+     "Bhanu Chander"
+    ]
+   }
+  },
+  "61oCPrTSAhk": {
+   "own": {
+    "title": "Sri Rama Katha",
+    "year": 1969,
+    "cast": [
+     "Padmanabham",
+     "Jayalalitha",
+     "Anjali Devi",
+     "Gummadi"
+    ]
+   }
+  },
+  "Pad4Tr_SWCw": {
+   "own": {
+    "title": "Seeta Geeta Daatithe",
+    "year": 1977,
+    "cast": [
+     "Sridhar",
+     "Chakrapani",
+     "Ravikondala Rao"
+    ]
+   }
+  },
+  "-XBpoZ6gMcs": {
+   "own": {
+    "title": "Sri Saila Bramarambika Kataksham",
+    "year": 1991,
+    "cast": [
+     "K.R Vijaya",
+     "Narasimha Raju"
+    ]
+   }
+  },
+  "ZqohvXWehG8": {
+   "own": {
+    "title": "Pagabattina Paduchu",
+    "year": 1971,
+    "cast": [
+     "Anjali Devi",
+     "Sharada",
+     "Gummadi"
+    ]
+   }
+  },
+  "n-x8jnOLgw0": {
+   "own": {
+    "title": "Dharma Patni",
+    "year": 1969,
+    "cast": [
+     "Jaggayya",
+     "Devika",
+     "Manjula"
+    ]
+   }
+  },
+  "lUV6MmYGhho": {
+   "own": {
+    "title": "Paduka Pattabhishekam",
+    "year": 1966,
+    "cast": [
+     "Kanta Rao",
+     "Krishna Kumari"
+    ]
+   }
+  },
+  "QcCVx-CI4SM": {
+   "own": {
+    "title": "Marapurani Talli",
+    "year": 1972,
+    "cast": [
+     "Krishna",
+     "Vanisri"
+    ]
+   }
+  },
+  "Ut3YBzjQx5U": {
+   "own": {
+    "title": "Gammathu Gudacharulu",
+    "year": 1978,
+    "cast": [
+     "Satyanarayana",
+     "Mohan Babu",
+     "Raja Babu"
+    ]
+   }
+  },
+  "-OdUXy8sSG4": {
+   "own": {
+    "title": "Badai Basavayya",
+    "year": 1980,
+    "cast": [
+     "Chandra Mohan",
+     "Kavitha",
+     "Jayamalini",
+     "Chakravarthy"
+    ]
+   }
+  },
+  "IbsX2c5WNWc": {
+   "own": {
+    "title": "Akhandudu",
+    "year": 1970,
+    "cast": [
+     "Krishna",
+     "Bharathi",
+     "Raja Babu"
+    ]
+   }
+  },
+  "dbr0MtkNhpM": {
+   "own": {
+    "title": "Saptha Swaralu",
+    "year": 1969,
+    "cast": [
+     "Kanta Rao",
+     "Vijayalalitha",
+     "Vijayanirmala"
+    ]
+   }
+  },
+  "072dQ2qbn6E": {
+   "own": {
+    "title": "Natakala Rayudu",
+    "year": 1969,
+    "cast": [
+     "Nagabhushanam",
+     "Kanchana",
+     "Satya Narayana"
+    ]
+   }
+  },
+  "Pa9EYRr97Bo": {
+   "own": {
+    "title": "Edureetha",
+    "year": 1963,
+    "cast": [
+     "Kantha Rao",
+     "Krishna Kumari",
+     "Relangi"
+    ]
+   }
+  },
+  "WP6-M91N5BU": {
+   "own": {
+    "title": "Devuni Gelichina Manavudu",
+    "year": 1967,
+    "cast": [
+     "Kanta Rao",
+     "Vijayalalitha",
+     "Vanisri",
+     "Rajanala"
+    ]
+   }
+  },
+  "GVw02jswzt4": {
+   "own": {
+    "title": "Athagaru Kotha Kodalu",
+    "year": 1968,
+    "cast": [
+     "Krishna",
+     "Vijaya Nirmala",
+     "Suryakantham"
+    ]
+   }
+  },
+  "IBmgBDhwQ2A": {
+   "own": {
+    "title": "Sri Vasavi Kanyaka Parameswari Mahathyam",
+    "year": 1980,
+    "cast": [
+     "Narasimha Raju",
+     "Jayamalini"
+    ]
+   }
+  },
+  "UvUzHmFBaMM": {
+   "own": {
+    "title": "Devi Lalithamba",
+    "year": 1973,
+    "cast": [
+     "K.R. Vijaya",
+     "Allu Ramalingaiah",
+     "Mukkamala"
+    ]
+   }
+  },
+  "HkQve0Dg7FQ": {
+   "own": {
+    "title": "Bhakta Dhruva Markandeya",
+    "year": 1982,
+    "cast": [
+     "Shobana",
+     "Vamsi Krishna"
+    ]
+   }
+  },
+  "yGPN5DyC6YE": {
+   "own": {
+    "title": "Maa Manchi Akkayya",
+    "year": 1970,
+    "cast": [
+     "Krishna",
+     "Sobhan Babu",
+     "KR Vijaya",
+     "Rajasri"
+    ]
+   }
+  },
+  "kSJ_wuc9xFY": {
+   "own": {
+    "title": "Bhaagya Devatha",
+    "year": 1959,
+    "cast": [
+     "Savitri",
+     "Jaggayya",
+     "Gemini Ganesan"
+    ]
+   }
+  },
+  "-o2dTbMZnsY": {
+   "own": {
+    "title": "Nenante Nene",
+    "year": 1968,
+    "cast": [
+     "Krishnam Raju",
+     "Krishna",
+     "Kanchana"
+    ]
+   }
+  },
+  "kIoUWQ1FMHw": {
+   "own": {
+    "title": "Gandara Gandadu",
+    "year": 1969,
+    "cast": [
+     "Kantha Rao",
+     "Rajanal",
+     "Anitha",
+     "Vijayalalitha"
+    ]
+   }
+  },
+  "mF-LW6MK-Ko": {
+   "own": {
+    "title": "Kadali Vachina Kanaka Durga",
+    "year": 1982,
+    "cast": [
+     "Kavitha",
+     "Prasad Babu"
+    ]
+   }
+  },
+  "39k2_OkXa-0": {
+   "own": {
+    "title": "Sahasra Siracheda Apoorva Chinthamani",
+    "year": 1960,
+    "cast": [
+     "Kanta Rao",
+     "Devika",
+     "Rajanala"
+    ]
+   }
+  },
+  "lRZg1OgnrEE": {
+   "own": {
+    "title": "Panthalu Pattimpulu",
+    "year": 1968,
+    "cast": [
+     "Sobhan Babu",
+     "Vanisri",
+     "Gummadi"
+    ]
+   }
+  },
+  "ZmEc4akehrs": {
+   "own": {
+    "title": "Monagallaku Monagadu",
+    "year": 1966,
+    "cast": [
+     "S. V. Ranga Rao",
+     "Krishna Kumari",
+     "Haranath",
+     "Chalam"
+    ]
+   }
+  },
+  "QWUoy-t1Xxo": {
+   "own": {
+    "title": "Kathula Rathaiah",
+    "year": 1972,
+    "cast": [
+     "Krishna",
+     "S. V. Ranga Rao",
+     "Vijaya Nirmala"
+    ]
+   }
+  },
+  "F2DvVdlGgI0": {
+   "own": {
+    "title": "Rojulu Marayi",
+    "year": 1955,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Waheeda Rehman",
+     "Sowcar Janaki"
+    ]
+   }
+  },
+  "4DK4M07_YFo": {
+   "own": {
+    "title": "Bhulokamlo Yamalokam",
+    "year": 1966,
+    "cast": [
+     "Rajashri",
+     "Kantha Rao"
+    ]
+   }
+  },
+  "0hDh0gmTo9E": {
+   "own": {
+    "title": "Manasu Mangalyam",
+    "year": 1971,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Jamuna",
+     "Anjali Devi"
+    ]
+   }
+  },
+  "aMzua8R_Cm4": {
+   "own": {
+    "title": "Shanti Nivasam",
+    "year": 1960,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Rajasulochana"
+    ]
+   }
+  },
+  "8AzP6fV-iqM": {
+   "own": {
+    "title": "Bomma Borusa",
+    "year": 1971,
+    "cast": [
+     "Ramakrishna",
+     "Chandra Mohan",
+     "S Varalakshmi"
+    ]
+   }
+  },
+  "1oNSD8Z9W9w": {
+   "own": {
+    "title": "Gandhi Puttina Desam",
+    "year": 1973,
+    "cast": [
+     "Krishnam Raju",
+     "Jayanthi",
+     "Prabhakar Reddy"
+    ]
+   }
+  },
+  "0kBitLKQ6Vw": {
+   "own": {
+    "title": "Babu",
+    "year": 1975,
+    "cast": [
+     "Sobhan Babu",
+     "Vanisri",
+     "Lakshmi"
+    ]
+   }
+  },
+  "Yaq61pEFDNI": {
+   "own": {
+    "title": "Kanne Vayasu",
+    "year": 1973,
+    "cast": [
+     "Roja Ramani",
+     "Sharath Babu"
+    ]
+   }
+  },
+  "EovkwSjaXtw": {
+   "own": {
+    "title": "Thotalo Pilla Kotalo Rani",
+    "year": 1964,
+    "cast": [
+     "Kantha Rao",
+     "Vanisri"
+    ]
+   }
+  },
+  "UJtlTqZraXk": {
+   "own": {
+    "title": "Bhale Kapuram",
+    "year": 1982,
+    "cast": [
+     "Jayasudha",
+     "Chandra Mohan"
+    ]
+   }
+  },
+  "ST-JueP4s1c": {
+   "own": {
+    "title": "Srimathi",
+    "year": 1966,
+    "cast": [
+     "Sharada",
+     "Kanta Rao",
+     "Allu Rama Lingaiah"
+    ]
+   }
+  },
+  "UyTHc5kz8vY": {
+   "own": {
+    "title": "Pakkinti Ammayi",
+    "year": 1981,
+    "cast": [
+     "Jayasudha",
+     "Chandra Mohan"
+    ]
+   }
+  },
+  "BW4O22eJ88A": {
+   "own": {
+    "title": "Simha Garjana",
+    "year": 1978,
+    "cast": [
+     "Krishna",
+     "Latha",
+     "Mohan Babu",
+     "Anjali Devi"
+    ]
+   }
+  },
+  "n84k51Qfp78": {
+   "tmdb": 289815,
+   "note": "own page before; TMDB has it (same film as another upload)"
+  },
+  "sjLzNfY-SxU": {
+   "own": {
+    "title": "Bhakta Potana",
+    "year": 1943,
+    "cast": [
+     "Chittor V Nagaiah",
+     "Hemalatha Devi"
+    ]
+   }
+  },
+  "vbu6yH4-wqY": {
+   "own": {
+    "title": "Inspector Bharya",
+    "year": 1972,
+    "cast": [
+     "Krishna",
+     "Krishnam Raju"
+    ]
+   }
+  },
+  "ub2yBYjVBio": {
+   "own": {
+    "title": "Mugguru Ammayila Mogudu",
+    "year": 1983,
+    "cast": [
+     "Chandra Mohan",
+     "Chakravarthy",
+     "Relangi Narasimha Rao"
+    ]
+   }
+  },
+  "zweeQC-TPk8": {
+   "own": {
+    "title": "Oka Naari Vanda Tupakulu",
+    "year": 1973,
+    "cast": [
+     "Vijaya Lalitha",
+     "Sowcar Janaki"
+    ]
+   }
+  },
+  "NKh1Kc1jzVU": {
+   "own": {
+    "title": "Neram Nadhi Kadhu Akalidhi",
+    "year": 1976,
+    "cast": [
+     "N. T. Rama Rao",
+     "Manjula",
+     "Murali Mohan",
+     "Kanta Rao"
+    ]
+   }
+  },
+  "mt00S6L2cSw": {
+   "own": {
+    "title": "Aasha Jyothi",
+    "year": 1981,
+    "cast": [
+     "Murali Mohan",
+     "Sujatha",
+     "Sarath Babu"
+    ]
+   }
+  },
+  "vUpYfkdyY6M": {
+   "own": {
+    "title": "Devudichina Bartha",
+    "year": 1968,
+    "cast": [
+     "Kantha Rao",
+     "Rajanala",
+     "Rajasree",
+     "Satyanarayana"
+    ]
+   }
+  },
+  "m0YHcGwPrcg": {
+   "own": {
+    "title": "Raju Rani Jackie",
+    "year": 1983,
+    "cast": [
+     "Chandra Mohan",
+     "Radhika",
+     "Rajendra Prasad"
+    ]
+   }
+  },
+  "Q6JkgOjKKSI": {
+   "own": {
+    "title": "Anna Chellelu",
+    "year": 1988,
+    "cast": [
+     "Sobhan Babu",
+     "Radhika",
+     "Jeevitha",
+     "Gummadi"
+    ]
+   }
+  },
+  "fg7SSb6b9zU": {
+   "own": {
+    "title": "Ragile Hrudayalu",
+    "year": 1980,
+    "cast": [
+     "Krishna",
+     "Jayaprada",
+     "Mohan Babu"
+    ]
+   }
+  },
+  "2KCyiTPxomY": {
+   "own": {
+    "title": "Sri Rajeswari Vilas Coffee Club",
+    "year": 1976,
+    "cast": [
+     "Krishna",
+     "Jayaprada",
+     "Kongara Jaggaiah"
+    ]
+   }
+  },
+  "HW0AODjV8rg": {
+   "own": {
+    "title": "Muthaiduva",
+    "year": 1979,
+    "cast": [
+     "Krishna",
+     "Jayachitra",
+     "Jaya Malini",
+     "Chandra Mohan"
+    ]
+   }
+  },
+  "Zw3rAmCrMjU": {
+   "own": {
+    "title": "Muhurtha Balam",
+    "year": 1969,
+    "cast": [
+     "Krishna",
+     "Vijaya Nirmala",
+     "Jamuna",
+     "Jyothi Lakshmi"
+    ]
+   }
+  },
+  "GIX1g2IezMY": {
+   "own": {
+    "title": "Maa Inti Kodalu",
+    "year": 1972,
+    "cast": [
+     "Harinath",
+     "Jamuna",
+     "Vanisri",
+     "Padmanabham"
+    ]
+   }
+  },
+  "__ipLVBEbxw": {
+   "own": {
+    "title": "Prachanda Bharatham",
+    "year": 1988,
+    "cast": [
+     "Krishnam Raju",
+     "Gautami",
+     "Gummadi",
+     "Kota Srinivasa Rao"
+    ]
+   }
+  },
+  "nT9Kxklpw0A": {
+   "own": {
+    "title": "Loguttu Perumallakeruka",
+    "year": 1966,
+    "cast": [
+     "Sobhan Babu",
+     "Geethanjali",
+     "Vanisri"
+    ]
+   }
+  },
+  "2rLCi4Hyg50": {
+   "tmdb": 933457,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "6_vX12r05BY": {
+   "tmdb": 465174,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "9CeqGk2hVFU": {
+   "tmdb": 279463,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "azbaFs7ajIg": {
+   "tmdb": 279123,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "c-h--McD08U": {
+   "tmdb": 1384002,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "cbVt23wrHiM": {
+   "tmdb": 77031,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "F3c3T_nC0tg": {
+   "tmdb": 612371,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "g5Wf9dK2wCs": {
+   "tmdb": 904839,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "jUIHjkaBRiM": {
+   "out": "not that TMDB film (user's review 2026-12-09)"
+  },
+  "jpZoJGiO_As": {
+   "tmdb": 82896,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "kqJUw8uRf1E": {
+   "tmdb": 1223818,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "NbeTlc1ukL4": {
+   "tmdb": 812383,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "n8lB7FthBsE": {
+   "tmdb": 307623,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "q6o3j5TUO6U": {
+   "tmdb": 998670,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "wYHSMTx6beA": {
+   "tmdb": 531021,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "X4i_TVsEtsM": {
+   "tmdb": 115075,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "XfGdXXVhe40": {
+   "tmdb": 274569,
+   "note": "spelt differently on TMDB; user's review 2026-12-09"
+  },
+  "3eg9pPk-Umk": {
+   "out": "dubbed per Gemini (Tamil)"
+  },
+  "0kmVMLmKFYY": {
+   "out": "dubbed (ml film on TMDB: Oru Adaar Love 2019, tmdb 505432)"
+  },
+  "qgSpqOHP3H8": {
+   "out": "left out"
+  },
+  "EY3Va4AXECU": {
+   "out": "left out"
+  },
+  "0Zp0dvT3nCQ": {
+   "out": "dubbed (en film on TMDB: Beautiful life null, tmdb 482968)"
+  },
+  "pU_MIfciKFE": {
+   "out": "dubbed"
+  },
+  "gYGgffwnsoE": {
+   "out": "no"
+  },
+  "t197BhimicA": {
+   "out": "dubbed per Gemini (Tamil)"
+  },
+  "RCGHz06uKx0": {
+   "out": "dubbed (ta film on TMDB: Thimiru Pudichavan 2018, tmdb 504227)"
+  },
+  "73KuJx6mCzM": {
+   "out": "dubbed per Gemini (?)"
+  },
+  "UKiU57hSltU": {
+   "own": {
+    "title": "Sri Madvirat Veerabrahmendra Swamy Charitra",
+    "year": 1984,
+    "cast": [
+     "N. T. Rama Rao",
+     "Nandamuri Balakrishna",
+     "Rati Agnihotri",
+     "Vijayashanti"
+    ]
+   }
+  },
+  "R1vEkxA1gJ0": {
+   "out": "dubbed"
+  },
+  "QHaA2_Y7Jhk": {
+   "out": "dubbed per Gemini (?)"
+  },
+  "MrBl3dhbAKU": {
+   "out": "dubbed per Gemini (?)"
+  },
+  "MY0TatnVP1Y": {
+   "out": "dubbed"
+  },
+  "p9xrgKSt82o": {
+   "tmdb": 224061
+  },
+  "bvzYVvGiJmI": {
+   "out": "dubbed (Tamil film Chandramukhi, 2005)"
+  },
+  "8NkXPpsC5Bk": {
+   "out": "dubbed per Gemini (Tamil)"
+  },
+  "UhLoR0iAchk": {
+   "out": "dubbed (Kannada film Dandupalya 3, 2018)"
+  },
+  "zZebZBX5LxQ": {
+   "out": "dubbed per Gemini (Tamil)"
+  },
+  "2XM3n-KLZLY": {
+   "out": "dubbed per Gemini (Tamil)"
+  },
+  "CTNjwYanVZE": {
+   "out": "dubbed per Gemini (?)"
+  },
+  "0moane9bFnQ": {
+   "out": "dubbed (Kannada film Dandupalya 2, 2017)"
+  },
+  "fJCuqrGmykA": {
+   "out": "dubbed (ml film on TMDB: Solo 2017, tmdb 459698)"
+  },
+  "CNGIWhIFhP4": {
+   "out": "dubbed per Gemini (Tamil)"
+  },
+  "QFtn96y6LM4": {
+   "out": "dubbed per Gemini (Kannada)"
+  },
+  "Zejiz78jQ2A": {
+   "tmdb": 86607
+  },
+  "RfPnwaTHXco": {
+   "out": "dubbed per Gemini (?)"
+  },
+  "AkHv63ndNpo": {
+   "out": "dubbed per Gemini (?)"
+  },
+  "bCTJZbwI5_0": {
+   "tmdb": 80826
+  },
+  "LjWn1NW-VeI": {
+   "out": "dubbed per Gemini (Tamil)"
+  },
+  "JCD9VltYxkE": {
+   "out": "dubbed (Tamil film Mudhalvan, 1999)"
+  },
+  "MHfMXvWRsys": {
+   "out": "dubbed from Kadamban (Tamil)"
+  },
+  "Woyzr4BA0X0": {
+   "out": "dubbed (ta film on TMDB: Kandukondain Kandukondain 2000, tmdb 69426)"
+  },
+  "TDoA-7LqIuE": {
+   "tmdb": 202080
+  },
+  "sgJv-UmLIcU": {
+   "tmdb": 1046083
+  },
+  "O2uf_RveI80": {
+   "own": {
+    "title": "Shambho Shankara",
+    "year": 2018,
+    "cast": [
+     "Shakalaka Shankar",
+     "Karunya",
+     "Ravi Babu",
+     "Ali"
+    ]
+   }
+  },
+  "tHFuXZrkTEI": {
+   "out": "dubbed (ml film on TMDB: Antony 2023, tmdb 1112202)"
+  },
+  "i2pXuPUGA34": {
+   "out": "left out"
+  },
+  "HhHCjpz0R3I": {
+   "out": "dubbed (ta film on TMDB: Maari 2015, tmdb 311166)"
+  },
+  "t6jBBdWbxkE": {
+   "out": "dubbed per Gemini (Tamil)"
+  },
+  "D7q5y2chaTk": {
+   "out": "dubbed per Gemini (Tamil)"
+  },
+  "YrmULmZNzDo": {
+   "tmdb": 63430
+  },
+  "boMWu3_aXnM": {
+   "tmdb": 333876
+  },
+  "RoyCw41PZu8": {
+   "out": "dubbed"
+  },
+  "arJu4Q7bEmc": {
+   "tmdb": 73583
+  },
+  "wIAMtr-zBzY": {
+   "out": "dubbed"
+  },
+  "maT6WQG22WI": {
+   "tmdb": 228092
+  },
+  "OwwsHvn1pGk": {
+   "tmdb": 405800
+  },
+  "_-d92VhaF-0": {
+   "tmdb": 1447219
+  },
+  "RxBaUwy_1vQ": {
+   "tmdb": 469881
+  },
+  "uPdXi6xIBlc": {
+   "tmdb": 115268
+  },
+  "unOYr97BL6Y": {
+   "tmdb": 298945
+  },
+  "B1HH3fWOr2s": {
+   "tmdb": 434295
+  },
+  "L7lIWA82yEE": {
+   "tmdb": 489433
+  },
+  "A91ED_aZXvs": {
+   "tmdb": 943301
+  },
+  "7IPhKH7wju4": {
+   "tmdb": 634514
+  },
+  "NW03LRreinU": {
+   "tmdb": 1329937
+  },
+  "I4UPINQBXRU": {
+   "tmdb": 577448
+  },
+  "d6cWUBeGrfM": {
+   "out": "dubbed (Hindi film Ghar Damad, 2017, IMDb tt14656832)"
+  },
+  "JWtX5kOg1Ik": {
+   "tmdb": 1774844
+  },
+  "KSpeFPxvmOg": {
+   "own": {
+    "title": "Desamudurs",
+    "year": 2018,
+    "cast": [
+     "Posani Krishna Murali",
+     "Prudhvi Raj",
+     "Ali",
+     "Shakalaka Shankar"
+    ],
+    "imdb": "tt13953018"
+   }
+  },
+  "PpzBsMjA8A8": {
+   "tmdb": 81053
+  },
+  "rhXlQQo23II": {
+   "tmdb": 925822
+  },
+  "OkgvAY02RJI": {
+   "tmdb": 808494
+  },
+  "D7FwN2pAS3o": {
+   "tmdb": 280328
+  },
+  "RL93Lz-h2gc": {
+   "tmdb": 544758
+  },
+  "TadN2foQY-A": {
+   "own": {
+    "title": "Aa Intlo Deyyam Unda",
+    "year": 2014,
+    "cast": [
+     "Saran Selvam",
+     "Varsha Pandey",
+     "Asmitha"
+    ]
+   }
+  },
+  "xsavxLYPkd0": {
+   "tmdb": 262227
+  },
+  "_QVFXecuzqU": {
+   "own": {
+    "title": "Drusya Kavyam",
+    "year": 2016,
+    "cast": [
+     "Ram Karthik",
+     "Kashmira Kulkarni",
+     "Racha Ravi",
+     "Prudhvi Raj"
+    ],
+    "imdb": "tt8176304"
+   }
+  },
+  "1QH2qvSwbGA": {
+   "tmdb": 86607
+  },
+  "SDwr0-Mn7Ag": {
+   "out": "Deccani, not Telugu"
+  },
+  "poGw41lxswU": {
+   "tmdb": 422579
+  },
+  "MvPL0bbcuGk": {
+   "out": "left out"
+  },
+  "UNfXGgLurPA": {
+   "tmdb": 82721
+  },
+  "Q7XFc5qZm4A": {
+   "tmdb": 1704463
+  },
+  "l7AOwYE9H4o": {
+   "tmdb": 733094
+  },
+  "73_qocK8A64": {
+   "tmdb": 197999
+  },
+  "Dst9P13zIJU": {
+   "own": {
+    "title": "Karthika Deepam",
+    "year": 1979,
+    "cast": [
+     "Shoban Babu",
+     "Sridevi",
+     "Sharada"
+    ],
+    "imdb": "tt0187201"
+   }
+  },
+  "LfdU1ioyCpg": {
+   "tmdb": 901277
+  },
+  "gH2je15G_Gk": {
+   "tmdb": 706757
+  },
+  "tBaP4Zg_W0Q": {
+   "tmdb": 697410
+  },
+  "KFLBvcwDJt4": {
+   "own": {
+    "title": "Bobbili Vamsam",
+    "year": 1999,
+    "cast": [
+     "Rajasekhar",
+     "Meena"
+    ],
+    "imdb": "tt1575516"
+   }
+  },
+  "LTFay5uRtq8": {
+   "tmdb": 683342
+  },
+  "AD6QuLKNX_w": {
+   "tmdb": 650303
+  },
+  "UkkAywX9Gd4": {
+   "tmdb": 307925
+  },
+  "xoPurF_ayn8": {
+   "tmdb": 1600701
+  },
+  "vmZswRZ-LX8": {
+   "own": {
+    "title": "Goonda Rajyam",
+    "year": 1989,
+    "cast": [
+     "Krishna",
+     "Vijayashanti",
+     "Sarada",
+     "Nutan Prasad"
+    ],
+    "imdb": "tt0355490"
+   }
+  },
+  "QTa8jLQJt94": {
+   "tmdb": 1691895
+  },
+  "OqIle5wLApY": {
+   "tmdb": 494401
+  },
+  "R_b8mzMckxs": {
+   "own": {
+    "title": "Devarakonda Veeraiah",
+    "year": 2008,
+    "cast": [
+     "R. Narayana Murthy",
+     "Priyanka",
+     "Gogineni Prasad",
+     "Sharafath"
+    ]
+   }
+  },
+  "obyoiMBYM0M": {
+   "tmdb": 120956
+  },
+  "BqLfnBgk_C4": {
+   "own": {
+    "title": "Simhachalam",
+    "year": 2003,
+    "cast": [
+     "Srihari",
+     "Meena"
+    ],
+    "imdb": "tt0377133"
+   }
+  },
+  "aZ1JioQ01mw": {
+   "tmdb": 443698
+  },
+  "nGUeYNbS3cw": {
+   "own": {
+    "title": "Sorry Teacher",
+    "year": 2012,
+    "cast": [
+     "Aryaman",
+     "Kavya Singh",
+     "Kota Shankar Rao",
+     "Shankar Melkote"
+    ],
+    "imdb": "tt13572828"
+   }
+  },
+  "vIFWMsknkEg": {
+   "tmdb": 81986
+  },
+  "6sqWHBrA8nY": {
+   "tmdb": 464424
+  },
+  "o4vv3PN45Eo": {
+   "own": {
+    "title": "Ayyappa Deeksha",
+    "year": 2006,
+    "cast": [
+     "Sivaji",
+     "Suman",
+     "Rambha",
+     "Rami Reddy"
+    ]
+   }
+  },
+  "CsiUYEyyfu8": {
+   "tmdb": 400247
+  },
+  "ai2Q-JcjzFE": {
+   "tmdb": 455358
+  },
+  "M8oabJ23AN0": {
+   "tmdb": 102130
+  },
+  "rT8t97evFyM": {
+   "tmdb": 1443590
+  },
+  "KzLrSuAyrgs": {
+   "out": "dubbed tamil movie"
+  },
+  "45QogKSFb14": {
+   "tmdb": 281423
+  },
+  "V4266lYRGms": {
+   "tmdb": 281851
+  },
+  "XxDFjRkpo3I": {
+   "tmdb": 510333
+  },
+  "QrXFcPtoWMg": {
+   "tmdb": 300751
+  },
+  "a2ODYBoMSjI": {
+   "own": {
+    "title": "Mogudugaru",
+    "year": 1993,
+    "cast": [
+     "Vinod Kumar",
+     "Roja",
+     "Yamuna",
+     "Sudhakar"
+    ],
+    "imdb": "tt0834114"
+   }
+  },
+  "fl3busJ4JJE": {
+   "own": {
+    "title": "7 TO 4",
+    "year": 2016,
+    "cast": [
+     "Anand Batchu",
+     "Raj Bala",
+     "Radhika",
+     "Srinivas"
+    ],
+    "imdb": "tt7920008"
+   }
+  },
+  "DFrJSGuClps": {
+   "tmdb": 137271
+  },
+  "tRQj3Z3ILxk": {
+   "own": {
+    "title": "Sati Ansuya",
+    "year": 1971,
+    "cast": [
+     "Sobhan Babu"
+    ],
+    "imdb": "tt0326106"
+   }
+  },
+  "sAALkpW87fo": {
+   "tmdb": 1524612
+  },
+  "PkpLPOmYY9g": {
+   "own": {
+    "title": "AK Rao PK Rao",
+    "year": 2014,
+    "cast": [
+     "Dhanraj",
+     "Thagubothu Ramesh",
+     "Daksha Nagarkar",
+     "Shruthi Raj"
+    ]
+   }
+  },
+  "EkohOaRCFkQ": {
+   "out": "dubbed from Pei Nadamadum Pagudi (Tamil)"
+  },
+  "9HyyDo8UCLw": {
+   "tmdb": 610096
+  },
+  "jm4UnC-BeI0": {
+   "tmdb": 1215226
+  },
+  "Mh14Q_J7kh0": {
+   "tmdb": 510333
+  },
+  "SMmAl-twSlo": {
+   "tmdb": 656229
+  },
+  "jWS70fVoHOI": {
+   "tmdb": 465174
+  },
+  "25TU2SgxbGk": {
+   "tmdb": 650303
+  },
+  "DmKRpObpBG4": {
+   "out": "dubbed"
+  },
+  "AQKLaPJRGJc": {
+   "tmdb": 1177157
+  },
+  "cpAudjkQO9A": {
+   "tmdb": 1040624
+  },
+  "y-ZyPL2qPxY": {
+   "tmdb": 1302212
+  },
+  "rlguLaatsTQ": {
+   "tmdb": 193197
+  },
+  "wLGMdtBNTa8": {
+   "own": {
+    "title": "Seethakka",
+    "year": 1997,
+    "cast": [
+     "Vinod Kumar",
+     "Aamani",
+     "Kota Srinivasa Rao"
+    ]
+   }
+  },
+  "wAdiRVi-jnM": {
+   "tmdb": 890119
+  },
+  "lRYraqxvGJ0": {
+   "tmdb": 297674
+  },
+  "YSG48ozf9qw": {
+   "out": "left out"
+  },
+  "w_Ku_vuoiIg": {
+   "tmdb": 80832
+  },
+  "NDRZ1xVRcDY": {
+   "out": "left out"
+  },
+  "sDqn4QkBtjs": {
+   "tmdb": 528904
+  },
+  "nE8n_-8yBZw": {
+   "tmdb": 1187637
+  },
+  "sDxWp0kmmjI": {
+   "tmdb": 155179
+  },
+  "sbChnPn17vY": {
+   "tmdb": 117029
+  },
+  "rG8NTzIuPC8": {
+   "tmdb": 66107
+  },
+  "yWfrsUoilQE": {
+   "own": {
+    "title": "Prementha Panichese Narayana",
+    "year": 2019,
+    "cast": [
+     "Jonnalagadda Harikrishna",
+     "Akshitha Sreedhar",
+     "Jhansi",
+     "Chilukuri Ganga Rao"
+    ],
+    "imdb": "tt9389852"
+   }
+  },
+  "rvqSV5Dgmio": {
+   "tmdb": 77043
+  },
+  "_CJ_47FKyzA": {
+   "tmdb": 466505
+  },
+  "C5KOsW3tswU": {
+   "out": "left out"
+  },
+  "J8WT2fTDFeU": {
+   "tmdb": 281423
+  },
+  "MTvEsmuthow": {
+   "tmdb": 1357429
+  },
+  "8yc9qvUm4Zw": {
+   "tmdb": 137271
+  },
+  "p2pHW3P859A": {
+   "tmdb": 280346
+  },
+  "_myRzY4EA9M": {
+   "tmdb": 432341
+  },
+  "Y21p79R6Oxk": {
+   "out": "left out"
+  },
+  "AmcfY2JCzNk": {
+   "out": "dub"
+  },
+  "3hE2LN05MfU": {
+   "own": {
+    "title": "Sivayya",
+    "year": 1998,
+    "cast": [
+     "Rajasekhar"
+    ],
+    "imdb": "tt27161697"
+   }
+  },
+  "u2MjkVgQjO4": {
+   "own": {
+    "title": "Man of the Match",
+    "year": 2014,
+    "cast": [
+     "Sagar",
+     "Mrudula Murali",
+     "Raasi",
+     "Rajendra Prasad"
+    ]
+   }
+  },
+  "uxl3o8Htj_I": {
+   "tmdb": 1055200
+  },
+  "5381PHvs9Io": {
+   "own": {
+    "title": "Bangaru Kapuram",
+    "year": 1984,
+    "cast": [
+     "Krishna",
+     "Jaya Prada",
+     "Jayasudha"
+    ],
+    "imdb": "tt1499206"
+   }
+  },
+  "sSFMNv1UUJI": {
+   "tmdb": 719723
+  },
+  "pzKd1Eh4Htc": {
+   "out": "diff"
+  },
+  "uqhYqGQA1-w": {
+   "tmdb": 808835
+  },
+  "hNxh-TMgpcU": {
+   "own": {
+    "title": "Amma Ammani Chudalani Undhi",
+    "year": 1996,
+    "cast": [
+     "Vinod Kumar",
+     "Ramya Krishnan",
+     "Chandra Mohan",
+     "Brahmanandam"
+    ],
+    "imdb": "tt1579522"
+   }
+  },
+  "ogW2qEpUt-U": {
+   "own": {
+    "title": "Naa Desam",
+    "year": 1982,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt0154922"
+   }
+  },
+  "ZECaV3hchdc": {
+   "tmdb": 551946
+  },
+  "XupI-MI2le0": {
+   "tmdb": 280328
+  },
+  "dU6xLV9JBI4": {
+   "own": {
+    "title": "Lacchi",
+    "year": 2017,
+    "cast": [
+     "Jayathi",
+     "Tej Dilip",
+     "Tejaswini",
+     "Dhanraj"
+    ],
+    "imdb": "tt7981440"
+   }
+  },
+  "iMgq9iC_AWI": {
+   "tmdb": 308060
+  },
+  "DG16hOzOkWM": {
+   "out": "left out"
+  },
+  "2rapsM1jwZA": {
+   "tmdb": 206792
+  },
+  "9pFHtnzVHdM": {
+   "tmdb": 80804
+  },
+  "bk-VHHiqn94": {
+   "tmdb": 422579
+  },
+  "Sm2Ns3-pO_Q": {
+   "tmdb": 80856
+  },
+  "xiwYWBk3R6A": {
+   "tmdb": 800343
+  },
+  "Y8DyD1cQn_s": {
+   "tmdb": 485869
+  },
+  "cWrW_uyaIMM": {
+   "own": {
+    "title": "Aasthi Mooredu Aasa Baredu",
+    "year": 1995,
+    "cast": [
+     "Sobhan Babu",
+     "Jayasudha",
+     "Kota Srinivasa Rao"
+    ]
+   }
+  },
+  "JJmkchM8ZZU": {
+   "own": {
+    "title": "Chattamtho Chadarangam",
+    "year": 1988,
+    "cast": [
+     "Sobhan Babu",
+     "Arjun",
+     "Sarath Babu",
+     "Sharada"
+    ]
+   }
+  },
+  "wdgSs1o9sUE": {
+   "tmdb": 319768
+  },
+  "lQuc6dtnLM0": {
+   "tmdb": 695635
+  },
+  "bvdhRwkHxdA": {
+   "tmdb": 318569
+  },
+  "At61iGHeqos": {
+   "own": {
+    "title": "Satyam Shivam",
+    "year": 1981,
+    "cast": [
+     "N. T. Rama Rao",
+     "Akkineni Nageswara Rao",
+     "Sridevi",
+     "Rati Agnihotri"
+    ],
+    "imdb": "tt0258126"
+   }
+  },
+  "VMdX0IsEUk0": {
+   "own": {
+    "title": "Ekaloveyudu",
+    "year": 2008,
+    "cast": [
+     "Uday Kiran",
+     "Krithi Ahuja",
+     "Babu Antony"
+    ],
+    "imdb": "tt1655396"
+   }
+  },
+  "FyaG2_7edf4": {
+   "own": {
+    "title": "Savasagallu",
+    "year": 1977,
+    "cast": [
+     "Krishna"
+    ],
+    "imdb": "tt11069028"
+   }
+  },
+  "vqMXrKwqGNc": {
+   "tmdb": 266496
+  },
+  "ZiQ4UGGG2AI": {
+   "tmdb": 81087
+  },
+  "vIjsflRPmwk": {
+   "tmdb": 632130
+  },
+  "jjT9ILC-5Zg": {
+   "own": {
+    "title": "Premika",
+    "year": 2017,
+    "cast": [
+     "Tanish",
+     "Shruti Yugal",
+     "Getup Srinu"
+    ],
+    "imdb": "tt7886904"
+   }
+  },
+  "8No8Noj16ig": {
+   "own": {
+    "title": "Vichitra Bandham",
+    "year": 1972,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Vanisri"
+    ],
+    "imdb": "tt0264148"
+   }
+  },
+  "Lt-MICXyS1g": {
+   "out": "left out"
+  },
+  "nIFrKPhCOvc": {
+   "tmdb": 528904
+  },
+  "3SoQwcNawUE": {
+   "tmdb": 281851
+  },
+  "kp0n8VRYZuU": {
+   "tmdb": 621068
+  },
+  "GecXtRMY8Uc": {
+   "tmdb": 1215226
+  },
+  "RRKkmmihKns": {
+   "own": {
+    "title": "Pidugu Ramudu",
+    "year": 1966,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt8811230"
+   }
+  },
+  "rqvCDeYRGRE": {
+   "own": {
+    "title": "Pittala Dora",
+    "year": 1996,
+    "cast": [
+     "Ali",
+     "Indraja",
+     "Kota Srinivasa Rao",
+     "Brahmanandam"
+    ],
+    "imdb": "tt1579658"
+   }
+  },
+  "wCaeYbyS_C8": {
+   "own": {
+    "title": "Somberi",
+    "year": 2008,
+    "cast": [
+     "Ali",
+     "Ruksha Mir"
+    ]
+   }
+  },
+  "KaC00QeEPL0": {
+   "own": {
+    "title": "Jagannathakam",
+    "year": 1991,
+    "cast": [
+     "Jagapathi Babu",
+     "Meena",
+     "Sharada",
+     "Kaikala Satyanarayana"
+    ],
+    "imdb": "tt0355593"
+   }
+  },
+  "wRedbR-H37M": {
+   "tmdb": 621654
+  },
+  "ksaFPi-lEGM": {
+   "tmdb": 430119
+  },
+  "pBS9d1GefqQ": {
+   "own": {
+    "title": "Athalu Kodallu",
+    "year": 1971,
+    "cast": [
+     "Krishna",
+     "Vanisri"
+    ],
+    "imdb": "tt8416438"
+   }
+  },
+  "TffCl_AGPsY": {
+   "tmdb": 137452
+  },
+  "O2qeBujPM-g": {
+   "out": "dubbed from Rose (Kannada)"
+  },
+  "FSoMRL1a5No": {
+   "own": {
+    "title": "Vichitram",
+    "year": 1999,
+    "cast": [
+     "Brahmanandam",
+     "AVS",
+     "M.S. Narayana",
+     "Kavitha"
+    ],
+    "imdb": "tt1579900"
+   }
+  },
+  "p25-fOXUIHg": {
+   "tmdb": 1269739
+  },
+  "ou38bfYTyrg": {
+   "own": {
+    "title": "Koothuru Kosam",
+    "year": 2009,
+    "cast": [
+     "R. Narayana Murthy"
+    ]
+   }
+  },
+  "Xo84bb0qz5E": {
+   "tmdb": 802773
+  },
+  "fAvHTUHBkQk": {
+   "tmdb": 698511
+  },
+  "wu0OXSOGPjw": {
+   "out": "left out"
+  },
+  "VzTn2k8zfiQ": {
+   "tmdb": 80804
+  },
+  "VTkmH5pKcfE": {
+   "tmdb": 82600
+  },
+  "cGwZ4_iMaWk": {
+   "tmdb": 279461
+  },
+  "bwG4mtWzbsU": {
+   "tmdb": 281942
+  },
+  "6rKBCqZJAOE": {
+   "tmdb": 892664
+  },
+  "BqULjBYNlYg": {
+   "tmdb": 858142
+  },
+  "H75PeN5qe3k": {
+   "own": {
+    "title": "Jeevitha Nauka",
+    "year": 1977,
+    "cast": [
+     "Sobhan Babu"
+    ],
+    "imdb": "tt7740630"
+   }
+  },
+  "mKVQyMhoOpk": {
+   "own": {
+    "title": "Swarnakka",
+    "year": 1998,
+    "cast": [
+     "Roja",
+     "Dasari Narayana Rao"
+    ],
+    "imdb": "tt8852276"
+   }
+  },
+  "c7Azo-rxgk0": {
+   "out": "left out"
+  },
+  "nzu4c6eDSno": {
+   "own": {
+    "title": "Ashwathama",
+    "year": 1988,
+    "cast": [
+     "Krishna",
+     "Vijayashanti",
+     "Mohan Babu"
+    ],
+    "imdb": "tt0361318"
+   }
+  },
+  "i76ONxgfPRQ": {
+   "own": {
+    "title": "Prajarajyam",
+    "year": 1983,
+    "cast": [
+     "Krishna",
+     "Jayaprada",
+     "Satyanarayana",
+     "Rao Gopal Rao"
+    ],
+    "imdb": "tt13189560"
+   }
+  },
+  "AxvOo3_CHu8": {
+   "out": "left out"
+  },
+  "ybn4xG5vZJM": {
+   "tmdb": 459274
+  },
+  "FUqjRlGS5gM": {
+   "own": {
+    "title": "Madya Taragati Mahabharatham",
+    "year": 1995,
+    "cast": [],
+    "imdb": "tt0779740"
+   }
+  },
+  "WxUwlCtvYbQ": {
+   "tmdb": 1134790
+  },
+  "yC3s7pS_C3E": {
+   "tmdb": 695947
+  },
+  "EUzU6Zw5068": {
+   "tmdb": 278035
+  },
+  "t0JSuV2_0AU": {
+   "tmdb": 279337
+  },
+  "E3A0ClD2P98": {
+   "own": {
+    "title": "Vamsha Govravam",
+    "year": 1982,
+    "cast": [],
+    "imdb": "tt8862610"
+   }
+  },
+  "7tlLTAW4Tnc": {
+   "tmdb": 407003
+  },
+  "zmzO-h2vgro": {
+   "out": "dubbed from Hope (Kannada)"
+  },
+  "YKv3aTEP05o": {
+   "own": {
+    "title": "Pratignapalana",
+    "year": 1965,
+    "cast": [
+     "Kantha Rao",
+     "Rajasree"
+    ],
+    "imdb": "tt0261912"
+   }
+  },
+  "qxqURZxc9zE": {
+   "own": {
+    "title": "Srivaru",
+    "year": 1985,
+    "cast": [
+     "Sobhan Babu",
+     "Vijayashanti"
+    ]
+   }
+  },
+  "g459Y1EbkrY": {
+   "own": {
+    "title": "Sambhavi IPS",
+    "year": 2003,
+    "cast": [
+     "Vijayashanti",
+     "Sijju",
+     "Mona Chopra"
+    ]
+   }
+  },
+  "6d5Ap04kIDw": {
+   "own": {
+    "title": "Mallamma",
+    "year": 2012,
+    "cast": [
+     "Sony",
+     "Thagubothu Ramesh",
+     "Suman Shetty",
+     "Gundu Hanumantha Rao"
+    ]
+   }
+  },
+  "8PHX5Aj2E0Q": {
+   "out": "left out"
+  },
+  "x0uRNsSb2zk": {
+   "tmdb": 443640
+  },
+  "uH8Xn253XiQ": {
+   "own": {
+    "title": "Apparao Ki Oka Nela Thappindi",
+    "year": 2001,
+    "cast": [
+     "Rajendra Prasad",
+     "Madhusmita"
+    ],
+    "imdb": "tt0273089"
+   }
+  },
+  "LlC81iChufU": {
+   "own": {
+    "title": "Punnami Chandrudu",
+    "year": 1987,
+    "cast": [
+     "Sobhan Babu",
+     "Suhasini",
+     "Sumalatha",
+     "Rao Gopal Rao"
+    ],
+    "imdb": "tt8977410"
+   }
+  },
+  "NXcrY6TBj5U": {
+   "tmdb": 695947
+  },
+  "Qnmvt-sFFpY": {
+   "out": "Hyderabadi Hindi/Deccani, not Telugu"
+  },
+  "NaUxVf5pLq0": {
+   "own": {
+    "title": "Maha Purushudu",
+    "year": 1981,
+    "cast": [
+     "N. T. Rama Rao",
+     "Jayasudha",
+     "Sujatha"
+    ],
+    "imdb": "tt1389520"
+   }
+  },
+  "z8Y8ZPYVY_A": {
+   "own": {
+    "title": "Kalyana Thilakam",
+    "year": 1985,
+    "cast": [
+     "Mohan Babu",
+     "Jayasudha"
+    ],
+    "imdb": "tt1437617"
+   }
+  },
+  "l2jlkywxHxM": {
+   "tmdb": 82600
+  },
+  "7biPIbqB7eU": {
+   "tmdb": 303093
+  },
+  "DZr8rJMwdYg": {
+   "own": {
+    "title": "Karthika Missing Case",
+    "year": 2025,
+    "cast": [],
+    "imdb": "tt37317439"
+   }
+  },
+  "5MPnOcBXFP8": {
+   "own": {
+    "title": "Anubandham",
+    "year": 1984,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Raadhika",
+     "Sujatha"
+    ],
+    "imdb": "tt0331846"
+   }
+  },
+  "m76-5_ZvMGA": {
+   "own": {
+    "title": "Manishiko Charitra",
+    "year": 1982,
+    "cast": [
+     "Murali Mohan",
+     "Chandra Mohan",
+     "Suhasini",
+     "Prabha"
+    ]
+   }
+  },
+  "S8BVM1am7qU": {
+   "tmdb": 808835
+  },
+  "gQ-U3lE1a3g": {
+   "tmdb": 609108
+  },
+  "HmqZfwSIOmU": {
+   "tmdb": 81070
+  },
+  "jY9-5ND7ac4": {
+   "out": "left out"
+  },
+  "fRc0Gb5wB2I": {
+   "tmdb": 281942
+  },
+  "rBXMqapilak": {
+   "out": "dubbed from Y (Malayalam)"
+  },
+  "S5p1wDQY9Ug": {
+   "own": {
+    "title": "Adavilo Anna",
+    "year": 1997,
+    "cast": [
+     "Mohan Babu",
+     "Roja",
+     "Manoj Kumar Manchu"
+    ],
+    "imdb": "tt0925056"
+   }
+  },
+  "qc0_yXNRtOY": {
+   "tmdb": 418434
+  },
+  "8fNngUPQzsw": {
+   "own": {
+    "title": "Erra Samudram",
+    "year": 2008,
+    "cast": [
+     "R. Narayana Murthy",
+     "Sreeja Sadineni",
+     "Rajababu"
+    ]
+   }
+  },
+  "es1Hry0kJAs": {
+   "own": {
+    "title": "Madhura Swapnam",
+    "year": 1982,
+    "cast": [
+     "Krishnam Raju",
+     "Jayasudha",
+     "Jaya Prada"
+    ],
+    "imdb": "tt0257887"
+   }
+  },
+  "6nhWhVTYXtY": {
+   "tmdb": 202080
+  },
+  "hHV4RkVIe8k": {
+   "own": {
+    "title": "Mangalya Balam",
+    "year": 1985,
+    "cast": [
+     "Sobhan Babu",
+     "Jayasudha",
+     "Radhika",
+     "Anjali Devi"
+    ],
+    "imdb": "tt0390210"
+   }
+  },
+  "hPfe69-d77o": {
+   "own": {
+    "title": "Parajaswamyam",
+    "year": 1988,
+    "cast": [
+     "Rajasekhar",
+     "Jeevitha",
+     "Sharada"
+    ],
+    "imdb": "tt0362011"
+   }
+  },
+  "Qv_nTLQQSJY": {
+   "own": {
+    "title": "Shrimati Garu",
+    "year": 1985,
+    "cast": [
+     "Murali Mohan",
+     "Jayasudha",
+     "Sumalatha"
+    ],
+    "imdb": "tt1431151"
+   }
+  },
+  "jLa6UurYTNM": {
+   "tmdb": 931326
+  },
+  "Whc09OqS-DA": {
+   "tmdb": 66350
+  },
+  "q-ZYwT0J-S8": {
+   "out": "dubbed (Malayalam film Agni Pravesam, 1990, IMDb tt8632970)"
+  },
+  "aCEDqWpNW_U": {
+   "own": {
+    "title": "Manchi Varu Maavaru",
+    "year": 1989,
+    "cast": [
+     "Rajasekhar",
+     "Jeevitha",
+     "Brahmanandam",
+     "Suthi Velu"
+    ],
+    "imdb": "tt1579627"
+   }
+  },
+  "coJxat-kFRw": {
+   "own": {
+    "title": "Neram Nadhikadu Akalidi",
+    "year": 1976,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt0371847"
+   }
+  },
+  "tc2VC71PEFA": {
+   "tmdb": 301609
+  },
+  "fLBofmf3ScY": {
+   "tmdb": 202080
+  },
+  "wZJsoqZoyG4": {
+   "own": {
+    "title": "Illantha Sandadi",
+    "year": 1982,
+    "cast": [
+     "Chandra Mohan",
+     "Prabha",
+     "Suvarna",
+     "Nutan Prasad"
+    ],
+    "imdb": "tt7776626"
+   }
+  },
+  "gQhLUlFt-9E": {
+   "tmdb": 782495
+  },
+  "UGiXDFpSMmQ": {
+   "tmdb": 41045
+  },
+  "NQdTDY1oDkg": {
+   "out": "left out"
+  },
+  "mahbwlBDEvw": {
+   "own": {
+    "title": "Anubandham",
+    "year": 1984,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Raadhika Sarathkumar",
+     "Sujatha"
+    ],
+    "imdb": "tt0331846"
+   }
+  },
+  "Jen4kQMN_CA": {
+   "tmdb": 307482
+  },
+  "rx8fsaYAgBo": {
+   "own": {
+    "title": "Yamajaathakudu",
+    "year": 1999,
+    "cast": [
+     "Mohan Babu",
+     "Sakshi Shivanand",
+     "Rajendra Prasad"
+    ],
+    "imdb": "tt0484010"
+   }
+  },
+  "znoKLez6xDU": {
+   "tmdb": 202080
+  },
+  "Ir_T7S_3Eas": {
+   "out": "left out"
+  },
+  "yv9zTZ8G5v8": {
+   "own": {
+    "title": "Pittala Dora",
+    "year": 1996,
+    "cast": [
+     "Ali",
+     "Indraja",
+     "Brahmanandam"
+    ],
+    "imdb": "tt1579658"
+   }
+  },
+  "39EMV7yaE-E": {
+   "own": {
+    "title": "Iddaru Kodukulu",
+    "year": 1982,
+    "cast": [
+     "Sobhan Babu",
+     "Radha",
+     "Kavitha"
+    ]
+   }
+  },
+  "fPifTbzSd-c": {
+   "tmdb": 410268
+  },
+  "JxnB65XtFF4": {
+   "tmdb": 676782
+  },
+  "gOkAD0Mnc6Q": {
+   "own": {
+    "title": "99 Murders",
+    "year": 2022,
+    "cast": [],
+    "imdb": "tt17491808"
+   }
+  },
+  "UPrKl7HILgc": {
+   "tmdb": 1265434
+  },
+  "tklFV83xMTA": {
+   "out": "Deccani, not Telugu"
+  },
+  "b2605Cwp47U": {
+   "own": {
+    "title": "Vasundara Nilayam",
+    "year": 2013,
+    "cast": [
+     "Rajendra Prasad",
+     "Sahithi",
+     "Krishneswara Rao",
+     "Satya Akkala"
+    ],
+    "imdb": "tt45966267"
+   }
+  },
+  "RpVd4bspD4k": {
+   "out": "left out"
+  },
+  "T-tRb7pFa84": {
+   "tmdb": 465174
+  },
+  "2PXz6dlrBMM": {
+   "tmdb": 411629
+  },
+  "-gLB3PkK93g": {
+   "own": {
+    "title": "Raja Putra Rahasyam",
+    "year": 1978,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt8821222"
+   }
+  },
+  "6IKX9FHyhV8": {
+   "tmdb": 1529633
+  },
+  "xrolYbKqTUI": {
+   "own": {
+    "title": "Athalu Kodallu",
+    "year": 1971,
+    "cast": [
+     "Krishna",
+     "Vanisri",
+     "Suryakantham"
+    ],
+    "imdb": "tt8416438"
+   }
+  },
+  "qC066O5esic": {
+   "own": {
+    "title": "Nindu Dampatulu",
+    "year": 1971,
+    "cast": [
+     "N. T. Rama Rao",
+     "Savitri",
+     "Vijaya Nirmala"
+    ],
+    "imdb": "tt9563612"
+   }
+  },
+  "fU5oQTpVydE": {
+   "tmdb": 85810
+  },
+  "uf9VPFDG62M": {
+   "tmdb": 307464
+  },
+  "VJbQOIt5SCE": {
+   "own": {
+    "title": "Aadi Dampathulu",
+    "year": 1986,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Jayasudha",
+     "Naresh",
+     "Chandra Mohan"
+    ],
+    "imdb": "tt0262203"
+   }
+  },
+  "blztkpOmuYw": {
+   "own": {
+    "title": "Nayakulaku Saval",
+    "year": 1984,
+    "cast": [
+     "Krishna",
+     "Sumalatha",
+     "Jayaprada"
+    ],
+    "imdb": "tt1360880"
+   }
+  },
+  "6usOSOK5jyM": {
+   "tmdb": 306962
+  },
+  "lVmRU4HOjVg": {
+   "tmdb": 307484
+  },
+  "Dv2fl5zs664": {
+   "tmdb": 307574
+  },
+  "7isUcusRt5M": {
+   "tmdb": 698345
+  },
+  "4-0mnYcm9b4": {
+   "own": {
+    "title": "Q Premaku Chavuku?",
+    "year": 2015,
+    "cast": [
+     "Akila Kishore",
+     "Neeraj Shyam",
+     "Neha Saxena",
+     "Dhanraj"
+    ],
+    "imdb": "tt6070320"
+   }
+  },
+  "n7JWf1232MA": {
+   "tmdb": 1648478
+  },
+  "f4vdYToU2sI": {
+   "own": {
+    "title": "Judagadu",
+    "year": 1979,
+    "cast": [
+     "Sobhan Babu",
+     "Jayasudha",
+     "Jaggayya",
+     "Gummadi"
+    ],
+    "imdb": "tt0390148"
+   }
+  },
+  "zM3raz5fvOk": {
+   "own": {
+    "title": "Paapa",
+    "year": 2015,
+    "cast": [
+     "Deepak Paramesh",
+     "Jaqlene Prakash",
+     "Gunalan Morgan",
+     "Mime Gopi"
+    ]
+   }
+  },
+  "XIpf1TDD68o": {
+   "tmdb": 1276808
+  },
+  "ZnuS7cXv1f8": {
+   "tmdb": 411629
+  },
+  "Fuza8nejKAs": {
+   "tmdb": 81078
+  },
+  "fTfI-zAja-I": {
+   "tmdb": 300752,
+   "note": "own page before; TMDB has it (same film as another upload)"
+  },
+  "fy7qkFhjEH4": {
+   "tmdb": 78583
+  },
+  "b_lF-6oiW64": {
+   "own": {
+    "title": "Ardharathri Swatantram",
+    "year": 1986,
+    "cast": [
+     "R. Narayana Murthy",
+     "P. L. Narayana",
+     "T. Krishna",
+     "Varalakshmi"
+    ]
+   }
+  },
+  "vBostN0Ye4Q": {
+   "own": {
+    "title": "Nayudugari Abbai",
+    "year": 1981,
+    "cast": [
+     "Krishna",
+     "Ambika"
+    ]
+   }
+  },
+  "cay7g68-ZxI": {
+   "tmdb": 438580
+  },
+  "ygH4Q9PRovg": {
+   "own": {
+    "title": "Konaseema Kurradu",
+    "year": 1986,
+    "cast": [
+     "Arjun Sarja",
+     "Bhanupriya",
+     "Rao Gopal Rao"
+    ],
+    "imdb": "tt8747280"
+   }
+  },
+  "9Ao_IaPpjJk": {
+   "out": "parts"
+  },
+  "pyRw8EjB5UE": {
+   "tmdb": 279294
+  },
+  "WU4EUMr04dQ": {
+   "own": {
+    "title": "Puli Bidda",
+    "year": 1981,
+    "cast": [
+     "Krishnam Raju",
+     "Sridevi",
+     "Anjali Devi"
+    ],
+    "imdb": "tt0187432"
+   }
+  },
+  "JF2oRQohI8Y": {
+   "out": "left out"
+  },
+  "uFrTUvvS0us": {
+   "own": {
+    "title": "Ajatha Satruvu",
+    "year": 1989,
+    "cast": [
+     "Krishna"
+    ],
+    "imdb": "tt13716548"
+   }
+  },
+  "Iz0x5WVNVxA": {
+   "own": {
+    "title": "Ghar Damad",
+    "year": 2017,
+    "cast": [
+     "Gullu Dada",
+     "Farukh Khan",
+     "Preethi Nigam"
+    ],
+    "imdb": "tt14656832"
+   }
+  },
+  "0dH9kKbUl4A": {
+   "own": {
+    "title": "Inspector Pratap",
+    "year": 1988,
+    "cast": [
+     "Nandamuri Balakrishna"
+    ],
+    "imdb": "tt4983388"
+   }
+  },
+  "eFaQHzuTi4M": {
+   "own": {
+    "title": "Donga police",
+    "year": 2013,
+    "cast": [],
+    "imdb": "tt37349715"
+   }
+  },
+  "Rx4OSTmhjAE": {
+   "own": {
+    "title": "Pinni",
+    "year": 1989,
+    "cast": [
+     "Vijaya Nirmala",
+     "Naresh",
+     "Ramya Krishna",
+     "Chandra Mohan"
+    ]
+   }
+  },
+  "OxNEPVBhalg": {
+   "out": "left out"
+  },
+  "Eg_ofKQwz4M": {
+   "tmdb": 1221598
+  },
+  "SQUFDCcksok": {
+   "tmdb": 765915
+  },
+  "uWeNfHbbJaI": {
+   "own": {
+    "title": "Daagudumootalu",
+    "year": 1964,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt0263247"
+   }
+  },
+  "S5UThjdkKQo": {
+   "tmdb": 80804
+  },
+  "YejSDfJEUzw": {
+   "tmdb": 447458
+  },
+  "4j9aSW21ZZc": {
+   "own": {
+    "title": "Atha Okinti Kodale",
+    "year": 1958,
+    "cast": [
+     "Jaggayya",
+     "Girija",
+     "Devika",
+     "Suryakantham"
+    ],
+    "imdb": "tt0333105"
+   }
+  },
+  "6ko9c0d5QXg": {
+   "tmdb": 1094398
+  },
+  "L1cvkFW4cX0": {
+   "own": {
+    "title": "Madana Manjari",
+    "year": 1980,
+    "cast": [
+     "Ranganath",
+     "Jayamalini"
+    ],
+    "imdb": "tt9030610"
+   }
+  },
+  "SSY8o_NMOb4": {
+   "tmdb": 1265526
+  },
+  "nWgGQh6YhxM": {
+   "tmdb": 279338
+  },
+  "PyPkST-aEsM": {
+   "own": {
+    "title": "Kalavari Kodalu",
+    "year": 1964,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt8742850"
+   }
+  },
+  "rpOH_5RE0v4": {
+   "tmdb": 1605841
+  },
+  "y7hXA1IwiUE": {
+   "tmdb": 57734
+  },
+  "cmN0bocwdnU": {
+   "tmdb": 279328
+  },
+  "E80uQ17L1dM": {
+   "tmdb": 1482072
+  },
+  "UfC6Px6pYK0": {
+   "out": "dupe"
+  },
+  "kOtny-2c-3U": {
+   "tmdb": 866588
+  },
+  "dnGoASJDpko": {
+   "tmdb": 1355435
+  },
+  "jJVC9o5ZMj4": {
+   "own": {
+    "title": "Buchi Babu",
+    "year": 1980,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Jaya Prada",
+     "Mohan Babu",
+     "Dasari Narayana Rao"
+    ],
+    "imdb": "tt0262309"
+   }
+  },
+  "_uYHIZBFrN0": {
+   "own": {
+    "title": "Paruvu Prathishta",
+    "year": 1993,
+    "cast": [
+     "Suman",
+     "Suresh",
+     "Malashri"
+    ],
+    "imdb": "tt6925614"
+   }
+  },
+  "4gchSEqWujU": {
+   "own": {
+    "title": "Ugranarasimham",
+    "year": 1986,
+    "cast": [
+     "Krishnam Raju",
+     "Jayaprada",
+     "Mohan Babu"
+    ],
+    "imdb": "tt0262855"
+   }
+  },
+  "mKnd1QLvmg0": {
+   "out": "part 2"
+  },
+  "bBtYuj4cSEk": {
+   "own": {
+    "title": "Maa Inti Katha",
+    "year": 1990,
+    "cast": [
+     "Mohan Babu",
+     "Vani Viswanath",
+     "Charan Raj",
+     "Brahmanandam"
+    ],
+    "imdb": "tt1228988"
+   }
+  },
+  "B5JoderKrKo": {
+   "tmdb": 607310
+  },
+  "_jFh9djRono": {
+   "tmdb": 242911
+  },
+  "okS1b-tQEGI": {
+   "own": {
+    "title": "Bharyamani",
+    "year": 1984,
+    "cast": [
+     "Shoban Babu",
+     "Jayasudha"
+    ],
+    "imdb": "tt0355258"
+   }
+  },
+  "40-nN4B5j3s": {
+   "own": {
+    "title": "Raja Simha",
+    "year": 1969,
+    "cast": [
+     "Kantha Rao",
+     "Rajanala",
+     "Vanisree"
+    ],
+    "imdb": "tt0490202"
+   }
+  },
+  "1hbkMufj-pE": {
+   "tmdb": 306373
+  },
+  "xzvPiv3qIJI": {
+   "tmdb": 1269934
+  },
+  "czK9TwsECE8": {
+   "tmdb": 808835
+  },
+  "TkjdQ916PsI": {
+   "own": {
+    "title": "Palle Gootiki Pandagochindhi",
+    "year": 2023,
+    "cast": [],
+    "imdb": "tt27577692"
+   }
+  },
+  "Lzq-KabhrLo": {
+   "own": {
+    "title": "Abhimanavathi",
+    "year": 1975,
+    "cast": [
+     "Krishna"
+    ],
+    "imdb": "tt1492708"
+   }
+  },
+  "mVFC5RqYIpk": {
+   "own": {
+    "title": "Ramudu Kadu Krishnudu",
+    "year": 1983,
+    "cast": [
+     "Akkineni Nageswara Rao"
+    ],
+    "imdb": "tt0187443"
+   }
+  },
+  "WXNe0kJZzpg": {
+   "out": "dubbed (English film Director, 2022, IMDb tt14787448)"
+  },
+  "9RAGNEhyUO0": {
+   "tmdb": 577335
+  },
+  "Sy7emtoqijc": {
+   "own": {
+    "title": "Police Alludu",
+    "year": 1994,
+    "cast": [
+     "Krishna",
+     "Malasri",
+     "Anjali Devi",
+     "M. Balaiah"
+    ],
+    "imdb": "tt0779753"
+   }
+  },
+  "xP-3UGmCMcg": {
+   "tmdb": 307738
+  },
+  "f2EbOk09JQU": {
+   "own": {
+    "title": "Rowdy Number 1",
+    "year": 1988,
+    "cast": [
+     "Krishna (Bhagawan)",
+     "Radha (Sandhya)",
+     "Sarada (S.P. Sharvani)",
+     "and Kaikala Satyanarayana (S. Sivalingeswara Rao)"
+    ]
+   }
+  },
+  "efpFdGVxltI": {
+   "own": {
+    "title": "Raitu Kutumbam",
+    "year": 1971,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Kanchana",
+     "Anjali Devi"
+    ],
+    "imdb": "tt0260309"
+   }
+  },
+  "fuKseZqJXY8": {
+   "tmdb": 82788
+  },
+  "NaMHMpmcE3s": {
+   "tmdb": 1403464
+  },
+  "qaASiY4LuqE": {
+   "own": {
+    "title": "IPC Section: Bharya Bandhu",
+    "year": 2018,
+    "cast": [],
+    "imdb": "tt10467508"
+   }
+  },
+  "91N6rc4wPW8": {
+   "own": {
+    "title": "Sivanna",
+    "year": 2000,
+    "cast": [
+     "Sai Kumar"
+    ],
+    "imdb": "tt8836594"
+   }
+  },
+  "8u82s8YUec0": {
+   "tmdb": 307748
+  },
+  "AElWzvyIZ5A": {
+   "own": {
+    "title": "Yes Nenante Nene",
+    "year": 1994,
+    "cast": [
+     "Krishna",
+     "Rambha",
+     "Shaheena",
+     "Sai Kumar"
+    ],
+    "imdb": "tt0403694"
+   }
+  },
+  "8mnm_h5gfYE": {
+   "tmdb": 89838
+  },
+  "qYDXP5HvQa8": {
+   "tmdb": 997889
+  },
+  "bo83kpU5vV8": {
+   "own": {
+    "title": "Annapurnammagari Alludu",
+    "year": 1988,
+    "cast": [
+     "Rajasekhar",
+     "Bhanumathi",
+     "Seetha",
+     "Suthi Velu"
+    ],
+    "imdb": "tt0779724"
+   }
+  },
+  "ZJyM-wK-E8M": {
+   "own": {
+    "title": "Repati Koduku",
+    "year": 1992,
+    "cast": [
+     "Chandra Mohan",
+     "Jayasudha",
+     "Babu Mohan",
+     "Raavi Kondala Rao"
+    ],
+    "imdb": "tt8821834"
+   }
+  },
+  "sCwp16_cN9A": {
+   "own": {
+    "title": "Danavudu",
+    "year": 1984,
+    "cast": [
+     "Sobhan Babu"
+    ],
+    "imdb": "tt28297974"
+   }
+  },
+  "VgKyTnxPjio": {
+   "own": {
+    "title": "Todu Needa",
+    "year": 1965,
+    "cast": [
+     "N. T. Rama Rao",
+     "Bhanumathi"
+    ],
+    "imdb": "tt0259666"
+   }
+  },
+  "Az2-73B7vu4": {
+   "own": {
+    "title": "Undha..Ledha..?",
+    "year": 2017,
+    "cast": [
+     "Ankitha Muler",
+     "Ramakrishna"
+    ],
+    "imdb": "tt11252952"
+   }
+  },
+  "wLQftlbodcE": {
+   "own": {
+    "title": "Muchataga Mugguru",
+    "year": 1985,
+    "cast": [
+     "Chandra Mohan",
+     "Rajendra Prasad",
+     "Tulasi"
+    ],
+    "imdb": "tt0271650"
+   }
+  },
+  "8v7LkmeMRdw": {
+   "own": {
+    "title": "Aakali Rajyam",
+    "year": 1981,
+    "cast": [
+     "Kamal Haasan",
+     "Sridevi"
+    ],
+    "imdb": "tt33058915"
+   }
+  },
+  "-yfspVyMh-k": {
+   "tmdb": 784572
+  },
+  "rXOKa6kCS84": {
+   "tmdb": 395741
+  },
+  "LmcXuA4f04I": {
+   "tmdb": 621654
+  },
+  "N6TZrk3zRPg": {
+   "own": {
+    "title": "Rama chilaka",
+    "year": 1978,
+    "cast": [
+     "Vanisri"
+    ],
+    "imdb": "tt8821316"
+   }
+  },
+  "UMILux3HKr0": {
+   "tmdb": 674172
+  },
+  "IaL6Zzyit_A": {
+   "own": {
+    "title": "Abbaigaru Ammaigaru",
+    "year": 1972,
+    "cast": [
+     "Krishna",
+     "Vanisri",
+     "Geethanjali",
+     "B. Padmanabham"
+    ],
+    "imdb": "tt1485669"
+   }
+  },
+  "_HSOBshV9CA": {
+   "own": {
+    "title": "Dorakani Donga",
+    "year": 1988,
+    "cast": [
+     "Krishna",
+     "Rajani",
+     "Mohan Babu"
+    ],
+    "imdb": "tt1364203"
+   }
+  },
+  "ZKXFaLgGpOc": {
+   "own": {
+    "title": "Krishnagaradi",
+    "year": 1985,
+    "cast": [
+     "Krishna",
+     "Jaya Prada",
+     "Kaikala Satyanarayana"
+    ],
+    "imdb": "tt0355665"
+   }
+  },
+  "kQ7j-mmtREw": {
+   "own": {
+    "title": "Shakuntala",
+    "year": 1966,
+    "cast": [
+     "N. T. Rama Rao",
+     "B. Saroja Devi",
+     "Padmanabham"
+    ],
+    "imdb": "tt0263986"
+   }
+  },
+  "kkYDZ9nRfKo": {
+   "own": {
+    "title": "Bramhanda",
+    "year": 2025,
+    "cast": [],
+    "imdb": "tt35498472"
+   }
+  },
+  "RJeQ4HRy-sw": {
+   "tmdb": 478747
+  },
+  "4dVQu648pZU": {
+   "own": {
+    "title": "Jagannatakam",
+    "year": 2022,
+    "cast": [
+     "Parvateesham"
+    ],
+    "imdb": "tt21308470"
+   }
+  },
+  "j0lRoUMa2-8": {
+   "tmdb": 279479
+  },
+  "HAkEYvmfmv4": {
+   "own": {
+    "title": "Amma Naa Kodala",
+    "year": 1995,
+    "cast": [
+     "Soundarya",
+     "Vinod Kumar",
+     "Vanisri"
+    ],
+    "imdb": "tt11337372"
+   }
+  },
+  "VUtkLvkwjnQ": {
+   "own": {
+    "title": "Vijrumbhana",
+    "year": 1986,
+    "cast": [
+     "Sobhan Babu",
+     "Jayasudha",
+     "Shobana"
+    ],
+    "imdb": "tt8870646"
+   }
+  },
+  "11XuddOoCjY": {
+   "own": {
+    "title": "Pelli Chesi Chupistham",
+    "year": 1983,
+    "cast": [
+     "Chandra Mohan",
+     "Vijayashanti",
+     "Rajendra Prasad"
+    ],
+    "imdb": "tt9728826"
+   }
+  },
+  "xDGSssUip_k": {
+   "tmdb": 1293900
+  },
+  "wHzpe9LM38c": {
+   "own": {
+    "title": "Rajugari Kodipulao",
+    "year": 2023,
+    "cast": [
+     "Shiva Kona",
+     "P. Prabhakar",
+     "Neha Deshpande",
+     "Kunal Kaushik"
+    ],
+    "imdb": "tt28285070"
+   }
+  },
+  "0Roz0IXcSD8": {
+   "tmdb": 1251016
+  },
+  "CsLFPDQklq0": {
+   "tmdb": 551946
+  },
+  "K204ZXQmEcw": {
+   "tmdb": 997875
+  },
+  "5HLNdbTRtrk": {
+   "own": {
+    "title": "Anubandham",
+    "year": 1984,
+    "cast": [
+     "Akkineni Nageswara Rao"
+    ],
+    "imdb": "tt0331846"
+   }
+  },
+  "ffMQuwtYRqA": {
+   "tmdb": 1557075
+  },
+  "zwdPJhBy6U0": {
+   "own": {
+    "title": "Palanati Pulli",
+    "year": 1984,
+    "cast": [
+     "Nandamuri Balakrishna",
+     "Bhanupriya"
+    ],
+    "imdb": "tt8790508"
+   }
+  },
+  "ttdlGPYfdF4": {
+   "own": {
+    "title": "Bezwada Bebbuli",
+    "year": 1983,
+    "cast": [],
+    "imdb": "tt1435467"
+   }
+  },
+  "PRzne1di6aI": {
+   "out": "left out"
+  },
+  "74rnEC9CUfU": {
+   "tmdb": 925256
+  },
+  "spxbAb9nFGA": {
+   "own": {
+    "title": "Sambarala Rambabu",
+    "year": 1970,
+    "cast": [
+     "Chalam",
+     "Sharada",
+     "S. V. Ranga Rao"
+    ],
+    "imdb": "tt0326103"
+   }
+  },
+  "CyOEqh89hco": {
+   "tmdb": 478747
+  },
+  "RgrC6fjdjpE": {
+   "tmdb": 807596
+  },
+  "Q7xYZSrAQxw": {
+   "own": {
+    "title": "Jagannatha Rathachakralu",
+    "year": 1982,
+    "cast": [
+     "Krishna",
+     "Jaya Prada",
+     "Jaggayya",
+     "Giribabu"
+    ],
+    "imdb": "tt0262515"
+   }
+  },
+  "1l5JFO4H9FI": {
+   "own": {
+    "title": "Daddy Daddy",
+    "year": 1998,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Jayasudha",
+     "Harish",
+     "Raasi"
+    ],
+    "imdb": "tt0263248"
+   }
+  },
+  "iRZ233oclEQ": {
+   "tmdb": 1766554
+  },
+  "v6gfEd5p45o": {
+   "tmdb": 1269746
+  },
+  "SkseXRAdOwM": {
+   "own": {
+    "title": "Nivurigappina Nippu",
+    "year": 1982,
+    "cast": [
+     "Krishna",
+     "Jayaprada",
+     "Sivaji Ganesan"
+    ],
+    "imdb": "tt1445699"
+   }
+  },
+  "tge5IdQknIk": {
+   "tmdb": 1420620
+  },
+  "wLDpynn5iHw": {
+   "tmdb": 1420471
+  },
+  "Uv2duTPHLV0": {
+   "tmdb": 307744
+  },
+  "81m6SJr57dE": {
+   "tmdb": 997875
+  },
+  "H51wBruhh7c": {
+   "own": {
+    "title": "Kumkuma Tilakam",
+    "year": 1983,
+    "cast": [
+     "Murali Mohan",
+     "Jayasudha"
+    ],
+    "imdb": "tt0355671"
+   }
+  },
+  "gZHApiAnRy0": {
+   "tmdb": 400721
+  },
+  "IRFzcAqwjos": {
+   "tmdb": 295590
+  },
+  "PohYav2-_AU": {
+   "own": {
+    "title": "Allari Baava",
+    "year": 1980,
+    "cast": [],
+    "imdb": "tt10078478"
+   }
+  },
+  "r_iUEhQp04k": {
+   "own": {
+    "title": "Tirupathamma Katha",
+    "year": 1963,
+    "cast": [
+     "N. T. Rama Rao",
+     "Krishna Kumari"
+    ],
+    "imdb": "tt0288258"
+   }
+  },
+  "MQyR3r29lCA": {
+   "tmdb": 1714954
+  },
+  "F83FcR_vAtg": {
+   "tmdb": 1605246
+  },
+  "L2FGR7ZGsxw": {
+   "own": {
+    "title": "Raaraju",
+    "year": 1984,
+    "cast": [
+     "Krishnam Raju",
+     "Vijayashanti",
+     "Sharada",
+     "Suman"
+    ],
+    "imdb": "tt0355929"
+   }
+  },
+  "EiPd7uRI0GQ": {
+   "tmdb": 1036785
+  },
+  "ZvdZnvjgTXw": {
+   "tmdb": 1339339
+  },
+  "fL8ZqNsCGoQ": {
+   "tmdb": 939987
+  },
+  "aayQEWdAo9I": {
+   "out": "dubbed?"
+  },
+  "cZ0E7F-BkVQ": {
+   "own": {
+    "title": "Penki Pellam",
+    "year": 1956,
+    "cast": [
+     "N. T. Rama Rao",
+     "Rajasulochana",
+     "Relangi",
+     "Nagabhushanam"
+    ],
+    "imdb": "tt0263852"
+   }
+  },
+  "1FrQ2UMk5VE": {
+   "tmdb": 1792031
+  },
+  "CSkR_reIhLs": {
+   "tmdb": 307959
+  },
+  "WidvcSpJ2u4": {
+   "tmdb": 199808
+  },
+  "umD0weD3RHE": {
+   "tmdb": 624597
+  },
+  "wPBuqp5rUYY": {
+   "tmdb": 535369
+  },
+  "0QvzMCy3O0w": {
+   "own": {
+    "title": "Mama Kodalu",
+    "year": 1993,
+    "cast": [
+     "Dasari Narayana Rao",
+     "Ramesh Babu",
+     "Vani Viswanath"
+    ],
+    "imdb": "tt0262599"
+   }
+  },
+  "AVgAJWKvPtg": {
+   "tmdb": 717240
+  },
+  "-vfjaLUSuxs": {
+   "tmdb": 86141
+  },
+  "mHwK4vJSGuE": {
+   "own": {
+    "title": "Radhamma Pelli",
+    "year": 1974,
+    "cast": [
+     "Krishna",
+     "Sharada",
+     "Satyanarayana"
+    ],
+    "imdb": "tt0262721"
+   }
+  },
+  "23TO50R2P_0": {
+   "own": {
+    "title": "Pelladi Chupistha",
+    "year": 1998,
+    "cast": [
+     "Vadde Naveen",
+     "Roja",
+     "Ravali",
+     "S. P. Balasubrahmanyam"
+    ],
+    "imdb": "tt1579855"
+   }
+  },
+  "Ys0kCHORZuM": {
+   "tmdb": 1262515
+  },
+  "wnDLcRygkwE": {
+   "own": {
+    "title": "Devalayam",
+    "year": 1985,
+    "cast": [
+     "Shoban Babu",
+     "Vijayashanti",
+     "J. V. Somayajulu"
+    ],
+    "imdb": "tt0233554"
+   }
+  },
+  "Dgrxa2pf2Bo": {
+   "tmdb": 1436222
+  },
+  "zl4KRNTaiaE": {
+   "tmdb": 307484
+  },
+  "wqwiw-r8ttg": {
+   "tmdb": 80948
+  },
+  "am_v0ptlHlM": {
+   "tmdb": 1842410
+  },
+  "Tu47QZVqNF4": {
+   "own": {
+    "title": "Todu Needa",
+    "year": 1965,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt0259666"
+   }
+  },
+  "OVkb0oe_WNA": {
+   "own": {
+    "title": "Thalli Thandrulu",
+    "year": 1970,
+    "cast": [
+     "Sobhan Babu",
+     "Savitri",
+     "Jaggayya"
+    ],
+    "imdb": "tt0361048"
+   }
+  },
+  "o1Vy1cn5QEY": {
+   "own": {
+    "title": "Maharaju",
+    "year": 1985,
+    "cast": [
+     "Sobhan Babu",
+     "Suhasini Maniratnam",
+     "Swapna"
+    ],
+    "imdb": "tt8757610"
+   }
+  },
+  "JIvOsozWvpM": {
+   "own": {
+    "title": "Chalaki Rani Khiladi Raja",
+    "year": 1971,
+    "cast": [
+     "Krishna",
+     "Vijayalalitha",
+     "Anjali Devi"
+    ],
+    "imdb": "tt8706616"
+   }
+  },
+  "w_FcKIGLRTI": {
+   "own": {
+    "title": "Aada Paduchu",
+    "year": 1967,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt0263019"
+   }
+  },
+  "6AOvJwbcKBk": {
+   "own": {
+    "title": "Sreevarante Mavare",
+    "year": 1998,
+    "cast": [
+     "Suman",
+     "Vijayashanti",
+     "Kota Srinivasa Rao",
+     "Sudhakar"
+    ],
+    "imdb": "tt8851682"
+   }
+  },
+  "u6MrldQuuNA": {
+   "own": {
+    "title": "Doragariki DongaPellam",
+    "year": 1994,
+    "cast": [
+     "Krishna",
+     "Vijayashanti",
+     "Jayasudha",
+     "Kota Srinivasa Rao"
+    ],
+    "imdb": "tt10244234"
+   }
+  },
+  "-lsGG0bERJc": {
+   "tmdb": 1490629
+  },
+  "-jqZnEyCPEY": {
+   "own": {
+    "title": "Puttinillu Mettinillu",
+    "year": 1973,
+    "cast": [
+     "Krishna",
+     "Shoban Babu",
+     "Lakshmi",
+     "Chandrakala"
+    ],
+    "imdb": "tt10545928"
+   }
+  },
+  "5xMunN0gqOA": {
+   "own": {
+    "title": "Mamatha",
+    "year": 1973,
+    "cast": [
+     "Krishna",
+     "Jamuna",
+     "Krishnam Raju",
+     "Kaikala Satyanarayana"
+    ],
+    "imdb": "tt8757956"
+   }
+  },
+  "ORyWwzxQR_s": {
+   "tmdb": 510040
+  },
+  "qD8gURNEeEw": {
+   "own": {
+    "title": "Vara Prasad Potti Prasad",
+    "year": 2011,
+    "cast": [
+     "Srinivas Avasarala",
+     "Vijay Sai",
+     "Karina Shah",
+     "Priya Ahuja"
+    ],
+    "imdb": "tt8862690"
+   }
+  },
+  "NaEDnAysyQ4": {
+   "own": {
+    "title": "Jhansi rani",
+    "year": 1988,
+    "cast": [
+     "Rajendra Prasad",
+     "Bhanupriya"
+    ],
+    "imdb": "tt8737654"
+   }
+  },
+  "iygZ546LYVo": {
+   "tmdb": 262227
+  },
+  "GXc7xvgCtBs": {
+   "tmdb": 588708
+  },
+  "u9OONznlc6A": {
+   "own": {
+    "title": "Raithu Bharatam",
+    "year": 1994,
+    "cast": [
+     "Krishna"
+    ],
+    "imdb": "tt0779757"
+   }
+  },
+  "qoM6kKQGtcs": {
+   "own": {
+    "title": "Mondighatam",
+    "year": 1982,
+    "cast": [
+     "Chiranjeevi",
+     "Radhika Sarathkumar"
+    ],
+    "imdb": "tt0246083"
+   }
+  },
+  "C4etAfpN8A0": {
+   "tmdb": 1612068
+  },
+  "TJHc706Ycp0": {
+   "own": {
+    "title": "Manchiki Maro Peru",
+    "year": 1976,
+    "cast": [
+     "N. T. Rama Rao",
+     "Krishnam Raju",
+     "Padmapriya",
+     "Satyanarayana"
+    ],
+    "imdb": "tt0261820"
+   }
+  },
+  "28AWzpi0IqE": {
+   "own": {
+    "title": "Evvadabba Sommu",
+    "year": 1979,
+    "cast": [
+     "Krishna",
+     "Sripriya",
+     "Eswar Rao",
+     "Kavitha"
+    ],
+    "imdb": "tt0779733"
+   }
+  },
+  "HGzau2sh5sA": {
+   "tmdb": 281937
+  },
+  "rLOlpvzrthA": {
+   "own": {
+    "title": "Panchami",
+    "year": 2015,
+    "cast": [
+     "Archana"
+    ],
+    "imdb": "tt13604486"
+   }
+  },
+  "bAqe3PMMqwo": {
+   "tmdb": 646011
+  },
+  "Ftlysunr6Yw": {
+   "own": {
+    "title": "James Bond 999",
+    "year": 1984,
+    "cast": [
+     "Suman",
+     "Bhanupriya"
+    ],
+    "imdb": "tt10426998"
+   }
+  },
+  "mo_vbPHlIQw": {
+   "tmdb": 1743495
+  },
+  "Z7kIZUZj5ko": {
+   "tmdb": 307515
+  },
+  "vxzEiL3yv6Q": {
+   "tmdb": 1055200
+  },
+  "-t0yp60QFIk": {
+   "tmdb": 1769705
+  },
+  "RHem8Rvun4Y": {
+   "own": {
+    "title": "Sundari Subbarao",
+    "year": 1984,
+    "cast": [
+     "Chandra Mohan"
+    ],
+    "imdb": "tt7880706"
+   }
+  },
+  "3z4K0PrRDXI": {
+   "tmdb": 872012
+  },
+  "Ou2hz1wEUI8": {
+   "own": {
+    "title": "Varma Veedu Teda",
+    "year": 2022,
+    "cast": [],
+    "imdb": "tt16974912"
+   }
+  },
+  "fH8LgDapses": {
+   "own": {
+    "title": "Aada Puli",
+    "year": 1984,
+    "cast": [],
+    "imdb": "tt0395925"
+   }
+  },
+  "Tw3-f_AAi54": {
+   "tmdb": 933194
+  },
+  "I_yDxL5wXqs": {
+   "own": {
+    "title": "Sirimalle Puvva",
+    "year": 2023,
+    "cast": [
+     "Srikara Krishna",
+     "Sravani Nikki"
+    ],
+    "imdb": "tt26493916"
+   }
+  },
+  "xevN3i3ZPyg": {
+   "tmdb": 1729151
+  },
+  "1etSzMPMfZ4": {
+   "tmdb": 474473
+  },
+  "5eYNLvDoXUw": {
+   "tmdb": 281839
+  },
+  "mH9NapfgUfw": {
+   "own": {
+    "title": "Manushulu Marali",
+    "year": 1969,
+    "cast": [
+     "Shoban Babu",
+     "Sharada",
+     "Haranath"
+    ],
+    "imdb": "tt0325787"
+   }
+  },
+  "3GI_jCoXvBk": {
+   "own": {
+    "title": "Kaasi",
+    "year": 2004,
+    "cast": [
+     "J. D. Chakravarthy",
+     "Keerthi Chawla"
+    ],
+    "imdb": "tt1579782"
+   }
+  },
+  "1voWcWRhvls": {
+   "tmdb": 274378
+  },
+  "k1uTj3CPosg": {
+   "own": {
+    "title": "Challenge Ramudu",
+    "year": 1980,
+    "cast": [
+     "N. T. Rama Rao",
+     "Jayaprada",
+     "Geetha"
+    ],
+    "imdb": "tt8231066"
+   }
+  },
+  "noRmzC00cnQ": {
+   "own": {
+    "title": "Donga gari Swagatham",
+    "year": 1987,
+    "cast": [
+     "Krishna",
+     "Vijayashanti",
+     "Jaggayya",
+     "Kaikala Satyanarayana"
+    ],
+    "imdb": "tt8714182"
+   }
+  },
+  "T0-negX2pZ0": {
+   "tmdb": 285930
+  },
+  "FjdgHRZgAfs": {
+   "own": {
+    "title": "Mahabaladu",
+    "year": 1969,
+    "cast": [
+     "Krishna",
+     "Vanisri",
+     "Raja Babu",
+     "Thyagaraju"
+    ],
+    "imdb": "tt0246055"
+   }
+  },
+  "YKvBRw0YJv0": {
+   "own": {
+    "title": "Rotation Chakravarthi",
+    "year": 1987,
+    "cast": [
+     "Dasari Narayana Rao",
+     "Sharada"
+    ],
+    "imdb": "tt0359916"
+   }
+  },
+  "NkT20dRtD44": {
+   "own": {
+    "title": "Challenge Ramudu",
+    "year": 1980,
+    "cast": [
+     "N. T. Rama Rao",
+     "Jaya Prada",
+     "Gummadi",
+     "Satyanarayana"
+    ],
+    "imdb": "tt8231066"
+   }
+  },
+  "tA6aeH0Mg8Q": {
+   "own": {
+    "title": "Srimathi Kaavali",
+    "year": 1984,
+    "cast": [
+     "Mohan Babu",
+     "Radhika",
+     "Giri Babu",
+     "Allu Ramalingaiah"
+    ],
+    "imdb": "tt1246598"
+   }
+  },
+  "PCr_iy4wrGw": {
+   "own": {
+    "title": "Prajarajyam",
+    "year": 1983,
+    "cast": [
+     "Krishna",
+     "Jaya Prada"
+    ],
+    "imdb": "tt13189560"
+   }
+  },
+  "AaEYuq_4bdA": {
+   "own": {
+    "title": "Eedu Jodu",
+    "year": 1963,
+    "cast": [
+     "Jamuna",
+     "Kongara Jaggayya",
+     "Manimala"
+    ],
+    "imdb": "tt7284340"
+   }
+  },
+  "MtExIYAyGRA": {
+   "tmdb": 279352
+  },
+  "ijKXXd2uv5U": {
+   "own": {
+    "title": "Chinna",
+    "year": 2001,
+    "cast": [
+     "Dasari Arun Kumar",
+     "Dasari Narayana Rao",
+     "Akanksha"
+    ],
+    "imdb": "tt0263199"
+   }
+  },
+  "QYRy3ikhsBU": {
+   "own": {
+    "title": "Pattukunte Laksha",
+    "year": 1971,
+    "cast": [
+     "Krishna",
+     "Vijayalalitha",
+     "Nagabhushanam",
+     "Kaikala Satyanarayana"
+    ],
+    "imdb": "tt8793832"
+   }
+  },
+  "wqFyoFBTFPA": {
+   "tmdb": 906339
+  },
+  "qlf6b-Ad0c8": {
+   "own": {
+    "title": "Kodukulu",
+    "year": 1998,
+    "cast": [
+     "Sai Kumar",
+     "Sanghavi",
+     "Sharada",
+     "Sivaji Raja"
+    ],
+    "imdb": "tt1579790"
+   }
+  },
+  "vnKl_RckyS4": {
+   "own": {
+    "title": "Gajula Kishtayya",
+    "year": 1975,
+    "cast": [
+     "Krishna",
+     "Zarina Wahab",
+     "Anjali Devi",
+     "Nirmalamma"
+    ],
+    "imdb": "tt0298877"
+   }
+  },
+  "s-JrAvUr3Hg": {
+   "own": {
+    "title": "Athani Kante Ghanudu",
+    "year": 1978,
+    "cast": [
+     "Krishna",
+     "Jayaprada",
+     "Rao Gopal Rao",
+     "Sowcar Janaki"
+    ],
+    "imdb": "tt31122803"
+   }
+  },
+  "VCX36x-SAII": {
+   "tmdb": 279350
+  },
+  "L8125hPQmYQ": {
+   "tmdb": 117848
+  },
+  "FXe12ZLrNT4": {
+   "tmdb": 308225
+  },
+  "suxF2QDcbhQ": {
+   "own": {
+    "title": "Bujjigadi Babai",
+    "year": 1990,
+    "cast": [
+     "Naresh",
+     "Nirosha",
+     "Raadha"
+    ],
+    "imdb": "tt8881062"
+   }
+  },
+  "XSnPnwA99kw": {
+   "own": {
+    "title": "Kongu Chatu Krishnudu",
+    "year": 1993,
+    "cast": [
+     "Naresh",
+     "Meena",
+     "Brahmanandam"
+    ],
+    "imdb": "tt1579593"
+   }
+  },
+  "6UHIYEGPdVA": {
+   "tmdb": 508887
+  },
+  "v4UU3g-EXFk": {
+   "own": {
+    "title": "Bangaru Lakshmi",
+    "year": 1980,
+    "cast": [
+     "Chandra Mohan",
+     "Jayasudha",
+     "Pandari Bai"
+    ],
+    "imdb": "tt0371562"
+   }
+  },
+  "FKiMBT0-Iks": {
+   "out": "dubbed (Kannada film Jaggu, 1982, IMDb tt8737530)"
+  },
+  "5Wf9aiepmkU": {
+   "tmdb": 1804478
+  },
+  "5eS15fNbhY4": {
+   "own": {
+    "title": "Maa Inti Velugu",
+    "year": 1972,
+    "cast": [
+     "Krishna",
+     "Anjali Devi"
+    ],
+    "imdb": "tt0390196"
+   }
+  },
+  "qsJ1L83XmgQ": {
+   "own": {
+    "title": "Kaasi",
+    "year": 2004,
+    "cast": [
+     "J. D. Chakravarthy",
+     "Keerthi Chawla",
+     "Brahmanandam"
+    ],
+    "imdb": "tt1579782"
+   }
+  },
+  "kBRpgU_3gdA": {
+   "own": {
+    "title": "Ee Tharam Manishi",
+    "year": 1977,
+    "cast": [
+     "Shoban Babu",
+     "Jaya Prada",
+     "Lakshmi"
+    ],
+    "imdb": "tt0389958"
+   }
+  },
+  "y7xQcNIUVxU": {
+   "tmdb": 632853
+  },
+  "8vXfaFESzlQ": {
+   "tmdb": 279318
+  },
+  "yMSkXGPX1xY": {
+   "tmdb": 997854
+  },
+  "Ye0HEsiTSh4": {
+   "own": {
+    "title": "Soggadi Saradalu",
+    "year": 2004,
+    "cast": [
+     "Santosh Pavan",
+     "Harika",
+     "Brahmanandam"
+    ],
+    "imdb": "tt1579876"
+   }
+  },
+  "6NQfFjliXaY": {
+   "tmdb": 1089347
+  },
+  "NJfXhtROe0A": {
+   "own": {
+    "title": "Pula Rangadu",
+    "year": 1989,
+    "cast": [
+     "Rajendra Prasad"
+    ],
+    "imdb": "tt1580008"
+   }
+  },
+  "xWAuyFbDThk": {
+   "own": {
+    "title": "Amma Mata",
+    "year": 1972,
+    "cast": [
+     "Sobhan Babu",
+     "Vanisri",
+     "Savitri"
+    ],
+    "imdb": "tt0186815"
+   }
+  },
+  "nyOCgniZOdI": {
+   "tmdb": 82777
+  },
+  "lxu6a-maKFI": {
+   "own": {
+    "title": "Subhavartha",
+    "year": 1998,
+    "cast": [],
+    "imdb": "tt1575687"
+   }
+  },
+  "vxmQNFVAVhI": {
+   "tmdb": 882420
+  },
+  "Q-ijX7vQoXE": {
+   "own": {
+    "title": "Bhagavan",
+    "year": 1989,
+    "cast": [
+     "Krishnam Raju",
+     "Bhanupriya",
+     "Kaikala Satyanarayana",
+     "Kota Srinivasa Rao"
+    ],
+    "imdb": "tt8694672"
+   }
+  },
+  "0PcVRxd2WJE": {
+   "own": {
+    "title": "Black Tiger",
+    "year": 1989,
+    "cast": [
+     "Ramesh Babu"
+    ],
+    "imdb": "tt0262287"
+   }
+  },
+  "Q7t9YbD1r-8": {
+   "own": {
+    "title": "Alludugaru Zindabad",
+    "year": 1981,
+    "cast": [
+     "Sobhan Babu",
+     "Sharada",
+     "Geetha"
+    ],
+    "imdb": "tt0350517"
+   }
+  },
+  "rRMYzQWTofs": {
+   "own": {
+    "title": "Manchi Vaalaku Manchivadu",
+    "year": 1973,
+    "cast": [
+     "Krishna",
+     "Vijaya Nirmala"
+    ],
+    "imdb": "tt0779741"
+   }
+  },
+  "auu_Emn3Bis": {
+   "own": {
+    "title": "Hanthakulu Devanthakulu",
+    "year": 1972,
+    "cast": [],
+    "imdb": "tt1360157"
+   }
+  },
+  "PkqJLkXuCQ8": {
+   "tmdb": 341310
+  },
+  "tS0No0Ay1f8": {
+   "tmdb": 1629155
+  },
+  "YBmDSxAsFqU": {
+   "own": {
+    "title": "Maa Voori Pedda Manushulu",
+    "year": 1981,
+    "cast": [
+     "Narasimha Raju",
+     "Jyothi",
+     "Rao Gopal Rao",
+     "Nutan Prasad"
+    ],
+    "imdb": "tt8761792"
+   }
+  },
+  "LbzCqlaoTMo": {
+   "tmdb": 509870
+  },
+  "obXy7KeSJWg": {
+   "own": {
+    "title": "Suprabhatam",
+    "year": 1998,
+    "cast": [
+     "Srikanth",
+     "Raasi"
+    ],
+    "imdb": "tt1612058"
+   }
+  },
+  "92W8OyzyEXo": {
+   "own": {
+    "title": "Gundammagari Krishnulu",
+    "year": 1987,
+    "cast": [
+     "Rajendra Prasad",
+     "Rajani",
+     "Nirmalamma"
+    ],
+    "imdb": "tt0271535"
+   }
+  },
+  "WMAyDXPZPuo": {
+   "own": {
+    "title": "Saradaa Ramudu",
+    "year": 1980,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt1436457"
+   }
+  },
+  "OZdS6TNJSj0": {
+   "own": {
+    "title": "Collector Vijaya",
+    "year": 1987,
+    "cast": [
+     "Vijaya Nirmala",
+     "Murali Mohan",
+     "Naresh"
+    ],
+    "imdb": "tt0363522"
+   }
+  },
+  "P8_Q83DGCp4": {
+   "own": {
+    "title": "Devadasu Malli Puttadu",
+    "year": 1978,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Vanisri",
+     "Savitri",
+     "Jaya Prada"
+    ],
+    "imdb": "tt0262365"
+   }
+  },
+  "sXmkay06wLQ": {
+   "own": {
+    "title": "Prema Thapassu",
+    "year": 1991,
+    "cast": [
+     "Rajendra Prasad"
+    ],
+    "imdb": "tt1579674"
+   }
+  },
+  "YqBJsrXapR4": {
+   "own": {
+    "title": "Jarigina Katha",
+    "year": 1969,
+    "cast": [
+     "Krishna",
+     "Kanchana",
+     "Jaggayya"
+    ],
+    "imdb": "tt9557654"
+   }
+  },
+  "0WdUWiZ-n-4": {
+   "own": {
+    "title": "Manchi Manasuku Manchi Rojulu",
+    "year": 1958,
+    "cast": [
+     "N. T. Rama Rao",
+     "Rajasulochana",
+     "Relangi"
+    ],
+    "imdb": "tt0261819"
+   }
+  },
+  "pMlL4PwSg60": {
+   "own": {
+    "title": "Bhagasthulu",
+    "year": 1975,
+    "cast": [
+     "Nagabhushanam",
+     "Jayanthi",
+     "Kaikala Satyanarayana"
+    ],
+    "imdb": "tt8694604"
+   }
+  },
+  "2lIW-Ak6d5Q": {
+   "own": {
+    "title": "Yemaipothaney",
+    "year": 2022,
+    "cast": [],
+    "imdb": "tt15395702"
+   }
+  },
+  "mg__N8l565g": {
+   "tmdb": 894490
+  },
+  "U9_fwiKTsq4": {
+   "own": {
+    "title": "Pelli Koduku",
+    "year": 1994,
+    "cast": [
+     "Naresh",
+     "Divyavani",
+     "Sangeetha"
+    ],
+    "imdb": "tt0249870"
+   }
+  },
+  "EZv1pSQq7LQ": {
+   "tmdb": 634505
+  },
+  "KEfkjatgr9A": {
+   "own": {
+    "title": "Bomma Borusa",
+    "year": 1971,
+    "cast": [
+     "Chandra Mohan",
+     "S. Varalakshmi",
+     "Chalam"
+    ],
+    "imdb": "tt0154245"
+   }
+  },
+  "eU2PaB8wcXI": {
+   "own": {
+    "title": "Aranyakanda",
+    "year": 1986,
+    "cast": [
+     "Akkineni Nagarjuna"
+    ],
+    "imdb": "tt1675735"
+   }
+  },
+  "87cQBCtZjSw": {
+   "tmdb": 319797
+  },
+  "-TIo_9kV6rs": {
+   "own": {
+    "title": "Aada Puli",
+    "year": 1984,
+    "cast": [
+     "Mohan Babu",
+     "Jayasudha",
+     "Silk Smitha"
+    ],
+    "imdb": "tt0395925"
+   }
+  },
+  "0bxogOEtqJI": {
+   "own": {
+    "title": "Prathighatana",
+    "year": 2014,
+    "cast": [
+     "Charmee Kaur",
+     "Reshma Rathore",
+     "Raghu Babu",
+     "Posani Krishna Murali"
+    ],
+    "imdb": "tt10039008"
+   }
+  },
+  "6BFTRg-tdQk": {
+   "tmdb": 281876
+  },
+  "l04K8xLcmr4": {
+   "tmdb": 1607120
+  },
+  "nVOZRXVtm1o": {
+   "tmdb": 80804
+  },
+  "qAlCxhRIlJ0": {
+   "own": {
+    "title": "Ugranetrudu",
+    "year": 1988,
+    "cast": [
+     "Suman",
+     "Rajini",
+     "Khushboo",
+     "Kaikala Satyanarayana"
+    ],
+    "imdb": "tt8857934"
+   }
+  },
+  "qGWkIAaOlMA": {
+   "own": {
+    "title": "Raktha Sambandham",
+    "year": 1962,
+    "cast": [
+     "N. T. Rama Rao",
+     "Savitri",
+     "Kantha Rao"
+    ],
+    "imdb": "tt0263915"
+   }
+  },
+  "Y9cVmqs4o1M": {
+   "own": {
+    "title": "Rama Lakshmanulu",
+    "year": 1981,
+    "cast": [
+     "Krishnam Raju",
+     "Jayasudha",
+     "Mohan Babu",
+     "Jaggayya"
+    ],
+    "imdb": "tt8821400"
+   }
+  },
+  "lZenhjooa4s": {
+   "tmdb": 281871
+  },
+  "q_qmSrP-16Q": {
+   "own": {
+    "title": "Nadimantrapu Siri",
+    "year": 1968,
+    "cast": [
+     "Haranath",
+     "Vijaya Nirmala"
+    ],
+    "imdb": "tt0260219"
+   }
+  },
+  "YXQE2ihmXmc": {
+   "own": {
+    "title": "Mayadari Mosagadu",
+    "year": 1993,
+    "cast": [],
+    "imdb": "tt6914532"
+   }
+  },
+  "yNckozMYRyo": {
+   "tmdb": 994562
+  },
+  "E40KlJdR-tA": {
+   "own": {
+    "title": "America Abbayi",
+    "year": 1987,
+    "cast": [
+     "Rajasekhar",
+     "Radhika",
+     "Ashwini",
+     "Charan Raj"
+    ],
+    "imdb": "tt0264352"
+   }
+  },
+  "ZRdyBUv3ruM": {
+   "tmdb": 903142
+  },
+  "erXXNw-E5a0": {
+   "own": {
+    "title": "Bandhipotu Bhimanna",
+    "year": 1969,
+    "cast": [
+     "S. V. Ranga Rao",
+     "Krishna",
+     "Vijaya Nirmala"
+    ],
+    "imdb": "tt0389780"
+   }
+  },
+  "xHuXdflcpRE": {
+   "tmdb": 307738
+  },
+  "XVWzBQ0copE": {
+   "out": "dubbed (Hindi film Mirror, 2019, IMDb tt14852026)"
+  },
+  "StApO4oeqfI": {
+   "own": {
+    "title": "Prajarajyam",
+    "year": 1983,
+    "cast": [
+     "Krishna",
+     "Jaya Prada",
+     "Kaikala Satyanarayana",
+     "Rao Gopal Rao"
+    ],
+    "imdb": "tt13189560"
+   }
+  },
+  "GIoyuSKMMoA": {
+   "own": {
+    "title": "Ganaa",
+    "year": 2023,
+    "cast": [],
+    "imdb": "tt24668540"
+   }
+  },
+  "BQZxrdWVXXs": {
+   "tmdb": 1842421
+  },
+  "HivsRGENeQs": {
+   "tmdb": 1680150
+  },
+  "miN4Cj7RN70": {
+   "tmdb": 637464
+  },
+  "kxLr6Nty-OM": {
+   "tmdb": 89838
+  },
+  "tsfonKEUZnI": {
+   "tmdb": 486399
+  },
+  "qOBh_QFzOto": {
+   "tmdb": 395741
+  },
+  "POTFqOoofxs": {
+   "own": {
+    "title": "Gowthami",
+    "year": 1987,
+    "cast": [
+     "Suhasini Maniratnam",
+     "Sarath Babu"
+    ],
+    "imdb": "tt32886894"
+   }
+  },
+  "p0PjIsr05qI": {
+   "tmdb": 371363
+  },
+  "Z1hzXafpE1g": {
+   "tmdb": 82770
+  },
+  "rUWBq-wUZl8": {
+   "own": {
+    "title": "Kai Raja Kai",
+    "year": 1984,
+    "cast": [
+     "Murali Mohan",
+     "Chandra Mohan",
+     "Sumalatha"
+    ],
+    "imdb": "tt10664768"
+   }
+  },
+  "XBBvkrng9Xs": {
+   "tmdb": 1696840
+  },
+  "TvGqKCJxTZc": {
+   "tmdb": 1782574
+  },
+  "-gxl6VpiTKI": {
+   "own": {
+    "title": "Ramalayam",
+    "year": 1971,
+    "cast": [
+     "Jaggayya",
+     "Sobhan Babu",
+     "Jamuna",
+     "Vijaya Nirmala"
+    ],
+    "imdb": "tt8816864"
+   }
+  },
+  "lnKYk7TOPdk": {
+   "tmdb": 503449
+  },
+  "65PJzMNXVGA": {
+   "own": {
+    "title": "Saradaa Ramudu",
+    "year": 1980,
+    "cast": [
+     "N. T. Rama Rao",
+     "Jayasudha",
+     "Mohan Babu"
+    ],
+    "imdb": "tt1436457"
+   }
+  },
+  "MyVxFhQbqf8": {
+   "tmdb": 490079
+  },
+  "BgIBoQcSWxQ": {
+   "own": {
+    "title": "Andarikante Monagadu",
+    "year": 1985,
+    "cast": [
+     "Krishna",
+     "Jayasudha",
+     "Rajyalakshmi"
+    ],
+    "imdb": "tt0363425"
+   }
+  },
+  "9ZxRsBXOtfQ": {
+   "own": {
+    "title": "Addala Meda",
+    "year": 1981,
+    "cast": [
+     "Murali Mohan",
+     "Mohan Babu",
+     "Dasari Narayana Rao",
+     "Geetha"
+    ],
+    "imdb": "tt0262211"
+   }
+  },
+  "wisS9v51phA": {
+   "own": {
+    "title": "Kalahala Kapuram",
+    "year": 1982,
+    "cast": [],
+    "imdb": "tt8742792"
+   }
+  },
+  "ALC90KIbDHo": {
+   "own": {
+    "title": "Jagamondi",
+    "year": 1981,
+    "cast": [],
+    "imdb": "tt1380126"
+   }
+  },
+  "XQpTIj5ZUO4": {
+   "tmdb": 943301
+  },
+  "EoZieNgbjpk": {
+   "own": {
+    "title": "Pothe Poni",
+    "year": 2006,
+    "cast": [
+     "Siva Balaji",
+     "Sindhu Tolani"
+    ],
+    "imdb": "tt1080781"
+   }
+  },
+  "rPZwsrLme7Q": {
+   "tmdb": 1328969
+  },
+  "UAv1o7Lc0eA": {
+   "own": {
+    "title": "Vooriki Upakari",
+    "year": 1972,
+    "cast": [
+     "Chalam",
+     "Aarathi",
+     "Gummadi",
+     "Krishnam Raju"
+    ],
+    "imdb": "tt0390609"
+   }
+  },
+  "EfeQGvkEI6o": {
+   "own": {
+    "title": "Kaliyuga Ramudu",
+    "year": 1982,
+    "cast": [
+     "N. T. Rama Rao",
+     "Rati Agnihotri",
+     "Satyanarayana",
+     "Kavitha"
+    ],
+    "imdb": "tt0154708"
+   }
+  },
+  "Fn4hjozwU1o": {
+   "tmdb": 1301211
+  },
+  "_-VMhCyzh_Q": {
+   "own": {
+    "title": "Krishnagari Abbayi",
+    "year": 1989,
+    "cast": [
+     "Ramesh Babu",
+     "Gouthami"
+    ],
+    "imdb": "tt0390172"
+   }
+  },
+  "yQ6yySkY71Y": {
+   "own": {
+    "title": "Manchi Mithrulu",
+    "year": 1969,
+    "cast": [
+     "Krishna",
+     "Shoban Babu",
+     "Vijaya Nirmala"
+    ],
+    "imdb": "tt0260161"
+   }
+  },
+  "fTUwPw3StQk": {
+   "own": {
+    "title": "Muthyala Pallaki",
+    "year": 1976,
+    "cast": [
+     "Narayana Rao",
+     "Chakrapani",
+     "Jayasudha",
+     "Roja Ramani"
+    ],
+    "imdb": "tt0371838"
+   }
+  },
+  "Un6udccvp_M": {
+   "own": {
+    "title": "Kode Naagu",
+    "year": 1974,
+    "cast": [
+     "Sobhan Babu",
+     "Lakshmi",
+     "Chandrakala",
+     "Jaggayya"
+    ],
+    "imdb": "tt0254500"
+   }
+  },
+  "cwb9C-25DJo": {
+   "own": {
+    "title": "Pelli Neeku Subham Naku",
+    "year": 1992,
+    "cast": [
+     "Naresh",
+     "Divyavani"
+    ],
+    "imdb": "tt1579652"
+   }
+  },
+  "ZsuCW2P1Gis": {
+   "tmdb": 697410
+  },
+  "5FmZDEKMZtM": {
+   "tmdb": 866588
+  },
+  "_ES1MdKyfpA": {
+   "own": {
+    "title": "Kannavaari Kalalu",
+    "year": 1974,
+    "cast": [
+     "Shoban Babu",
+     "Vanisree",
+     "Mohan Babu"
+    ],
+    "imdb": "tt1279228"
+   }
+  },
+  "rYkNJhLCQsM": {
+   "own": {
+    "title": "Drusya Kavyam",
+    "year": 2016,
+    "cast": [],
+    "imdb": "tt8176304"
+   }
+  },
+  "C5j8KRPsTJY": {
+   "own": {
+    "title": "Aranyakanda",
+    "year": 1986,
+    "cast": [
+     "Akkineni Nagarjuna"
+    ],
+    "imdb": "tt1675735"
+   }
+  },
+  "gBGGpNgJF64": {
+   "own": {
+    "title": "Prema Jeevalu",
+    "year": 1971,
+    "cast": [
+     "Krishna",
+     "Rajasree",
+     "Kantha Rao"
+    ],
+    "imdb": "tt1360205"
+   }
+  },
+  "rjRM4J0VkTU": {
+   "own": {
+    "title": "Sepoy Chinnaiah",
+    "year": 1969,
+    "cast": [
+     "Akkineni Nageswara Rao"
+    ],
+    "imdb": "tt1503161"
+   }
+  },
+  "0GaQ5jOMuio": {
+   "own": {
+    "title": "Ilavelpu",
+    "year": 1956,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Anjali Devi",
+     "Jamuna",
+     "Chalam"
+    ],
+    "imdb": "tt0390119"
+   }
+  },
+  "Y1utpW09LkM": {
+   "tmdb": 322287
+  },
+  "MyYUXTWOiq0": {
+   "own": {
+    "title": "Pavitra Hrudayalu",
+    "year": 1971,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt8793988"
+   }
+  },
+  "v9dvAT7Obts": {
+   "own": {
+    "title": "Adugu Jaadalu",
+    "year": 1966,
+    "cast": [
+     "N. T. Rama Rao",
+     "Jamuna",
+     "S. V. Ranga Rao"
+    ],
+    "imdb": "tt0157292"
+   }
+  },
+  "9fRPu-k6new": {
+   "tmdb": 1142108
+  },
+  "O5W0DWMGBlM": {
+   "tmdb": 135870
+  },
+  "l4A-4Ki_ANI": {
+   "own": {
+    "title": "Raga Deepam",
+    "year": 1982,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Jaya Sudha",
+     "Lakshmi"
+    ],
+    "imdb": "tt0262723"
+   }
+  },
+  "LivEMEjvHNU": {
+   "tmdb": 1055200
+  },
+  "s8OrtEE_zQA": {
+   "tmdb": 307748
+  },
+  "Z_6Ey_tK9DE": {
+   "tmdb": 86148
+  },
+  "wW1xOA51kcA": {
+   "tmdb": 553150
+  },
+  "RrtDwRhPPws": {
+   "tmdb": 400761
+  },
+  "ylBtX72tnQo": {
+   "own": {
+    "title": "Runanubandham",
+    "year": 1960,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Anjali Devi"
+    ],
+    "imdb": "tt0257070"
+   }
+  },
+  "1OeFGxOSjyE": {
+   "own": {
+    "title": "Super Mogudu",
+    "year": 1995,
+    "cast": [
+     "Krishna",
+     "Ramya Krishnan",
+     "Divya Vani",
+     "Brahmanandam"
+    ],
+    "imdb": "tt0779767"
+   }
+  },
+  "ICSE_Cyeg5s": {
+   "own": {
+    "title": "Akkadokaduntadu",
+    "year": 2019,
+    "cast": [],
+    "imdb": "tt9761286"
+   }
+  },
+  "jAC7zwV_zT4": {
+   "tmdb": 806096
+  },
+  "p44AGlHdVB0": {
+   "own": {
+    "title": "Rotation Chakravarthi",
+    "year": 1987,
+    "cast": [
+     "Dasari Narayana Rao",
+     "Saradha"
+    ],
+    "imdb": "tt0359916"
+   }
+  },
+  "zoj8Geu1vnA": {
+   "own": {
+    "title": "Donga Kapuram",
+    "year": 1987,
+    "cast": [
+     "Nandamuri Kalyana Chakravarthy",
+     "Rajani",
+     "Gollapudi Maruthi Rao"
+    ],
+    "imdb": "tt8545264"
+   }
+  },
+  "JFCvUnUl7-A": {
+   "own": {
+    "title": "Chairman Chalamayya",
+    "year": 1974,
+    "cast": [
+     "Chalam",
+     "Allu Ramalingaiah"
+    ],
+    "imdb": "tt8706604"
+   }
+  },
+  "2cxOglAlhXA": {
+   "own": {
+    "title": "Bharata Nari",
+    "year": 1989,
+    "cast": [
+     "Vijayashanti",
+     "Vinod Kumar"
+    ],
+    "imdb": "tt7489484"
+   }
+  },
+  "1pV_HD_jXU4": {
+   "own": {
+    "title": "Inspector Jhansi",
+    "year": 1993,
+    "cast": [
+     "Harish",
+     "Jayasudha",
+     "Soundarya"
+    ],
+    "imdb": "tt0779737"
+   }
+  },
+  "dzGiC8FSqIk": {
+   "own": {
+    "title": "Palanati Pulli",
+    "year": 1984,
+    "cast": [
+     "Nandamuri Balakrishna",
+     "Bhanupriya",
+     "Jaggayya"
+    ],
+    "imdb": "tt8790508"
+   }
+  },
+  "X3fD7uv8QlA": {
+   "own": {
+    "title": "Gandara Gandadu",
+    "year": 1972,
+    "cast": [
+     "Kantha Rao",
+     "Rajanala",
+     "Vijayalalitha",
+     "Anitha"
+    ],
+    "imdb": "tt8718930"
+   }
+  },
+  "o7c1uZUx5hs": {
+   "own": {
+    "title": "Dr. Anand",
+    "year": 1966,
+    "cast": [
+     "N. T. Rama Rao",
+     "Anjali Devi",
+     "Kanchana"
+    ],
+    "imdb": "tt0389945"
+   }
+  },
+  "OK7-Z6LtZZQ": {
+   "own": {
+    "title": "Kotikokkadu",
+    "year": 1983,
+    "cast": [
+     "Krishnam Raju",
+     "Jayasudha",
+     "Murali Mohan",
+     "Kaikala Satyanarayana"
+    ],
+    "imdb": "tt1385925"
+   }
+  },
+  "YSkUxMQo5nU": {
+   "own": {
+    "title": "7 TO 4",
+    "year": 2016,
+    "cast": [],
+    "imdb": "tt7920008"
+   }
+  },
+  "1dOQH3Ly9FI": {
+   "tmdb": 1746570
+  },
+  "he1yldxLGUE": {
+   "own": {
+    "title": "Prathigna",
+    "year": 1982,
+    "cast": [
+     "Mohan Babu",
+     "Kavitha",
+     "Pushpalatha"
+    ],
+    "imdb": "tt1228999"
+   }
+  },
+  "P8bh2Y-cFv0": {
+   "tmdb": 1734828
+  },
+  "4bHtck0A4Ro": {
+   "own": {
+    "title": "Adarshavanthudu",
+    "year": 1984,
+    "cast": [
+     "Akkineni Nageswara Rao"
+    ],
+    "imdb": "tt1502764"
+   }
+  },
+  "5khOyHlP_Rk": {
+   "tmdb": 1693854
+  },
+  "_2KMGi3u8SU": {
+   "own": {
+    "title": "Marapurani Talli",
+    "year": 1972,
+    "cast": [
+     "Krishna",
+     "Vani Sri",
+     "Lakshmi"
+    ],
+    "imdb": "tt0369703"
+   }
+  },
+  "9vWC0WbJfFg": {
+   "own": {
+    "title": "Tarangini",
+    "year": 1982,
+    "cast": [
+     "Suman",
+     "Bhanuchander",
+     "Poornima"
+    ],
+    "imdb": "tt13629866"
+   }
+  },
+  "FTLVjbvmcF4": {
+   "tmdb": 279333
+  },
+  "Xqh9a367DH8": {
+   "own": {
+    "title": "Ukku Sankellu",
+    "year": 1988,
+    "cast": [
+     "Suman",
+     "Archana",
+     "Pavithra",
+     "Gummadi"
+    ],
+    "imdb": "tt40716726"
+   }
+  },
+  "M7CS6DeiqF8": {
+   "own": {
+    "title": "Intiko Rudramma",
+    "year": 1985,
+    "cast": [
+     "Bhanu Chander",
+     "Sumalatha",
+     "Ranganath",
+     "Sharada"
+    ],
+    "imdb": "tt0355573"
+   }
+  },
+  "3HNqug2MMq4": {
+   "own": {
+    "title": "Monagallaku Monagadu",
+    "year": 1966,
+    "cast": [
+     "S. V. Ranga Rao",
+     "Krishna Kumari",
+     "Chalam",
+     "Haranath"
+    ],
+    "imdb": "tt34064560"
+   }
+  },
+  "iKNcyTuEgwQ": {
+   "own": {
+    "title": "Black Tiger",
+    "year": 1989,
+    "cast": [
+     "Ramesh Babu"
+    ],
+    "imdb": "tt0262287"
+   }
+  },
+  "QvAO7zAlL9A": {
+   "tmdb": 1325057
+  },
+  "rIW4ePf-SPc": {
+   "tmdb": 278035
+  },
+  "baTXDtEaPNw": {
+   "tmdb": 1822472
+  },
+  "eTf7qHnWh6M": {
+   "own": {
+    "title": "Dharmapatni",
+    "year": 1987,
+    "cast": [
+     "Suman"
+    ],
+    "imdb": "tt33096689"
+   }
+  },
+  "5XKlqmyMHdg": {
+   "own": {
+    "title": "Miss 420",
+    "year": 1995,
+    "cast": [
+     "Ashwini Nachappa",
+     "Rajkumar",
+     "Brahmanandam",
+     "Kota Srinivasa Rao"
+    ],
+    "imdb": "tt1579810"
+   }
+  },
+  "d3RLjXhlACk": {
+   "own": {
+    "title": "Papikondalu",
+    "year": 1986,
+    "cast": [
+     "Mohan Babu",
+     "Vanitha Sri",
+     "Silk Smitha",
+     "M. Prabhakar Reddy"
+    ],
+    "imdb": "tt1279235"
+   }
+  },
+  "inHSWeaIFGE": {
+   "tmdb": 94965
+  },
+  "F4LcNJn1Rac": {
+   "own": {
+    "title": "Srinugadu Chiranjeevi Fan",
+    "year": 2005,
+    "cast": [
+     "Vijay Vardhan",
+     "Adin Khan",
+     "Maansi"
+    ],
+    "imdb": "tt1579880"
+   }
+  },
+  "7F5liHtD4pU": {
+   "own": {
+    "title": "Gunavanthudu",
+    "year": 1975,
+    "cast": [
+     "Sobhan Babu",
+     "Manjula",
+     "Kantha Rao",
+     "Anjali Devi"
+    ],
+    "imdb": "tt0269296"
+   }
+  },
+  "HWAU3aIFq1I": {
+   "own": {
+    "title": "Kothapelli Kuthuru",
+    "year": 1985,
+    "cast": [
+     "Chandra Mohan",
+     "Vijayashanti"
+    ],
+    "imdb": "tt0271600"
+   }
+  },
+  "XT6a5n4axw4": {
+   "own": {
+    "title": "Manchi Vaalaku Manchivadu",
+    "year": 1973,
+    "cast": [
+     "Krishna",
+     "Vijaya Nirmala"
+    ],
+    "imdb": "tt0779741"
+   }
+  },
+  "ZNfRJubrELk": {
+   "tmdb": 822871
+  },
+  "M36XcDZY7VM": {
+   "own": {
+    "title": "Aganthakudu",
+    "year": 2006,
+    "cast": [
+     "Siva Balaji",
+     "Nikhita",
+     "Madhushalini"
+    ],
+    "imdb": "tt10542306"
+   }
+  },
+  "JRNzoOXNLZc": {
+   "tmdb": 1780656
+  },
+  "RsYrDJWyfeU": {
+   "own": {
+    "title": "Dharmapatni",
+    "year": 1987,
+    "cast": [
+     "Suman"
+    ],
+    "imdb": "tt33096689"
+   }
+  },
+  "p3J9rNjlv5w": {
+   "own": {
+    "title": "Muthayuduva",
+    "year": 1979,
+    "cast": [
+     "Krishna",
+     "Jayachitra",
+     "Chandra Mohan"
+    ],
+    "imdb": "tt6355478"
+   }
+  },
+  "E0C-piG_fQU": {
+   "own": {
+    "title": "Korukunna Mogudu",
+    "year": 1982,
+    "cast": [
+     "Sobhan Babu",
+     "Lakshmi",
+     "Jayasudha"
+    ],
+    "imdb": "tt7664160"
+   }
+  },
+  "8Go-RL8vp4U": {
+   "tmdb": 298945
+  },
+  "RLCijMpZpa8": {
+   "own": {
+    "title": "Bangaru Talli",
+    "year": 1971,
+    "cast": [
+     "Jaggayya",
+     "Jamuna",
+     "Sobhan Babu",
+     "Krishnam Raju"
+    ],
+    "imdb": "tt0157350"
+   }
+  },
+  "MUVqRDbDJPc": {
+   "own": {
+    "title": "Cheppindi Chestaa",
+    "year": 1978,
+    "cast": [
+     "Krishna",
+     "Jayachitra"
+    ],
+    "imdb": "tt6334746"
+   }
+  },
+  "IzyFAOTdyzk": {
+   "tmdb": 1045219
+  },
+  "5xbUhG5op2M": {
+   "tmdb": 279335
+  },
+  "7ruHM_iRpf0": {
+   "own": {
+    "title": "Vadinagari Gajulu",
+    "year": 1992,
+    "cast": [
+     "Sarath Babu",
+     "Vani Viswanath",
+     "Kaikala Satyanarayana"
+    ],
+    "imdb": "tt0779771"
+   }
+  },
+  "IzFJUex7emA": {
+   "tmdb": 894009
+  },
+  "4BgnVrEMV40": {
+   "tmdb": 307429
+  },
+  "mIvxmSYL6j8": {
+   "tmdb": 330767
+  },
+  "OaBhdNaw5Mg": {
+   "own": {
+    "title": "Abbaigaru Ammaigaru",
+    "year": 1972,
+    "cast": [
+     "Krishna",
+     "Vanisri",
+     "Geethanjali",
+     "B. Padmanabham"
+    ],
+    "imdb": "tt1485669"
+   }
+  },
+  "5hJbw5Ogz6k": {
+   "own": {
+    "title": "Nava Mohini",
+    "year": 1984,
+    "cast": [
+     "Narasimha Raju",
+     "Rohini"
+    ],
+    "imdb": "tt8778830"
+   }
+  },
+  "wH1EO8fuNis": {
+   "tmdb": 279463
+  },
+  "21rzgv8p0os": {
+   "own": {
+    "title": "Sawaal",
+    "year": 2008,
+    "cast": [
+     "Bharath",
+     "Suhasini"
+    ],
+    "imdb": "tt1321473"
+   }
+  },
+  "3IJ1fDRb4M8": {
+   "own": {
+    "title": "Bhale Mastaru",
+    "year": 1969,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt0389800"
+   }
+  },
+  "CyBKY0PIESo": {
+   "tmdb": 1328969
+  },
+  "LnynET1mhXc": {
+   "own": {
+    "title": "Doragarintlo Dongodu",
+    "year": 1988,
+    "cast": [
+     "Sobhan Babu",
+     "Radha",
+     "Poornima",
+     "Kaikala Satyanarayana"
+    ],
+    "imdb": "tt8714420"
+   }
+  },
+  "03H9SHADhFw": {
+   "own": {
+    "title": "Sangeetha Lakshmi",
+    "year": 1966,
+    "cast": [
+     "N. T. Rama Rao",
+     "Jamuna"
+    ],
+    "imdb": "tt7412248"
+   }
+  },
+  "WnBLLcHxVg0": {
+   "own": {
+    "title": "Mondighatam",
+    "year": 1982,
+    "cast": [
+     "Chiranjeevi",
+     "Radhika"
+    ],
+    "imdb": "tt0246083"
+   }
+  },
+  "Cwww9DUzkKA": {
+   "own": {
+    "title": "Ammakosam",
+    "year": 1970,
+    "cast": [
+     "Krishna",
+     "Vijaya Nirmala",
+     "Krishnam Raju",
+     "Gummadi"
+    ],
+    "imdb": "tt0213450"
+   }
+  },
+  "38XR1fqi40E": {
+   "own": {
+    "title": "Patalam Pandu",
+    "year": 1981,
+    "cast": [
+     "Mohan Babu",
+     "Subhashini",
+     "Mike Mohan"
+    ],
+    "imdb": "tt1279236"
+   }
+  },
+  "xJ6Ic0ZL6bE": {
+   "tmdb": 135870
+  },
+  "rSaEnZ0CwF0": {
+   "tmdb": 281960
+  },
+  "dEneWZN_0R8": {
+   "tmdb": 459274
+  },
+  "C3PaJBnZCgg": {
+   "own": {
+    "title": "Adrusta Jathakudu",
+    "year": 1971,
+    "cast": [
+     "N. T. Rama Rao",
+     "Vanisri",
+     "Ramakrishna"
+    ],
+    "imdb": "tt8677204"
+   }
+  },
+  "UMPc1_z5VFw": {
+   "own": {
+    "title": "Kirayi Rowdylu",
+    "year": 1981,
+    "cast": [
+     "Chiranjeevi",
+     "Mohan Babu",
+     "Raadhika"
+    ],
+    "imdb": "tt0246003"
+   }
+  },
+  "YxCgDAR1ODY": {
+   "own": {
+    "title": "Pacha Thoranam",
+    "year": 1994,
+    "cast": [
+     "Ramesh Babu",
+     "Rambha",
+     "Archana",
+     "Sai Kumar"
+    ],
+    "imdb": "tt0779750"
+   }
+  },
+  "VLqD31LDSb8": {
+   "own": {
+    "title": "Dharmadevata",
+    "year": 1952,
+    "cast": [
+     "Santha Kumari",
+     "Relangi Venkata Ramaiah"
+    ],
+    "imdb": "tt0255922"
+   }
+  },
+  "0Fvqew1_UwM": {
+   "own": {
+    "title": "Doctor Anand",
+    "year": 1966,
+    "cast": [
+     "N. T. Rama Rao",
+     "Anjali Devi",
+     "Kanchana"
+    ],
+    "imdb": "tt8242006"
+   }
+  },
+  "uszlHUTSs6Q": {
+   "own": {
+    "title": "Ee Kalam Dampathulu",
+    "year": 1975,
+    "cast": [
+     "Jamuna",
+     "Sowcar Janaki",
+     "Kaikala Satyanarayana"
+    ],
+    "imdb": "tt1492805"
+   }
+  },
+  "o-HwEXYzF8M": {
+   "tmdb": 304980
+  },
+  "AL3DoZ95Ce4": {
+   "own": {
+    "title": "Ayindha Leda",
+    "year": 2005,
+    "cast": [
+     "Ali",
+     "Raksha",
+     "Brahmanandam"
+    ],
+    "imdb": "tt1579739"
+   }
+  },
+  "y-apvD2cJqc": {
+   "own": {
+    "title": "Tirupathamma Katha",
+    "year": 1963,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt0288258"
+   }
+  },
+  "y7Iam-MjhBg": {
+   "tmdb": 80950
+  },
+  "pMjBXCCkiK8": {
+   "own": {
+    "title": "Thathayya Premaleelalu",
+    "year": 1980,
+    "cast": [
+     "Chiranjeevi",
+     "Nutan Prasad",
+     "Geetha"
+    ],
+    "imdb": "tt0246275"
+   }
+  },
+  "D6jk5tWZ83Q": {
+   "tmdb": 1403492
+  },
+  "ArHBFVBEwMM": {
+   "own": {
+    "title": "Saptaswarulu",
+    "year": 1969,
+    "cast": [
+     "Kantha Rao",
+     "Rajasree",
+     "Vijaya Lalitha"
+    ],
+    "imdb": "tt0257095"
+   }
+  },
+  "3d4d8AoMeuc": {
+   "own": {
+    "title": "Ide Naa Samadhanam",
+    "year": 1986,
+    "cast": [
+     "Murali Mohan",
+     "Madhavi",
+     "Ranganath",
+     "Prabhakar Reddy"
+    ],
+    "imdb": "tt1431080"
+   }
+  },
+  "eJXxQCyDPZI": {
+   "tmdb": 935337
+  },
+  "bezvt8Y83Dg": {
+   "tmdb": 319766
+  },
+  "dMOQoxgnfYQ": {
+   "tmdb": 811949
+  },
+  "em1pQJyhH38": {
+   "tmdb": 410268
+  },
+  "YbZBgjqcgYA": {
+   "tmdb": 844839
+  },
+  "PXQboy_D1wI": {
+   "own": {
+    "title": "Bhale Alludu",
+    "year": 1977,
+    "cast": [
+     "Krishnam Raju",
+     "Sharada",
+     "Padmapriya"
+    ],
+    "imdb": "tt0333150"
+   }
+  },
+  "-3USenKGJ0E": {
+   "tmdb": 115056
+  },
+  "54U4JV2j9PE": {
+   "tmdb": 193197
+  },
+  "8hP0b_0Es9Y": {
+   "tmdb": 1777049
+  },
+  "kz-X8asC-TA": {
+   "tmdb": 81070
+  },
+  "q6bikJq4WT0": {
+   "own": {
+    "title": "Ragulutunna Bharatam",
+    "year": 1992,
+    "cast": [
+     "Akkineni Nageswara Rao"
+    ],
+    "imdb": "tt0261219"
+   }
+  },
+  "6P3oKUEnczg": {
+   "tmdb": 78840
+  },
+  "_Y0EnEnAd1o": {
+   "tmdb": 82777
+  },
+  "dfIaYc_d_7E": {
+   "own": {
+    "title": "Saradaa Ramudu",
+    "year": 1980,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt1436457"
+   }
+  },
+  "M-i4s-nMacQ": {
+   "tmdb": 898858
+  },
+  "ul98qYiVeFk": {
+   "own": {
+    "title": "Ida Prapancham",
+    "year": 1987,
+    "cast": [
+     "Rajasekhar",
+     "Jeevitha",
+     "Sai Kumar",
+     "Sarath Babu"
+    ],
+    "imdb": "tt43719264"
+   }
+  },
+  "olulyB20QZE": {
+   "own": {
+    "title": "Maha Sangramam",
+    "year": 1985,
+    "cast": [
+     "Sobhan Babu",
+     "Jayaprada"
+    ],
+    "imdb": "tt0355723"
+   }
+  },
+  "kSdpnjEn5W0": {
+   "tmdb": 1024824
+  },
+  "JgRHnDBOTkA": {
+   "tmdb": 89838
+  },
+  "IfQR-M_Edu4": {
+   "own": {
+    "title": "Amma Mata",
+    "year": 1972,
+    "cast": [
+     "Sobhan Babu",
+     "Vanisri",
+     "Savitri",
+     "Sridevi"
+    ],
+    "imdb": "tt0186815"
+   }
+  },
+  "-0TX_Ws5T1k": {
+   "tmdb": 808835
+  },
+  "sUZO_DWOLBk": {
+   "own": {
+    "title": "Pelli Gola",
+    "year": 1980,
+    "cast": [
+     "Mohan Babu",
+     "Murali Mohan",
+     "Gayatri",
+     "Nutan Prasad"
+    ],
+    "imdb": "tt8810982"
+   }
+  },
+  "gX0ota1V-h0": {
+   "own": {
+    "title": "Aadi Dampathulu",
+    "year": 1986,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Jayasudha",
+     "Chandra Mohan",
+     "Naresh"
+    ],
+    "imdb": "tt0262203"
+   }
+  },
+  "G0rOjXvH2f4": {
+   "tmdb": 279309
+  },
+  "RzXj3VrHbis": {
+   "tmdb": 800343
+  },
+  "MAR4eyq-Yb8": {
+   "tmdb": 1605864
+  },
+  "DWSD77S8qDM": {
+   "tmdb": 465174
+  },
+  "IN2zOei_Yq8": {
+   "tmdb": 410268
+  },
+  "opi2F7n1exE": {
+   "tmdb": 1301205
+  },
+  "RWNDDfa2xTo": {
+   "tmdb": 808835
+  },
+  "Z5du3P3fQGk": {
+   "tmdb": 650303
+  },
+  "8jPCMV6mTh4": {
+   "own": {
+    "title": "Ee Tharam Manishi",
+    "year": 1977,
+    "cast": [
+     "Sobhan Babu",
+     "Lakshmi",
+     "Jayaprada",
+     "Gummadi"
+    ],
+    "imdb": "tt0389958"
+   }
+  },
+  "YpjKL3ZB2TU": {
+   "tmdb": 1142108
+  },
+  "2L7x1nJMNf0": {
+   "own": {
+    "title": "Bhale Police",
+    "year": 1998,
+    "cast": [
+     "Ali",
+     "Ritu Shilpa",
+     "Babu Mohan",
+     "Dharmavarapu Subramanyam"
+    ],
+    "imdb": "tt8698214"
+   }
+  },
+  "vEFPSEJgr6U": {
+   "tmdb": 279461
+  },
+  "VpvbrRaRd8A": {
+   "tmdb": 281963
+  },
+  "vvHz97qS7RI": {
+   "tmdb": 1189224
+  },
+  "JrAVuR-DZnA": {
+   "tmdb": 606718
+  },
+  "kyfG_T-dGsA": {
+   "tmdb": 432341
+  },
+  "KzChD46fDfo": {
+   "tmdb": 226200
+  },
+  "4-FTnnccEnU": {
+   "own": {
+    "title": "Oku Kutumbam",
+    "year": 1970,
+    "cast": [
+     "N. T. Rama Rao",
+     "Lakshmi",
+     "Kantha Rao"
+    ],
+    "imdb": "tt0156850"
+   }
+  },
+  "8faO30FpVbk": {
+   "tmdb": 307433
+  },
+  "47TFvpAZDwo": {
+   "own": {
+    "title": "Mastari Kapuram",
+    "year": 1990,
+    "cast": [
+     "Rajendra Prasad",
+     "Gayathri",
+     "Gollapudi Maruti Rao",
+     "Kota Srinivasa Rao"
+    ],
+    "imdb": "tt1606287"
+   }
+  },
+  "OAcwYMcXIYI": {
+   "own": {
+    "title": "Seethe Ramudaithe",
+    "year": 1979,
+    "cast": [
+     "Jayasudha",
+     "Shankar Nag",
+     "Sridhar",
+     "M. Prabhakar Reddy"
+    ],
+    "imdb": "tt1354068"
+   }
+  },
+  "tR-QZG-kBcU": {
+   "tmdb": 492085
+  },
+  "A414EhOd-eU": {
+   "tmdb": 695635
+  },
+  "VrksjmtTYTw": {
+   "own": {
+    "title": "Manuvu Manasu",
+    "year": 1973,
+    "cast": [
+     "Prakash Reddy",
+     "Chandrakala",
+     "Chandra Mohan",
+     "Vijayalalitha"
+    ],
+    "imdb": "tt8761404"
+   }
+  },
+  "g_zK5iMdpEo": {
+   "tmdb": 306441
+  },
+  "FdNhMLDUlog": {
+   "own": {
+    "title": "Jeevithame Oka Cinema",
+    "year": 1993,
+    "cast": [
+     "Varun Raj",
+     "Brahmanandam",
+     "Geethanjali",
+     "Anju"
+    ],
+    "imdb": "tt6914528"
+   }
+  },
+  "NL_ngbJk7j4": {
+   "own": {
+    "title": "Thuglaq",
+    "year": 2022,
+    "cast": [
+     "Chandrabose",
+     "Raghu Kunche",
+     "Rohan Siddarth",
+     "Chaitanya Priya"
+    ],
+    "imdb": "tt21818370"
+   }
+  },
+  "a9CZXbTOmiQ": {
+   "tmdb": 656229
+  },
+  "CzgABQ2lWK4": {
+   "tmdb": 279309
+  },
+  "8gu4ZBR3Bwk": {
+   "tmdb": 448908
+  },
+  "sTQiyE_eSSg": {
+   "tmdb": 502894
+  },
+  "mkrmry8J2Lc": {
+   "tmdb": 307416
+  },
+  "Dw5PsGcbbVQ": {
+   "tmdb": 278182
+  },
+  "Dma4TqU6Sbk": {
+   "own": {
+    "title": "Veera Kankanam",
+    "year": 1957,
+    "cast": [
+     "N. T. Rama Rao",
+     "Jamuna",
+     "Jaggayya",
+     "Krishna Kumari"
+    ],
+    "imdb": "tt0956256"
+   }
+  },
+  "9KDLp8sKOdQ": {
+   "own": {
+    "title": "Kirayi Rowdylu",
+    "year": 1981,
+    "cast": [
+     "Chiranjeevi",
+     "Radhika",
+     "Mohan Babu",
+     "Rao Gopal Rao"
+    ],
+    "imdb": "tt0246003"
+   }
+  },
+  "AUCv3NykpPA": {
+   "tmdb": 1055200
+  },
+  "LzuLfAnB2f4": {
+   "own": {
+    "title": "Moogavani paga",
+    "year": 1983,
+    "cast": [
+     "Mohan Babu",
+     "Kavitha",
+     "Kaikala Satyanarayana",
+     "Giribabu"
+    ],
+    "imdb": "tt8768892"
+   }
+  },
+  "EyU8I3yjVxo": {
+   "own": {
+    "title": "Bharata Nari",
+    "year": 1989,
+    "cast": [
+     "Vijayashanti",
+     "Vinod Kumar",
+     "Murali Mohan",
+     "Devaraj"
+    ],
+    "imdb": "tt7489484"
+   }
+  },
+  "aBmObVhLxbQ": {
+   "tmdb": 331562
+  },
+  "HbW5ti5dbI8": {
+   "tmdb": 607091
+  },
+  "u-cKEhGnXks": {
+   "tmdb": 279511
+  },
+  "OI9jrDdvIBc": {
+   "own": {
+    "title": "Dharma Peetam Daddarillindi",
+    "year": 1986,
+    "cast": [
+     "Shoban Babu",
+     "Jayasudha"
+    ],
+    "imdb": "tt0262372"
+   }
+  },
+  "Cdi7l45tkDI": {
+   "tmdb": 199808
+  },
+  "xW_ouSa39lk": {
+   "own": {
+    "title": "Deeparadhana",
+    "year": 1980,
+    "cast": [
+     "Sobhan Babu"
+    ],
+    "imdb": "tt0262361"
+   }
+  },
+  "AYUbuOC1sPQ": {
+   "own": {
+    "title": "Jindaa",
+    "year": 2017,
+    "cast": [],
+    "imdb": "tt13175548"
+   }
+  },
+  "Xe299h3IQEc": {
+   "own": {
+    "title": "Bharatamlo Oka Ammayi",
+    "year": 1975,
+    "cast": [
+     "Murali Mohan",
+     "Chandra Mohan",
+     "Roja Ramani",
+     "Rajasulochana"
+    ],
+    "imdb": "tt0262279"
+   }
+  },
+  "LhmtdgvL5pE": {
+   "tmdb": 418434
+  },
+  "S3ZV79jvNlY": {
+   "own": {
+    "title": "Dr. Anand",
+    "year": 1966,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt0389945"
+   }
+  },
+  "jUZ6glB0VRg": {
+   "tmdb": 307924
+  },
+  "0nfUxKUj0Kg": {
+   "own": {
+    "title": "Jathakaratna Midatham Bhotlu",
+    "year": 1971,
+    "cast": [
+     "Padmanabham"
+    ],
+    "imdb": "tt35965604"
+   }
+  },
+  "3_X3cufSWcM": {
+   "tmdb": 1079595
+  },
+  "cacSDDcoedU": {
+   "own": {
+    "title": "August 15 Rathri",
+    "year": 1988,
+    "cast": [
+     "Arjun Sarja",
+     "Gautami",
+     "Sarath Babu",
+     "Ambika"
+    ],
+    "imdb": "tt0361324"
+   }
+  },
+  "ib5JiBO8FS4": {
+   "tmdb": 81070
+  },
+  "7sR3qam9pKQ": {
+   "own": {
+    "title": "Khaidi Inspector",
+    "year": 1995,
+    "cast": [
+     "Suman",
+     "Rambha",
+     "Maheswari"
+    ],
+    "imdb": "tt4978746"
+   }
+  },
+  "ypV1euS_TLs": {
+   "tmdb": 676782
+  },
+  "ZxaPhn4Odb4": {
+   "own": {
+    "title": "Mouna Ragam",
+    "year": 2010,
+    "cast": [
+     "Tanish",
+     "Madhurima",
+     "Suhasini Maniratnam"
+    ],
+    "imdb": "tt3402720"
+   }
+  },
+  "gWafDD1snLE": {
+   "tmdb": 434395
+  },
+  "h0sTYRmlwQ4": {
+   "tmdb": 938146
+  },
+  "R0O8E6aZkeM": {
+   "tmdb": 279333
+  },
+  "Oz1pJJNnjL0": {
+   "own": {
+    "title": "Adadani Saval",
+    "year": 1983,
+    "cast": [
+     "Murali Mohan",
+     "Ramakrishna",
+     "Vijayalalitha",
+     "Vijayashanti"
+    ],
+    "imdb": "tt0371511"
+   }
+  },
+  "kX8Z9r07JiE": {
+   "own": {
+    "title": "Ganaa",
+    "year": 2023,
+    "cast": [
+     "Vijay Krishna",
+     "Yogisha"
+    ],
+    "imdb": "tt24668540"
+   }
+  },
+  "aRRWkFwCTqM": {
+   "own": {
+    "title": "Srinugadu Chiranjeevi Fan",
+    "year": 2005,
+    "cast": [
+     "Vijay Vardhan",
+     "Maansi"
+    ],
+    "imdb": "tt1579880"
+   }
+  },
+  "ZLsEqaA8nhg": {
+   "own": {
+    "title": "Prathighatana",
+    "year": 2014,
+    "cast": [
+     "Charmee Kaur",
+     "Reshma Rathore",
+     "Raghu Babu",
+     "Posani Krishna Murali"
+    ],
+    "imdb": "tt10039008"
+   }
+  },
+  "j2dZVCBeXOw": {
+   "tmdb": 1403492
+  },
+  "ycCCU6kzJ3w": {
+   "own": {
+    "title": "Bandhipotu Bhimanna",
+    "year": 1969,
+    "cast": [
+     "Krishna",
+     "S. V. Ranga Rao",
+     "Vijayanirmala",
+     "Anjali Devi"
+    ],
+    "imdb": "tt0389780"
+   }
+  },
+  "xnvSDIrQRQM": {
+   "own": {
+    "title": "Sivayya",
+    "year": 1998,
+    "cast": [
+     "Rajasekhar",
+     "Monica Bedi",
+     "Sanghavi"
+    ],
+    "imdb": "tt27161697"
+   }
+  },
+  "fRpKS_6GyZ0": {
+   "own": {
+    "title": "Anuradha",
+    "year": 1971,
+    "cast": [
+     "Krishna",
+     "Vijaya Nirmala",
+     "Rajasree",
+     "S. V. Ranga Rao"
+    ],
+    "imdb": "tt8690466"
+   }
+  },
+  "-PRAIAuJozU": {
+   "tmdb": 77031
+  },
+  "W9_kJpTrLgU": {
+   "own": {
+    "title": "Ranabheri",
+    "year": 1968,
+    "cast": [
+     "Kantha Rao",
+     "Ramakrishna",
+     "Geethanjali",
+     "Vanisree"
+    ],
+    "imdb": "tt0293543"
+   }
+  },
+  "XLgzhA39zp0": {
+   "tmdb": 80948
+  },
+  "nAYfGZdYQI8": {
+   "own": {
+    "title": "Samarpana",
+    "year": 1992,
+    "cast": [
+     "Vinod Kumar",
+     "Sivaranjani"
+    ],
+    "imdb": "tt1579695"
+   }
+  },
+  "ma2JSTBUPtM": {
+   "tmdb": 663107
+  },
+  "_PUJQ7dfg2M": {
+   "tmdb": 71918
+  },
+  "6DPC8b780bM": {
+   "own": {
+    "title": "Jyothi",
+    "year": 1976,
+    "cast": [
+     "Jayasudha"
+    ],
+    "imdb": "tt0257825"
+   }
+  },
+  "3gJILszDTTY": {
+   "tmdb": 132440
+  },
+  "G7fUGVfmY2g": {
+   "tmdb": 135870
+  },
+  "DhZUseoECAA": {
+   "tmdb": 460699
+  },
+  "nwK5T1FF-7U": {
+   "own": {
+    "title": "Raktha Kanneeru",
+    "year": 1989,
+    "cast": [
+     "Suman",
+     "Shanthipriya",
+     "Sharada",
+     "Paruchuri Gopala Krishna"
+    ],
+    "imdb": "tt0362068"
+   }
+  },
+  "gG0vcLp_bKk": {
+   "own": {
+    "title": "Pothe Poni",
+    "year": 2006,
+    "cast": [
+     "Siva Balaji",
+     "Sindhu Tolani"
+    ],
+    "imdb": "tt1080781"
+   }
+  },
+  "Vo-C8i__R3k": {
+   "own": {
+    "title": "Manchi Vadu",
+    "year": 1973,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Vanisree",
+     "Kanchana"
+    ],
+    "imdb": "tt1380149"
+   }
+  },
+  "9UWnU4G8z0U": {
+   "tmdb": 298536
+  },
+  "LXPs1KTZi9w": {
+   "tmdb": 460735
+  },
+  "AFX1sEo2CTQ": {
+   "tmdb": 304980
+  },
+  "-Bebk6T11do": {
+   "own": {
+    "title": "Mr. Rajesh",
+    "year": 2013,
+    "cast": [
+     "Jai Akash",
+     "Deeksha Panth",
+     "Sony Charishta"
+    ],
+    "imdb": "tt13531198"
+   }
+  },
+  "6c5Jv-r2q7U": {
+   "own": {
+    "title": "Kiladi Bullodu",
+    "year": 1972,
+    "cast": [
+     "Sobhan Babu",
+     "Chandrakala"
+    ],
+    "imdb": "tt8747148"
+   }
+  },
+  "CyzvSRaSUck": {
+   "own": {
+    "title": "Number One",
+    "year": 1994,
+    "cast": [
+     "Krishna",
+     "Soundarya",
+     "Kota Srinivasa Rao",
+     "Ali"
+    ],
+    "imdb": "tt0267790"
+   }
+  },
+  "eAgWc17c0fY": {
+   "own": {
+    "title": "Raja Ramesh",
+    "year": 1977,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Vanisri"
+    ],
+    "imdb": "tt1380185"
+   }
+  },
+  "SPZJ3d4CHc8": {
+   "own": {
+    "title": "Aganthakudu",
+    "year": 2006,
+    "cast": [
+     "Sivaji"
+    ],
+    "imdb": "tt10542306"
+   }
+  },
+  "7xllhg5rK6Q": {
+   "out": "left out"
+  },
+  "3Yta7j2-Oqs": {
+   "own": {
+    "title": "Nee Chitram Chusi",
+    "year": 2022,
+    "cast": [
+     "Murali",
+     "Shivani Naidu"
+    ],
+    "imdb": "tt23759114"
+   }
+  },
+  "YD_qwqoH-4E": {
+   "own": {
+    "title": "Maa Telugu Talli",
+    "year": 1988,
+    "cast": [
+     "Sharada",
+     "Daggubati Raja",
+     "Kalpana",
+     "Gopalakrishna Paruchuri"
+    ],
+    "imdb": "tt0355717"
+   }
+  },
+  "w7mpcfjgQWo": {
+   "own": {
+    "title": "Sri Sri Sri Maryada Ramanna",
+    "year": 1967,
+    "cast": [
+     "B. Padmanabham"
+    ],
+    "imdb": "tt0290871"
+   }
+  },
+  "mOJkpKBEsLY": {
+   "own": {
+    "title": "Chaaya",
+    "year": 1979,
+    "cast": [
+     "Satyendra Kumar",
+     "Nutan Prasad",
+     "Rajendra Prasad",
+     "Roopa"
+    ],
+    "imdb": "tt10661022"
+   }
+  },
+  "QFvUKE-5Xf4": {
+   "own": {
+    "title": "Pottelu Punnamma",
+    "year": 1978,
+    "cast": [
+     "Murali Mohan",
+     "Sripriya",
+     "Mohan Babu",
+     "Jayamalini"
+    ],
+    "imdb": "tt1244613"
+   }
+  },
+  "7rtSd4ThiyI": {
+   "own": {
+    "title": "Thoorpu Padamara",
+    "year": 1976,
+    "cast": [
+     "Narasimha Raju",
+     "Srividya",
+     "Madhavi",
+     "Kaikala Satyanarayana"
+    ],
+    "imdb": "tt0262827"
+   }
+  },
+  "Ip2Oh_lmrr0": {
+   "tmdb": 279512
+  },
+  "t0P88mnBHYo": {
+   "tmdb": 1328969
+  },
+  "thOpQ90QKAM": {
+   "own": {
+    "title": "Tirupathamma Katha",
+    "year": 1963,
+    "cast": [
+     "N. T. Rama Rao",
+     "Krishna Kumari",
+     "B. S. Narayana Rao"
+    ],
+    "imdb": "tt0288258"
+   }
+  },
+  "UDAuRknROeM": {
+   "tmdb": 565277
+  },
+  "RUxdPcpW-xg": {
+   "tmdb": 656229
+  },
+  "scQiNX83uIQ": {
+   "own": {
+    "title": "Pichi maaraju",
+    "year": 1976,
+    "cast": [
+     "Sobhan Babu",
+     "Manjula",
+     "Rao Gopal Rao"
+    ],
+    "imdb": "tt8811112"
+   }
+  },
+  "F1yj70us8pE": {
+   "tmdb": 279497
+  },
+  "1Hub0GlGaGM": {
+   "own": {
+    "title": "Balidhaanam",
+    "year": 1983,
+    "cast": [
+     "Sobhan Babu",
+     "Madhavi"
+    ],
+    "imdb": "tt8694250"
+   }
+  },
+  "ZMPMe5ZO3T4": {
+   "tmdb": 632853
+  },
+  "yjRwhw8gXb0": {
+   "own": {
+    "title": "Saradamba",
+    "year": 1987,
+    "cast": [
+     "Sharada",
+     "Mohan",
+     "Swathi"
+    ],
+    "imdb": "tt0362144"
+   }
+  },
+  "UE9rJTphy8Y": {
+   "tmdb": 308065
+  },
+  "oE6so0oOTco": {
+   "tmdb": 307807
+  },
+  "WvCX5cuqDCI": {
+   "own": {
+    "title": "Bhale Papa",
+    "year": 1971,
+    "cast": [
+     "S. V. Ranga Rao",
+     "Haranath",
+     "K. R. Vijaya",
+     "Baby Rani"
+    ],
+    "imdb": "tt0254181"
+   }
+  },
+  "8W4uYy6Hq8M": {
+   "tmdb": 572679
+  },
+  "Q_OJhwRrYPo": {
+   "own": {
+    "title": "Alludi Poru Ammai Joru",
+    "year": 1993,
+    "cast": [
+     "Suman",
+     "Vanitha",
+     "Chandra Mohan",
+     "Kanta Rao"
+    ],
+    "imdb": "tt6914878"
+   }
+  },
+  "FCuewARxrU8": {
+   "own": {
+    "title": "Veera Prathap",
+    "year": 1987,
+    "cast": [
+     "Mohan Babu",
+     "Madhavi"
+    ],
+    "imdb": "tt1285143"
+   }
+  },
+  "ru7JRDPjIfg": {
+   "tmdb": 82896
+  },
+  "HwxSbI33zHI": {
+   "tmdb": 80939
+  },
+  "UVWdXIMfPqI": {
+   "tmdb": 933487
+  },
+  "Z0f2DItZqI8": {
+   "tmdb": 474473
+  },
+  "7aTkGiQkmq4": {
+   "tmdb": 115068
+  },
+  "hC6wxVuZYz0": {
+   "tmdb": 494401
+  },
+  "sfO_wCSrfgo": {
+   "own": {
+    "title": "Adavilo Abhimanyudu",
+    "year": 1989,
+    "cast": [
+     "Jagapathi Babu",
+     "Vinodh Kumar",
+     "Aishwarya"
+    ],
+    "imdb": "tt6838876"
+   }
+  },
+  "_rjMMj-qNls": {
+   "tmdb": 607100
+  },
+  "B7_pp7lKgow": {
+   "tmdb": 1544325
+  },
+  "DkoZsG_4pEg": {
+   "own": {
+    "title": "Aadadi",
+    "year": 1990,
+    "cast": [
+     "Sharada",
+     "Shiva Krishna",
+     "Yamuna",
+     "Aamani"
+    ],
+    "imdb": "tt0369201"
+   }
+  },
+  "yl-8Tl610Fs": {
+   "tmdb": 839207
+  },
+  "m4_jbyggfuo": {
+   "own": {
+    "title": "Ee Chaduvulu Makkodu",
+    "year": 1984,
+    "cast": [
+     "Sai Chand",
+     "Rajendra Prasad",
+     "Ranganath",
+     "Gummadi"
+    ],
+    "imdb": "tt0788064"
+   }
+  },
+  "96ExYdSIJws": {
+   "own": {
+    "title": "Manasu Mangalyam",
+    "year": 1970,
+    "cast": [
+     "Akkineni Nageswara Rao"
+    ],
+    "imdb": "tt0213853"
+   }
+  },
+  "zidVpejA51c": {
+   "own": {
+    "title": "Rowdy No. 1",
+    "year": 1988,
+    "cast": [
+     "Krishna",
+     "Radha",
+     "Sharadha"
+    ],
+    "imdb": "tt0362098"
+   }
+  },
+  "CCTjbVDmN2M": {
+   "own": {
+    "title": "Trayam",
+    "year": 2021,
+    "cast": [
+     "Vishu Reddy",
+     "Abhiram",
+     "Sanjana"
+    ],
+    "imdb": "tt15141242"
+   }
+  },
+  "5RKtkV2ixsM": {
+   "tmdb": 214022
+  },
+  "4RfwWZqG-kw": {
+   "tmdb": 656229
+  },
+  "98nbfrEegwY": {
+   "own": {
+    "title": "Gopala Krishnudu",
+    "year": 1982,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Jayasudha",
+     "Jaggayya"
+    ],
+    "imdb": "tt0263391"
+   }
+  },
+  "irF9JSMTZFE": {
+   "tmdb": 89838
+  },
+  "UmbtFkitHFo": {
+   "own": {
+    "title": "Seeta Rama Vanavasam",
+    "year": 1977,
+    "cast": [
+     "Ravi",
+     "Jaya Prada",
+     "Kaikala Satyanarayana",
+     "Gummadi"
+    ],
+    "imdb": "tt0263974"
+   }
+  },
+  "t9n01F6BYjY": {
+   "tmdb": 199547
+  },
+  "m8ah9DSE2K4": {
+   "own": {
+    "title": "Sorry Teacher",
+    "year": 2012,
+    "cast": [
+     "Kavya Singh",
+     "Aryaman"
+    ],
+    "imdb": "tt13572828"
+   }
+  },
+  "TgcjsMZTdJM": {
+   "tmdb": 1384002
+  },
+  "4KYe7W8Us6g": {
+   "tmdb": 81999
+  },
+  "qY-OisSSLxY": {
+   "tmdb": 418434
+  },
+  "xv1Lg7FBt20": {
+   "own": {
+    "title": "Lakshmamma",
+    "year": 1950,
+    "cast": [
+     "C. Krishnaveni"
+    ],
+    "imdb": "tt0215922"
+   }
+  },
+  "OucDy79KTng": {
+   "own": {
+    "title": "Raktha Sambandham",
+    "year": 1962,
+    "cast": [
+     "N. T. Rama Rao",
+     "Savitri"
+    ],
+    "imdb": "tt0263915"
+   }
+  },
+  "o6sBV0KTnSQ": {
+   "own": {
+    "title": "Pakka Inti Ammayi",
+    "year": 1953,
+    "cast": [
+     "Relangi",
+     "Anjali Devi",
+     "Addala Narayana Rao",
+     "A. M. Rajah"
+    ],
+    "imdb": "tt0255456"
+   }
+  },
+  "IJTP1E7LIT4": {
+   "own": {
+    "title": "Amma Naa Kodala",
+    "year": 1995,
+    "cast": [
+     "Vinod Kumar",
+     "Soundarya",
+     "Chandra Mohan",
+     "Vanisri"
+    ],
+    "imdb": "tt11337372"
+   }
+  },
+  "stSTk0p-3Po": {
+   "tmdb": 279309
+  },
+  "CFRumFzezdE": {
+   "tmdb": 808835
+  },
+  "Eos3IXr8gbU": {
+   "own": {
+    "title": "Swarnamukhi",
+    "year": 1998,
+    "cast": [
+     "Sai Kumar",
+     "Suman",
+     "Sanghavi"
+    ],
+    "imdb": "tt4976518"
+   }
+  },
+  "XGXRCWMkTBs": {
+   "own": {
+    "title": "Prameelarjuneeyam",
+    "year": 1965,
+    "cast": [
+     "N. T. Rama Rao",
+     "B. Saroja Devi",
+     "Kantha Rao",
+     "Shoban Babu"
+    ],
+    "imdb": "tt7237742"
+   }
+  },
+  "FRORnuQdVdA": {
+   "tmdb": 306373
+  },
+  "y7Za8kLqFTI": {
+   "tmdb": 988196
+  },
+  "3oIbUKJzwy4": {
+   "tmdb": 79820
+  },
+  "cKOdEQWcAec": {
+   "tmdb": 115265
+  },
+  "ehe0OdUQxJE": {
+   "own": {
+    "title": "Toppi Raja Sweety Roja",
+    "year": 1995,
+    "cast": [
+     "Rajendra Prasad",
+     "Roja"
+    ],
+    "imdb": "tt1579895"
+   }
+  },
+  "Wbqi_i8iyeY": {
+   "own": {
+    "title": "Mangala Toranalu",
+    "year": 1979,
+    "cast": [
+     "Chandra Mohan",
+     "Rameswari",
+     "Jaggayya",
+     "Kaikala Satyanarayana"
+    ],
+    "imdb": "tt0264833"
+   }
+  },
+  "hCNiQ0Z2Js4": {
+   "tmdb": 135870
+  },
+  "10jSrzqXh7g": {
+   "tmdb": 656229
+  },
+  "5f9adW-WGGY": {
+   "own": {
+    "title": "Nene Monaganni",
+    "year": 1968,
+    "cast": [
+     "N. T. Rama Rao",
+     "Geetanjali",
+     "Raja Babu"
+    ],
+    "imdb": "tt0293449"
+   }
+  },
+  "s6LnNCQfLyU": {
+   "own": {
+    "title": "Kanna Talli",
+    "year": 1953,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "G. Varalakshmi"
+    ],
+    "imdb": "tt0254475"
+   }
+  },
+  "tXbo7VnVdrs": {
+   "own": {
+    "title": "Taxi Ramudu",
+    "year": 1961,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt0297422"
+   }
+  },
+  "VdbMoMoVwks": {
+   "tmdb": 117051
+  },
+  "NsdkEsSqUNI": {
+   "tmdb": 279295
+  },
+  "Hc6HAxLNh9c": {
+   "tmdb": 81066
+  },
+  "rVwYDeA5XAY": {
+   "own": {
+    "title": "Sardar",
+    "year": 1984,
+    "cast": [
+     "Krishnam Raju"
+    ],
+    "imdb": "tt0355998"
+   }
+  },
+  "CkKr7O4vJNc": {
+   "tmdb": 1849687
+  },
+  "3LdWbNHN3U8": {
+   "own": {
+    "title": "Pratikaram",
+    "year": 1982,
+    "cast": [
+     "Shoban Babu",
+     "Mohan Babu",
+     "Murali Mohan",
+     "Sharada"
+    ],
+    "imdb": "tt0352743"
+   }
+  },
+  "PdxBDrwEIMU": {
+   "tmdb": 885184
+  },
+  "mR-qTUg5hvY": {
+   "own": {
+    "title": "Rowdy No. 1",
+    "year": 1988,
+    "cast": [
+     "Krishna",
+     "Radha",
+     "Sharadha"
+    ],
+    "imdb": "tt0362098"
+   }
+  },
+  "LG_hOJVm0FI": {
+   "own": {
+    "title": "Paduka Pattabishekam",
+    "year": 1966,
+    "cast": [
+     "Kantha Rao",
+     "Krishna Kumari",
+     "Suryakantham"
+    ],
+    "imdb": "tt8790254"
+   }
+  },
+  "MeqlxFRHQwA": {
+   "own": {
+    "title": "Preminchukunam Pellikirandi",
+    "year": 2004,
+    "cast": [
+     "Aditya Om",
+     "Rekha"
+    ],
+    "imdb": "tt1579864"
+   }
+  },
+  "oTyXFIzvdK0": {
+   "own": {
+    "title": "Manchiki Maro Peru",
+    "year": 1976,
+    "cast": [
+     "N. T. Rama Rao",
+     "Krishnam Raju",
+     "Padmapriya"
+    ],
+    "imdb": "tt0261820"
+   }
+  },
+  "0TVn-eaRsww": {
+   "tmdb": 1146653
+  },
+  "Gr1R6-6kDcA": {
+   "tmdb": 193197
+  },
+  "s0nI-tFtge0": {
+   "tmdb": 650303
+  },
+  "WDV-iBbQd-A": {
+   "tmdb": 87619
+  },
+  "eO-qQi9av0w": {
+   "tmdb": 757883
+  },
+  "IexMgtJQD1g": {
+   "tmdb": 933555
+  },
+  "NheaRR4nBAg": {
+   "own": {
+    "title": "Saradamba",
+    "year": 1987,
+    "cast": [
+     "Sharada",
+     "Mohan"
+    ],
+    "imdb": "tt0362144"
+   }
+  },
+  "Xhqra1zu2U0": {
+   "tmdb": 1389379
+  },
+  "LbXczTuBLYI": {
+   "own": {
+    "title": "Sampradhayam",
+    "year": 1996,
+    "cast": [
+     "Krishna",
+     "Murali Mohan",
+     "Indraja",
+     "Meghana"
+    ],
+    "imdb": "tt1579696"
+   }
+  },
+  "g-OQoO4jlZc": {
+   "tmdb": 80885
+  },
+  "Zq1wKVWTbxU": {
+   "tmdb": 989017
+  },
+  "TFzf594V_iE": {
+   "tmdb": 1377714
+  },
+  "LTz0m5bch_Q": {
+   "own": {
+    "title": "Adarshavanthudu",
+    "year": 1984,
+    "cast": [
+     "Akkineni Nageswara Rao",
+     "Radha",
+     "Jaggayya"
+    ],
+    "imdb": "tt1502764"
+   }
+  },
+  "dqHgoXVwFL4": {
+   "tmdb": 407003
+  },
+  "E66wx8pdL3Y": {
+   "own": {
+    "title": "Mondighatam",
+    "year": 1982,
+    "cast": [
+     "Chiranjeevi",
+     "Radhika Sarathkumar"
+    ],
+    "imdb": "tt0246083"
+   }
+  },
+  "_WX4w324sqc": {
+   "own": {
+    "title": "Joo... Lakataka",
+    "year": 1989,
+    "cast": [
+     "Rajendra Prasad",
+     "Chandra Mohan",
+     "Tulasi",
+     "Kalpana"
+    ],
+    "imdb": "tt0390663"
+   }
+  },
+  "KawYM1mpPw0": {
+   "tmdb": 784572
+  },
+  "pV4dpx2Nxo4": {
+   "tmdb": 298945
+  },
+  "uopeiAz6vvo": {
+   "tmdb": 500494
+  },
+  "9Kmar2CiMvg": {
+   "own": {
+    "title": "Andadu Aagadu",
+    "year": 1979,
+    "cast": [
+     "Krishnam Raju",
+     "Ranganath",
+     "Kavitha",
+     "Mohan Babu"
+    ],
+    "imdb": "tt1437586"
+   }
+  },
+  "5bGyav-osdg": {
+   "tmdb": 279316
+  },
+  "D3N5T83Yd_E": {
+   "tmdb": 73996
+  },
+  "aNt1SvegaP0": {
+   "own": {
+    "title": "Thatha Manavadu",
+    "year": 2011,
+    "cast": [
+     "Dinesh",
+     "Ria Chowdary",
+     "Kota Srinivasa Rao",
+     "Suman"
+    ],
+    "imdb": "tt5991616"
+   }
+  },
+  "whVKhdMchm0": {
+   "tmdb": 653895
+  },
+  "V1Sq_w-f69c": {
+   "own": {
+    "title": "Raktha Sambandham",
+    "year": 1962,
+    "cast": [
+     "N. T. Rama Rao"
+    ],
+    "imdb": "tt0263915"
+   }
+  },
+  "YeuGXrcqIn8": {
+   "tmdb": 73112
+  },
+  "w37kF6Gfmr8": {
+   "own": {
+    "title": "Potti Pleader",
+    "year": 1966,
+    "cast": [
+     "Sobhan Babu",
+     "Padmanabham",
+     "Vanisri",
+     "Geetanjali"
+    ],
+    "imdb": "tt0330779"
+   }
+  },
+  "_zoEOede-4M": {
+   "tmdb": 1792031
+  },
+  "l4gUSYarWlM": {
+   "tmdb": 411601
+  },
+  "VHsJiBn6h0E": {
+   "tmdb": 859946
+  },
+  "IaanGwzwKys": {
+   "tmdb": 784696
+  },
+  "kG-_vbgNPiI": {
+   "own": {
+    "title": "Jhansi rani",
+    "year": 1988,
+    "cast": [
+     "Rajendra Prasad",
+     "Bhanupriya"
+    ],
+    "imdb": "tt8737654"
+   }
+  },
+  "C3t28_wC5fo": {
+   "own": {
+    "title": "Goppa vari Gotralu",
+    "year": 1967,
+    "cast": [
+     "Seshagiri Rao",
+     "Indira",
+     "Anjibabu",
+     "Surekha"
+    ],
+    "imdb": "tt8723724"
+   }
+  },
+  "7jhvxjL9Wq8": {
+   "own": {
+    "title": "Intiko Rudramma",
+    "year": 1985,
+    "cast": [
+     "Ranganath",
+     "Sujatha",
+     "Bhanuchander"
+    ],
+    "imdb": "tt0355573"
+   }
+  },
+  "EeJEBHRzI3I": {
+   "tmdb": 281614
+  },
+  "u_djzfVQpDQ": {
+   "tmdb": 673732
+  },
+  "QrzczMIHdRA": {
+   "own": {
+    "title": "Pelli Koduku",
+    "year": 1994,
+    "cast": [
+     "Naresh",
+     "Divyavani",
+     "Sangeetha"
+    ],
+    "imdb": "tt0249870"
+   }
+  },
+  "L-sUind62TQ": {
+   "tmdb": 409255
+  },
+  "hIHyzOrviZY": {
+   "tmdb": 714721
+  },
+  "FrGhKJ70DIQ": {
+   "tmdb": 906339
+  },
+  "6uc7wD-vaU0": {
+   "tmdb": 85954
+  },
+  "PSIxDVdJX5U": {
+   "own": {
+    "title": "Mahashakti",
+    "year": 1980,
+    "cast": [
+     "Narasimha Raju",
+     "Madhavi",
+     "Jayamalini"
+    ],
+    "imdb": "tt1381078"
+   }
+  },
+  "2A7TQGym8sw": {
+   "tmdb": 1637585
+  },
+  "kwMW-YjCKp4": {
+   "tmdb": 210055
+  },
+  "NPdJ2Gs776w": {
+   "tmdb": 280374
+  },
+  "HVScvftT-0M": {
+   "tmdb": 137451
+  },
+  "0u3Nv0ayHdw": {
+   "tmdb": 1631116
+  },
+  "GAuF1tSCWjo": {
+   "tmdb": 341310
+  },
+  "kvx4tNpUHZE": {
+   "tmdb": 685644
+  },
+  "FE3mdsHNePE": {
+   "own": {
+    "title": "Raja Simha",
+    "year": 1969,
+    "cast": [
+     "Kantha Rao",
+     "Rajanala",
+     "Satyanarayana"
+    ],
+    "imdb": "tt0490202"
+   }
+  },
+  "R6vP7owldj0": {
+   "tmdb": 279322
+  },
+  "G6y0v-CYnik": {
+   "tmdb": 307793
+  },
+  "WO_Yni4wD5Q": {
+   "tmdb": 1693238
+  },
+  "25TD5ESYYHg": {
+   "tmdb": 426614
+  },
+  "0kq9hQ4vJ8w": {
+   "tmdb": 1477069
+  },
+  "XPzhYhy9BFg": {
+   "tmdb": 183167
+  },
+  "2aDTbnTTLVM": {
+   "tmdb": 279291
+  },
+  "8Kt7ES2LImk": {
+   "tmdb": 307430
+  },
+  "lkY7WxCIS_M": {
+   "tmdb": 279509
+  },
+  "WvoMsy8j1pw": {
+   "tmdb": 183167
+  },
+  "7geW9_YXxVU": {
+   "tmdb": 1605246
+  },
+  "Y_xYzHaC-BQ": {
+   "tmdb": 307793
+  },
+  "4DANUeFq4D8": {
+   "tmdb": 458016
+  },
+  "khtC1su5QnQ": {
+   "tmdb": 1608549
+  },
+  "yc0xwi0XpBM": {
+   "tmdb": 534343
+  },
+  "Bl6DNqx2cF0": {
+   "tmdb": 81054
+  },
+  "rwRk8sViLTA": {
+   "tmdb": 540189
+  },
+  "dVBL0vr78o0": {
+   "tmdb": 714721
+  },
+  "5CmAEWqF1ZQ": {
+   "tmdb": 279329
+  },
+  "dVvRXI7kHo0": {
+   "tmdb": 540189
+  },
+  "a6Y-W4QoGEI": {
+   "tmdb": 676785
+  },
+  "QpCKOwbmL9g": {
+   "tmdb": 529264
+  },
+  "DmZaDspBtFs": {
+   "tmdb": 929356
+  },
+  "ab5wbkSJ-UE": {
+   "tmdb": 518950
+  },
+  "bkoaWPuB17Y": {
+   "tmdb": 307736
+  },
+  "JTDhaPjE9c4": {
+   "own": {
+    "title": "Thatha Manavadu",
+    "year": 1996,
+    "cast": [],
+    "imdb": "tt1579891"
+   }
+  },
+  "oE_PqrMBFz4": {
+   "own": {
+    "title": "Nireekshana",
+    "year": 2005,
+    "cast": [],
+    "imdb": "tt3445026"
+   }
+  },
+  "MJRhl30ahKQ": {
+   "own": {
+    "title": "Drohi",
+    "year": 1970,
+    "cast": [],
+    "imdb": "tt0154430"
+   }
+  },
+  "Ej33-y6nnnE": {
+   "tmdb": 1444723
+  },
+  "AuG-4BIoKgE": {
+   "tmdb": 307736
+  },
+  "tJAAFPIoDno": {
+   "tmdb": 578060
+  },
+  "a880cBw_N3k": {
+   "tmdb": 1605940
+  },
+  "zPn8iRX45ms": {
+   "tmdb": 626994
+  },
+  "CMXla_UZX3g": {
+   "tmdb": 412119
+  },
+  "NaYsBv5Ih4s": {
+   "tmdb": 502883
+  },
+  "danAdwNfogQ": {
+   "tmdb": 420497
+  },
+  "fO9MeXMfhas": {
+   "tmdb": 307785
+  },
+  "ZI5bQCzARVM": {
+   "tmdb": 950654
+  },
+  "00snfoJgm1k": {
+   "tmdb": 1403413
+  },
+  "JowhzBNGMRw": {
+   "tmdb": 1603880
+  },
+  "AwKyom7vQtE": {
+   "tmdb": 1008113
+  },
+  "SuSUe0kSmqU": {
+   "tmdb": 400761
+  },
+  "4rkA_m3n0Kw": {
+   "tmdb": 330767
+  },
+  "W1sj-V78J6w": {
+   "tmdb": 531004
+  },
+  "O-dL0pbkygg": {
+   "tmdb": 689828
+  },
+  "VibNeYu9udo": {
+   "tmdb": 281960
+  },
+  "dI1Zascuz4k": {
+   "tmdb": 319758
+  },
+  "5sQpRCE05-w": {
+   "tmdb": 301609
+  },
+  "1VBOxgNNC6s": {
+   "tmdb": 724073
+  },
+  "UJAljRr6duQ": {
+   "tmdb": 802003
+  },
+  "gVGs4SYdIS8": {
+   "tmdb": 80885
+  },
+  "0rK_6G7uAwc": {
+   "tmdb": 279133
+  },
+  "R3JblOQ5Z6A": {
+   "own": {
+    "title": "Dharmathmudu",
+    "year": 1983,
+    "cast": [
+     "Krishnam Raju",
+     "Jaya Prada",
+     "Vijayashanti"
+    ],
+    "imdb": "tt1499222"
+   }
+  },
+  "cg6_Y8s-Hmk": {
+   "tmdb": 1142232
+  },
+  "4rS2q_08xcA": {
+   "tmdb": 1453682
+  },
+  "jZnEWpoGXeo": {
+   "own": {
+    "title": "Srimathi Vellosta",
+    "year": 1998,
+    "cast": [
+     "Ananth",
+     "Babu Mohan"
+    ],
+    "imdb": "tt1579879"
+   }
+  },
+  "Triyey143m8": {
+   "own": {
+    "title": "Pichiga Nachav",
+    "year": 2017,
+    "cast": [
+     "Nagendra Babu",
+     "Ananda Krishna Nandu"
+    ],
+    "imdb": "tt21045910"
+   }
+  },
+  "NmDJZMzDJH0": {
+   "own": {
+    "title": "Palleturi Mogudu",
+    "year": 1994,
+    "cast": [
+     "Gautami",
+     "Suman"
+    ],
+    "imdb": "tt8790388"
+   }
+  }
+ },
+ "film_years": {
+  "41045": {
+   "year": 1988,
+   "title": "Donga Kollu",
+   "src": "review 2026-12-09"
+  },
+  "318569": {
+   "year": 1990,
+   "title": "Mahajanaaniki Maradalupilla",
+   "src": "review 2026-12-09"
+  },
+  "429767": {
+   "year": 2013,
+   "title": "Pelli Pustakam",
+   "src": "Wikipedia, Pelli Pustakam (2013 film)"
+  },
+  "684150": {
+   "year": 2009,
+   "title": "Indumathi",
+   "src": "Wikipedia, Telugu films of 2009"
+  },
+  "844839": {
+   "year": 1971,
+   "title": "Sri Krishna Vijayam",
+   "src": "review 2026-12-09"
+  },
+  "901176": {
+   "year": 2002,
+   "title": "Naga Pratista",
+   "src": "Wikipedia, Telugu films of 2002"
+  },
+  "930440": {
+   "year": 2011,
+   "title": "Keratam",
+   "src": "Wikipedia, Telugu films of 2011"
+  },
+  "935297": {
+   "year": 1999,
+   "title": "Swapna Lokam",
+   "src": "Wikipedia, Telugu films of 1999"
+  },
+  "1160103": {
+   "year": 1980,
+   "title": "Chesina Basalu",
+   "src": "Wikipedia, Telugu films of 1980"
+  },
+  "1370311": {
+   "year": 1976,
+   "title": "Raja (Sobhan Babu, K. Raghavendra Rao)",
+   "src": "known"
+  },
+  "1420620": {
+   "year": 1992,
+   "title": "Prathidhwani",
+   "src": "review 2026-12-09"
+  },
+  "1544325": {
+   "year": 2009,
+   "title": "Vayuputra",
+   "src": "review 2026-12-09"
+  },
+  "1636481": {
+   "year": 2022,
+   "title": "Dharmasthali",
+   "src": "the user"
+  },
+  "1680150": {
+   "year": 1966,
+   "title": "Paramanandayya Sishyulu",
+   "src": "review 2026-12-09"
+  },
+  "1682401": {
+   "year": 1975,
+   "title": "Devudu Chesina Pelli",
+   "src": "Wikipedia, Telugu films of 1975"
+  },
+  "1751013": {
+   "year": 1979,
+   "title": "Muddula Koduku (ANR, Sridevi)",
+   "src": "the user"
+  },
+  "1822681": {
+   "year": 1960,
+   "title": "Deepavali",
+   "src": "Wikipedia, Deepavali (1960 film)"
+  },
+  "1836653": {
+   "year": 1995,
+   "title": "Errodu",
+   "src": "the user"
+  }
+ },
+ "not_these_films": [
+  {
+   "tmdb": 848750,
+   "title": "Swayam krushi (2011)",
+   "why": "Kannada film; the uploads are Chiranjeevi's 1987 Swayam Krushi"
+  },
+  {
+   "tmdb": 228078,
+   "title": "Shopping Mall (2010)",
+   "why": "Tamil Angadi Theru, dubbed"
+  },
+  {
+   "tmdb": 676429,
+   "title": "thoorpu sindhooram (1990)",
+   "why": "Tamil film (Karthik, Khushbu), dubbed"
+  },
+  {
+   "tmdb": 611437,
+   "title": "Chemistry of Kariyappa (2019)",
+   "why": "Kannada film, dubbed"
+  }
+ ]
+}

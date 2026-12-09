@@ -1,277 +1,161 @@
 {
-  "note": "Official YouTube channels whose full Telugu movies go in the 'Free on YouTube' catalog. Approved by the user 2026-12-07 (all tiers). Only videos matching a Telugu-original TMDB film are used. 2026-12-08: the user dropped 13 tier-2/3 channels (TeluguOne, Ganesh Videos, Mallemala TV, Rose, Movie Time Cinema, SAV). \"playlist\": only that playlist is read (ETV Cinema: its Telugu Full Movies playlist). Bhavani HD Movies came back the same day with only its 2 full-movie playlists (a list of playlists is read together). Also back the same day, only by the playlists the user gave: v9 Videos (1), Telugu Movie Bazaar (2), Telugu Movie Center (1), Divya Media (21, old classics), Sri Venkateswara Movies (3), iDream Telugu (1).",
-  "channels": [
-    {
-      "name": "SriBalajiMovies",
-      "id": "UCoy3dQzEdq1y2zMnT4pdj3Q",
-      "tier": 1
-    },
-    {
-      "name": "Sri Balaji Full Movies",
-      "id": "UC0FXfjJhmlEBjXDcBEkoNCg",
-      "tier": 1
-    },
-    {
-      "name": "Volga Video",
-      "id": "UCIeNlITYK46VkR7yIuTL8GQ",
-      "tier": 1
-    },
-    {
-      "name": "Suresh Productions",
-      "id": "UCU0PnZqMDQ0uvwacGzCX3NA",
-      "tier": 1
-    },
-    {
-      "name": "Shemaroo Telugu",
-      "id": "UCUKw8_dn_bmxdfdFlv0Xnhw",
-      "tier": 1
-    },
-    {
-      "name": "Annapurna Studios",
-      "id": "UCKA8af7IMMItFjqrYO9KgfQ",
-      "tier": 1
-    },
-    {
-      "name": "Telugu Filmnagar",
-      "id": "UCintIUOJEktQBfhEI9XXpuw",
-      "tier": 1
-    },
-    {
-      "name": "Aditya Cinemalu",
-      "id": "UC5LRI8bTY8_CUY9jJWac0fQ",
-      "tier": 1
-    },
-    {
-      "name": "Ultra Telugu",
-      "id": "UC1rmLydHSWq-Bh2_3RIINHw",
-      "tier": 1
-    },
-    {
-      "name": "Sri Sravanthi Movies",
-      "id": "UCFac7Oc-34UvLTDkcKtKMxA",
-      "tier": 1
-    },
-    {
-      "name": "Padmalaya Studios",
-      "id": "UC1T9aw-GtgKNTPamVnC0mkw",
-      "tier": 1
-    },
-    {
-      "name": "Mango Videos",
-      "id": "UCgq-x7ZhHEDWuXkRK6lBaIw",
-      "tier": 2
-    },
-    {
-      "name": "Mango Indian Films",
-      "id": "UC5TCLWjRRuk8fqDi_yg1qrg",
-      "tier": 2
-    },
-    {
-      "name": "Shalimar Telugu & Hindi",
-      "id": "UC70o5gPX_JhOosmjwoAbKCA",
-      "tier": 2
-    },
-    {
-      "name": "ETV Cinema",
-      "id": "UC3Dvbf4eEov7YORy5nEioTA",
-      "tier": 2,
-      "playlist": "PLCtAoVIgrOPaXVMWI-_4ufGd1wZ3GDJK1"
-    },
-    {
-      "name": "Bhavani HD Movies",
-      "id": "UCgFyj4ZYwFOhaosUvrYne_w",
-      "tier": 3,
-      "playlist": [
-        "PLFBDLoOnasZtH81XFFT_rUha6RqZ0BO-R",
-        "PLFBDLoOnasZuSpdq5JRcs2vd6ICccdDBX"
-      ]
-    },
-    {
-      "name": "v9 Videos",
-      "id": "UCTcm_nSNQDjBJHPuauH5DzQ",
-      "tier": 3,
-      "playlist": [
-        "PLv-ycSPYDusFyPRocnNDZzcILC-np3GEW"
-      ]
-    },
-    {
-      "name": "Telugu Movie Bazaar",
-      "id": "UC6hJnPebqxBOvSYmRsQG56w",
-      "tier": 3,
-      "playlist": [
-        "PL_yrkhIVNDh7du7MDF_HH2p1mv8Q14H4u",
-        "PL_yrkhIVNDh6cidyYNYkU_rqm9EMdyI28"
-      ]
-    },
-    {
-      "name": "Telugu Movie Center",
-      "id": "UChqvA7JrBL8TSEwNtK8XU-Q",
-      "tier": 3,
-      "playlist": [
-        "PLbDKc67-ma7VCNOoXO_fYHjG9H2yjN-48"
-      ]
-    },
-    {
-      "name": "Divya Media",
-      "id": "UCb2Li6MyeDqX44_nT66qg-Q",
-      "tier": 3,
-      "playlist": [
-        "PL3w0pGe5tg-VPFW-tBNnYj6wEtdz3J74j",
-        "PL3w0pGe5tg-XSe97Ym72VL543bFuhLj1B",
-        "PL3w0pGe5tg-ULTwfC9tluHuM2JUShmgR5",
-        "PL3w0pGe5tg-WIX7nlKfxZ1EH1e5Upz9kf",
-        "PL3w0pGe5tg-UlISNNmBXOacYWlQ4Exw0O",
-        "PL3w0pGe5tg-VyTleZApjNuR37HYaifBwL",
-        "PL3w0pGe5tg-Wj_Arzc-0lJF-CvpmbjM65",
-        "PL3w0pGe5tg-WwpJqcPk4C4x88zA4O1yOI",
-        "PL3w0pGe5tg-WfsknfCI90td7-q-80PB2z",
-        "PL3w0pGe5tg-VpPDAw9OLnvMoxXli_wR_z",
-        "PL3w0pGe5tg-Uq8DQHho0RQTC4OoYJ7Bmt",
-        "PL3w0pGe5tg-W_Ug31m4dzuflnbW5UVZJb",
-        "PL3w0pGe5tg-UEB_svDkZB8uoLMT1Fc5_2",
-        "PL3w0pGe5tg-WDvy9XfJVinTrVYl3Bgl-F",
-        "PL3w0pGe5tg-UaxA80t1vo_Vdg4d-2znsh",
-        "PL3w0pGe5tg-VU7XrywMION6JXBQpLVTSS",
-        "PL3w0pGe5tg-Ude17f1N0e57inSbL361-X",
-        "PL3w0pGe5tg-X_zMLzqdk8iiF3DECdKNOY",
-        "PL3w0pGe5tg-Va-x5_am_NzR7IEbRLLdWg",
-        "PL3w0pGe5tg-WaYkYSjFd8yX9-C-8ang4N",
-        "PL3w0pGe5tg-WEyVVKgn3aUTE7or4EDexW"
-      ]
-    },
-    {
-      "name": "Sri Venkateswara Movies",
-      "id": "UCC0EDDTQ5D7yIrnHrKTK7_Q",
-      "tier": 3,
-      "playlist": [
-        "PL-DA9msSmAODwjNLvj-2PgLOG7knisovr",
-        "PL-DA9msSmAODfmPmEH9BYorRycdjAqVHC",
-        "PL-DA9msSmAODukmR-nHxen6XvA8aiRM6I"
-      ]
-    },
-    {
-      "name": "iDream Telugu",
-      "id": "UCkviUuHNw6PbBTCLn4AfjvA",
-      "tier": 3,
-      "playlist": [
-        "PLEWYo4EvHTNhbWWyU7vSxIdMlWJkmfRGI"
-      ]
-    }
-  ],
-  "not_these_films": [
-    {
-      "tmdb": 848750,
-      "title": "Swayam krushi (2011)",
-      "why": "Kannada film; the uploads are Chiranjeevi's 1987 Swayam Krushi"
-    },
-    {
-      "tmdb": 228078,
-      "title": "Shopping Mall (2010)",
-      "why": "Tamil Angadi Theru, dubbed"
-    },
-    {
-      "tmdb": 676429,
-      "title": "thoorpu sindhooram (1990)",
-      "why": "Tamil film (Karthik, Khushbu), dubbed"
-    },
-    {
-      "tmdb": 611437,
-      "title": "Chemistry of Kariyappa (2019)",
-      "why": "Kannada film, dubbed"
-    }
-  ],
-  "pinned_videos": [
-    {
-      "video": "hmUo85lOZsw",
-      "tmdb": 262487,
-      "note": "Rowdy (2014, RGV)"
-    },
-    {
-      "video": "Yo_FoLshjmA",
-      "tmdb": 279300,
-      "note": "Rakshasudu (1986), the user's call"
-    },
-    {
-      "video": "x_q_yIbLqFY",
-      "tmdb": 73996,
-      "note": "Vivaha Bhojanambu (1988), the user's call"
-    },
-    {
-      "video": "djhDp7LbuSs",
-      "tmdb": null,
-      "note": "Mugguru Monagalu: a dubbed Rajinikanth film (the user)"
-    },
-    {
-      "video": "ZyzEW1Vqlag",
-      "tmdb": null,
-      "note": "Shatruvu (Srikanth): not on TMDB"
-    },
-    {
-      "video": "d_98VsHF8XA",
-      "tmdb": 80859,
-      "note": "Anthapuram on YouTube = Anthahpuram (1998) on TMDB: spelling"
-    }
-  ],
-  "film_years": {
-    "429767": {
-      "year": 2013,
-      "title": "Pelli Pustakam",
-      "src": "Wikipedia, Pelli Pustakam (2013 film)"
-    },
-    "684150": {
-      "year": 2009,
-      "title": "Indumathi",
-      "src": "Wikipedia, Telugu films of 2009"
-    },
-    "901176": {
-      "year": 2002,
-      "title": "Naga Pratista",
-      "src": "Wikipedia, Telugu films of 2002"
-    },
-    "930440": {
-      "year": 2011,
-      "title": "Keratam",
-      "src": "Wikipedia, Telugu films of 2011"
-    },
-    "935297": {
-      "year": 1999,
-      "title": "Swapna Lokam",
-      "src": "Wikipedia, Telugu films of 1999"
-    },
-    "1160103": {
-      "year": 1980,
-      "title": "Chesina Basalu",
-      "src": "Wikipedia, Telugu films of 1980"
-    },
-    "1370311": {
-      "year": 1976,
-      "title": "Raja (Sobhan Babu, K. Raghavendra Rao)",
-      "src": "known"
-    },
-    "1636481": {
-      "year": 2022,
-      "title": "Dharmasthali",
-      "src": "the user"
-    },
-    "1682401": {
-      "year": 1975,
-      "title": "Devudu Chesina Pelli",
-      "src": "Wikipedia, Telugu films of 1975"
-    },
-    "1751013": {
-      "year": 1979,
-      "title": "Muddula Koduku (ANR, Sridevi)",
-      "src": "the user"
-    },
-    "1822681": {
-      "year": 1960,
-      "title": "Deepavali",
-      "src": "Wikipedia, Deepavali (1960 film)"
-    },
-    "1836653": {
-      "year": 1995,
-      "title": "Errodu",
-      "src": "the user"
-    }
+ "note": "Official YouTube channels whose full Telugu movies go in the 'Free on YouTube' catalog. Approved by the user 2026-12-07 (all tiers). Only videos matching a Telugu-original TMDB film are used. 2026-12-08: the user dropped 13 tier-2/3 channels (TeluguOne, Ganesh Videos, Mallemala TV, Rose, Movie Time Cinema, SAV). \"playlist\": only that playlist is read (ETV Cinema: its Telugu Full Movies playlist). Bhavani HD Movies came back the same day with only its 2 full-movie playlists (a list of playlists is read together). Also back the same day, only by the playlists the user gave: v9 Videos (1), Telugu Movie Bazaar (2), Telugu Movie Center (1), Divya Media (21, old classics), Sri Venkateswara Movies (3), iDream Telugu (1). Hand decisions per video (TMDB film / own page / leave out), film years and films never to match are in youtube-films.json (2026-12-10).",
+ "channels": [
+  {
+   "name": "SriBalajiMovies",
+   "id": "UCoy3dQzEdq1y2zMnT4pdj3Q",
+   "tier": 1
+  },
+  {
+   "name": "Sri Balaji Full Movies",
+   "id": "UC0FXfjJhmlEBjXDcBEkoNCg",
+   "tier": 1
+  },
+  {
+   "name": "Volga Video",
+   "id": "UCIeNlITYK46VkR7yIuTL8GQ",
+   "tier": 1
+  },
+  {
+   "name": "Suresh Productions",
+   "id": "UCU0PnZqMDQ0uvwacGzCX3NA",
+   "tier": 1
+  },
+  {
+   "name": "Shemaroo Telugu",
+   "id": "UCUKw8_dn_bmxdfdFlv0Xnhw",
+   "tier": 1
+  },
+  {
+   "name": "Annapurna Studios",
+   "id": "UCKA8af7IMMItFjqrYO9KgfQ",
+   "tier": 1
+  },
+  {
+   "name": "Telugu Filmnagar",
+   "id": "UCintIUOJEktQBfhEI9XXpuw",
+   "tier": 1
+  },
+  {
+   "name": "Aditya Cinemalu",
+   "id": "UC5LRI8bTY8_CUY9jJWac0fQ",
+   "tier": 1
+  },
+  {
+   "name": "Ultra Telugu",
+   "id": "UC1rmLydHSWq-Bh2_3RIINHw",
+   "tier": 1
+  },
+  {
+   "name": "Sri Sravanthi Movies",
+   "id": "UCFac7Oc-34UvLTDkcKtKMxA",
+   "tier": 1
+  },
+  {
+   "name": "Padmalaya Studios",
+   "id": "UC1T9aw-GtgKNTPamVnC0mkw",
+   "tier": 1
+  },
+  {
+   "name": "Mango Videos",
+   "id": "UCgq-x7ZhHEDWuXkRK6lBaIw",
+   "tier": 2
+  },
+  {
+   "name": "Mango Indian Films",
+   "id": "UC5TCLWjRRuk8fqDi_yg1qrg",
+   "tier": 2
+  },
+  {
+   "name": "Shalimar Telugu & Hindi",
+   "id": "UC70o5gPX_JhOosmjwoAbKCA",
+   "tier": 2
+  },
+  {
+   "name": "ETV Cinema",
+   "id": "UC3Dvbf4eEov7YORy5nEioTA",
+   "tier": 2,
+   "playlist": "PLCtAoVIgrOPaXVMWI-_4ufGd1wZ3GDJK1"
+  },
+  {
+   "name": "Bhavani HD Movies",
+   "id": "UCgFyj4ZYwFOhaosUvrYne_w",
+   "tier": 3,
+   "playlist": [
+    "PLFBDLoOnasZtH81XFFT_rUha6RqZ0BO-R",
+    "PLFBDLoOnasZuSpdq5JRcs2vd6ICccdDBX"
+   ]
+  },
+  {
+   "name": "v9 Videos",
+   "id": "UCTcm_nSNQDjBJHPuauH5DzQ",
+   "tier": 3,
+   "playlist": [
+    "PLv-ycSPYDusFyPRocnNDZzcILC-np3GEW"
+   ]
+  },
+  {
+   "name": "Telugu Movie Bazaar",
+   "id": "UC6hJnPebqxBOvSYmRsQG56w",
+   "tier": 3,
+   "playlist": [
+    "PL_yrkhIVNDh7du7MDF_HH2p1mv8Q14H4u",
+    "PL_yrkhIVNDh6cidyYNYkU_rqm9EMdyI28"
+   ]
+  },
+  {
+   "name": "Telugu Movie Center",
+   "id": "UChqvA7JrBL8TSEwNtK8XU-Q",
+   "tier": 3,
+   "playlist": [
+    "PLbDKc67-ma7VCNOoXO_fYHjG9H2yjN-48"
+   ]
+  },
+  {
+   "name": "Divya Media",
+   "id": "UCb2Li6MyeDqX44_nT66qg-Q",
+   "tier": 3,
+   "playlist": [
+    "PL3w0pGe5tg-VPFW-tBNnYj6wEtdz3J74j",
+    "PL3w0pGe5tg-XSe97Ym72VL543bFuhLj1B",
+    "PL3w0pGe5tg-ULTwfC9tluHuM2JUShmgR5",
+    "PL3w0pGe5tg-WIX7nlKfxZ1EH1e5Upz9kf",
+    "PL3w0pGe5tg-UlISNNmBXOacYWlQ4Exw0O",
+    "PL3w0pGe5tg-VyTleZApjNuR37HYaifBwL",
+    "PL3w0pGe5tg-Wj_Arzc-0lJF-CvpmbjM65",
+    "PL3w0pGe5tg-WwpJqcPk4C4x88zA4O1yOI",
+    "PL3w0pGe5tg-WfsknfCI90td7-q-80PB2z",
+    "PL3w0pGe5tg-VpPDAw9OLnvMoxXli_wR_z",
+    "PL3w0pGe5tg-Uq8DQHho0RQTC4OoYJ7Bmt",
+    "PL3w0pGe5tg-W_Ug31m4dzuflnbW5UVZJb",
+    "PL3w0pGe5tg-UEB_svDkZB8uoLMT1Fc5_2",
+    "PL3w0pGe5tg-WDvy9XfJVinTrVYl3Bgl-F",
+    "PL3w0pGe5tg-UaxA80t1vo_Vdg4d-2znsh",
+    "PL3w0pGe5tg-VU7XrywMION6JXBQpLVTSS",
+    "PL3w0pGe5tg-Ude17f1N0e57inSbL361-X",
+    "PL3w0pGe5tg-X_zMLzqdk8iiF3DECdKNOY",
+    "PL3w0pGe5tg-Va-x5_am_NzR7IEbRLLdWg",
+    "PL3w0pGe5tg-WaYkYSjFd8yX9-C-8ang4N",
+    "PL3w0pGe5tg-WEyVVKgn3aUTE7or4EDexW"
+   ]
+  },
+  {
+   "name": "Sri Venkateswara Movies",
+   "id": "UCC0EDDTQ5D7yIrnHrKTK7_Q",
+   "tier": 3,
+   "playlist": [
+    "PL-DA9msSmAODwjNLvj-2PgLOG7knisovr",
+    "PL-DA9msSmAODfmPmEH9BYorRycdjAqVHC",
+    "PL-DA9msSmAODukmR-nHxen6XvA8aiRM6I"
+   ]
+  },
+  {
+   "name": "iDream Telugu",
+   "id": "UCkviUuHNw6PbBTCLn4AfjvA",
+   "tier": 3,
+   "playlist": [
+    "PLEWYo4EvHTNhbWWyU7vSxIdMlWJkmfRGI"
+   ]
   }
+ ]
 }

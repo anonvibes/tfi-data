@@ -7,10 +7,10 @@
 //   <uploads dir>/<channel id>.jsonl: the channel's uploads, newest first (yt-dlp --flat-playlist -j: id, duration, title)
 //   suggestions.jsonl: a YouTube search for Telugu full movies (yt-dlp --flat-playlist -j: channel_id, channel, duration, title)
 //   TMDB_API_KEY: a read-only TMDB v3 key (reads public data only)
-// Reads youtube-channels.json, youtube-seen.json (what each video turned out to be, so it is looked up on TMDB only
+// Reads youtube-channels.json, youtube-films.json (the user's hand decisions), youtube-seen.json (what each video turned out to be, so it is looked up on TMDB only
 // once) and the previous youtube.json (when each video was first listed). Writes youtube.json and youtube-seen.json.
 // Only Telugu originals (TMDB original language "te") and only videos of 90 minutes or more are used; a video that
-// could be more than one film goes to "review", never into the catalog.
+// could be more than one film, or that looks like a film but matches none, goes to "review", never into the catalog.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 
 const [uploadsDir, suggestionsFile] = process.argv.slice(2);
@@ -22,17 +22,23 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const channelFile = JSON.parse(readFileSync(new URL("./youtube-channels.json", import.meta.url), "utf8"));
 const channels = channelFile.channels;
-// TMDB films never to match (dubbed films, or another film of the same name), checked by hand
-const NOT_THESE = new Set((channelFile.not_these_films || []).map((x) => x.tmdb));
-// Videos sorted out by hand (same-name films): video id -> TMDB id, or null for "not a film we list" (e.g. dubbed)
-const PINNED = new Map((channelFile.pinned_videos || []).map((x) => [x.video, x.tmdb]));
+// The user's hand decisions (youtube-films.json): per video { tmdb } (this film), { own: { title, year, cast } } (a
+// film TMDB doesn't have: our own page) or { out } (not a film we list); TMDB films never to match (dubbed films, or
+// another film of the same name); years for TMDB films that have no date.
+const handFile = JSON.parse(readFileSync(new URL("./youtube-films.json", import.meta.url), "utf8"));
+const HAND = new Map(Object.entries(handFile.videos || {}));
+const NOT_THESE = new Set((handFile.not_these_films || []).map((x) => x.tmdb));
+// Videos placed by hand: video id -> TMDB id, or null for "not listed" (left out, or own page: handled below)
+const PINNED = new Map([...HAND].map(([v, d]) => [v, d.tmdb || null]));
+const FILM_YEARS = handFile.film_years || {};
 const outPath = new URL("./youtube.json", import.meta.url);
 const seenPath = new URL("./youtube-seen.json", import.meta.url);
 const prev = existsSync(outPath) ? JSON.parse(readFileSync(outPath, "utf8")) : { films: [] };
 // video id -> { tmdb } (matched) or { no: "why" } (looked up on TMDB, not a Telugu film), kept between runs
 const seen = existsSync(seenPath) ? JSON.parse(readFileSync(seenPath, "utf8")) : {};
 const added = new Map(); // video id -> date first listed
-for (const f of prev.films || []) for (const v of f.videos) added.set(v.id, v.added);
+const lastViews = new Map(); // video id -> last known views (a listing entry sometimes has none)
+for (const f of [...(prev.films || []), ...(prev.own || [])]) for (const v of f.videos) { if (v.added) added.set(v.id, v.added); if (v.views != null) lastViews.set(v.id, v.views); }
 const jsonl = (file) => readFileSync(file, "utf8").split("\n").filter(Boolean)
   .map((l) => { try { return JSON.parse(l); } catch { return null; } }).filter(Boolean);
 
@@ -69,17 +75,94 @@ const norm = (s) => String(s || "").toLowerCase().normalize("NFKD").replace(/[^a
   .map((w) => w.replace(/th/g, "t").replace(/dh/g, "d").replace(/w/g, "v").replace(/ov/g, "ou").replace(/ee/g, "i").replace(/oo/g, "u")
     .replace(/([a-z])\1+/g, "$1").replace(/(.{3,})u$/, "$1")).join("");
 
-// The year of an actor's first film as cast on TMDB (null when not found), once per name
+// An actor's films as cast on TMDB ([] when not found), once per name
 const careers = new Map();
-function careerStart(name) {
+function filmsOf(name) {
   if (!careers.has(name)) careers.set(name, (async () => {
     const p = (await tmdb("/search/person", { query: name }))?.results?.find((x) => x.known_for_department === "Acting");
-    if (!p) return null;
-    const years = ((await tmdb(`/person/${p.id}/movie_credits`))?.cast || [])
-      .map((c) => Number((c.release_date || "").slice(0, 4))).filter((v) => v > 1900);
-    return years.length ? Math.min(...years) : null;
+    return p ? (await tmdb(`/person/${p.id}/movie_credits`))?.cast || [] : [];
   })());
   return careers.get(name);
+}
+// The year of an actor's first film (null when not found)
+async function careerStart(name) {
+  const years = (await filmsOf(name)).map((c) => Number((c.release_date || "").slice(0, 4))).filter((v) => v > 1900);
+  return years.length ? Math.min(...years) : null;
+}
+
+// How many letters two names differ by (insert, drop or change one letter)
+function distance(a, b) {
+  let row = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const next = [i];
+    for (let j = 1; j <= b.length; j++) next[j] = Math.min(row[j] + 1, next[j - 1] + 1, row[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    row = next;
+  }
+  return row[b.length];
+}
+// The same name spelt a little differently: same number of words, same numbers, at most 1 letter off (2 in a long name),
+// and never for short names ("Raja" / "Raju" are different films).
+const wordsOf = (s) => String(s || "").replace(/[^\p{L}\p{N} ]+/gu, " ").trim().split(/\s+/);
+const digits = (s) => (String(s || "").match(/\d+/g) || []).join(",");
+function nearlySame(a, b) {
+  if (!a || !b || wordsOf(a).length !== wordsOf(b).length || digits(a) !== digits(b)) return false;
+  const x = norm(a), y = norm(b);
+  return Math.min(x.length, y.length) >= 6 && distance(x, y) <= (x.length >= 12 ? 2 : 1);
+}
+// The actors a video's description names, for videos whose title names none: a "Cast: A, B & C" or "Starring - A, B"
+// line. Read from the public watch page (only for videos no film was found for, and remembered with the result).
+const CAST_LINE = /^\s*(?:star\s*cast|cast(?:ing)?|starring|stars|actors?|artists?|hero(?:ine)?)\s*(?:&[^:\-–]*)?\s*[:\-–]+\s*(.+)$/i;
+export function castFromDescription(text) {
+  const out = [];
+  for (const line of String(text || "").split(/\n/)) {
+    const m = line.match(CAST_LINE);
+    if (!m) continue;
+    for (const a of m[1].split(/\s*(?:,|&|\band\b|\||\/)\s*/i)) {
+      const name = a.replace(/\b(?:among others|and others|etc)\b.*$/i, "").replace(/\(.*?\)|[#@*"]/g, " ").replace(/\s+/g, " ").trim();
+      if (name && name.split(" ").length <= 4 && norm(name).length >= 4 && !out.includes(name)) out.push(name);
+    }
+  }
+  return out.slice(0, 6);
+}
+// null when the page could not be read: YouTube limits many page reads from one address (a redirect to
+// google.com/sorry), so after the first refusal no more pages are read this run, and those videos are not remembered.
+let youtubeRefused = false;
+async function descriptionActors(id) {
+  if (youtubeRefused) return null;
+  await sleep(2000);
+  const r = await fetch(`https://www.youtube.com/watch?v=${id}`, { headers: { "user-agent": "Mozilla/5.0", "accept-language": "en" },
+    redirect: "manual", signal: AbortSignal.timeout(20000) }).catch(() => null);
+  const page = r && r.status === 200 ? await r.text().catch(() => "") : "";
+  const m = page.match(/"shortDescription":("(?:[^"\\]|\\.)*")/);
+  if (!m) { if (!page.includes('"videoDetails"')) youtubeRefused = true; return page ? [] : null; }
+  try { return castFromDescription(JSON.parse(m[1])); } catch { return []; }
+}
+
+// TMDB's search finds nothing when the name is spelt differently enough ("Anthapuram" on YouTube is "Anthahpuram" on
+// TMDB): look in the films of the actors the video names for a Telugu film of nearly the same name, of the right year
+// (when the video gives one) and runtime. Never added by itself: these go to "review" for the user to check and pin.
+async function spelledDifferently(video, names, year, named) {
+  // also the name without the actors' names in it ("Nagarjuna Criminal" is "Criminal")
+  const actorWords = new Set(named.flatMap((n) => n.split(/\s+/)).map(norm).filter((w) => w.length >= 3));
+  for (const n of [...names]) {
+    const bare = n.split(" ").filter((w) => !actorWords.has(norm(w)) && !/^l+$/i.test(w)).join(" ");
+    if (bare && !names.includes(bare)) names.push(bare);
+  }
+  const found = new Map();
+  for (const a of named.slice(0, 4)) for (const c of await filmsOf(a)) {
+    const y = Number((c.release_date || "").slice(0, 4));
+    if (c.original_language !== "te" || NOT_THESE.has(c.id) || (year && y && Math.abs(y - year) > 1)) continue;
+    if (names.some((n) => nearlySame(n, c.title) || nearlySame(n, c.original_title))) found.set(c.id, c);
+  }
+  const out = [];
+  for (const c of [...found.values()].slice(0, 4)) {
+    const d = await tmdb(`/movie/${c.id}`);
+    if (!d) continue;
+    const rt = (d.runtime || 0) * 60;
+    if (rt && (video.seconds < rt * 0.75 || video.seconds > rt + 25 * 60)) continue;
+    out.push(`${d.title} (${Number((d.release_date || "").slice(0, 4)) || "?"}) tmdb ${d.id}, spelt differently`);
+  }
+  return out;
 }
 
 // One video -> { tmdb } | { review: [...] } | { no: "why" }; `looked` when TMDB was asked (only those are remembered)
@@ -95,6 +178,9 @@ async function match(video) {
   if (NOT_A_FILM.test(video.title)) return { no: "not a full film" };
   const { name: asIs, alt, year } = parseTitle(video.title);
   if (asIs.length < 2) return { no: "no title" };
+  // the actors the video's title names ("| Suriya, Anushka |")
+  const named = video.title.split(/\s*(?:\|\||\||｜|\s-\s|–|—)\s*/).slice(1).flatMap((s) => s.split(/\s*,\s*|\s+&\s+/))
+    .map((a) => a.trim()).filter((a) => a && !/telugu|movie|video|volga|balaji|full|latest|new|hd|4k/i.test(a) && norm(a).length >= 4);
   let te = [], name = asIs;
   // Last try: the name without its last word, as TMDB finds nothing when one word is spelt differently ("Sri
   // Krishnarjuna Yudham" finds nothing; "Sri Krishnarjuna" finds "Sri Krishnarjuna Yuddhamu"). The title still has to be the same.
@@ -109,12 +195,18 @@ async function match(video) {
     name = want;
     if (te.length) break;
   }
-  if (!te.length) return { looked: true, no: `no Telugu film "${name}"${year ? ` (${year})` : ""}` };
+  if (!te.length) {
+    // the actors the title names, or else the ones its description names
+    const who = named.length ? named : await descriptionActors(video.id);
+    // description not readable this run: not remembered, so it is tried again next month
+    if (who === null) return { no: "description not read" };
+    const near = who.length ? await spelledDifferently(video, [asIs, alt].filter(Boolean), year, who) : [];
+    if (near.length) return { looked: true, review: near };
+    return { looked: true, no: `no Telugu film "${name}"${year ? ` (${year})` : ""}` };
+  }
   // The runtime has to fit (an upload may be trimmed a little, never much longer), and when the video's title names
   // actors ("| Suriya, Anushka |"), one of them has to be in the film's cast: a dubbed film with the same Telugu name
   // as an old Telugu film is not that film.
-  const named = video.title.split(/\s*(?:\|\||\||｜|\s-\s|–|—)\s*/).slice(1).flatMap((s) => s.split(/\s*,\s*|\s+&\s+/))
-    .map((a) => a.trim()).filter((a) => a && !/telugu|movie|video|volga|balaji|full|latest|new|hd|4k/i.test(a) && norm(a).length >= 4);
   const actors = named.map(norm);
   const fits = [];
   for (const m of te.filter((x) => !NOT_THESE.has(x.id)).slice(0, 4)) {
@@ -151,6 +243,7 @@ async function match(video) {
 }
 
 const films = new Map(); // tmdb id -> film
+const ownVideos = []; // videos the user gave our own page: { title, year, cast, slug?, video }
 const review = [], kept = [], listed = {}, stats = { channels: 0, videos: 0, full_length: 0, matched: 0, new_lookups: 0 };
 // A listing far shorter than last month's means yt-dlp was blocked or cut off, not that the channel deleted its
 // films: that channel's films from last month are kept as they were, and the message says so.
@@ -169,7 +262,8 @@ const rank = new Map();
 const readChannels = new Set(), allListed = new Set(); // channels read this time, and every video they list
 for (const ch of channels) {
   const file = `${uploadsDir}/${ch.id}.jsonl`;
-  const videos = existsSync(file) ? jsonl(file).map((j) => ({ id: j.id, seconds: Number(j.duration) || 0, title: String(j.title || "") }))
+  const videos = existsSync(file) ? jsonl(file).map((j) => ({ id: j.id, seconds: Number(j.duration) || 0, title: String(j.title || ""),
+      views: Number.isFinite(j.view_count) ? j.view_count : lastViews.get(j.id) ?? null }))
     .filter(function (v) { return /^[A-Za-z0-9_-]{11}$/.test(v.id) && !this.has(v.id) && !!this.add(v.id); }, new Set()) : []; // 2 playlists may share videos
   const before = prev.stats?.listed?.[ch.id] || 0;
   if (!videos.length || videos.length < before * 0.5) { keepLastMonth(ch, `listed ${videos.length} videos (last month ${before}), kept last month's films`); continue; }
@@ -180,18 +274,25 @@ for (const ch of channels) {
   stats.videos += videos.length;
   for (const [i, v] of videos.entries()) {
     if (v.seconds >= MIN_SECONDS) stats.full_length++;
+    const own = HAND.get(v.id)?.own;
+    if (own) { ownVideos.push({ ...own, video: { id: v.id, channel: ch.name, seconds: v.seconds, views: v.views } }); continue; }
     let m = PINNED.has(v.id) ? null : seen[v.id];
     if (m?.tmdb && NOT_THESE.has(m.tmdb.id)) m = null; // look it up again without that film
     if (!m) {
       m = await match(v);
-      if (m.looked) { stats.new_lookups++; if (!m.review) seen[v.id] = m.tmdb ? { tmdb: m.tmdb } : { no: m.no }; }
+      if (m.looked) { m.fresh = true; stats.new_lookups++; if (!m.review) seen[v.id] = m.tmdb ? { tmdb: m.tmdb } : { no: m.no }; }
     }
-    if (m.review) { review.push({ video: v.id, channel: ch.name, title: v.title, could_be: m.review }); continue; }
+    if (m.review) { review.push({ video: v.id, channel: ch.name, title: v.title, seconds: v.seconds, views: v.views, could_be: m.review }); continue; }
+    // Looked up this run, looks like a film, but no Telugu film fits: the user decides (TMDB film, own page or leave out)
+    if (m.fresh && !m.tmdb && /^(no Telugu film|runtime or cast)/.test(m.no || "")) {
+      review.push({ video: v.id, channel: ch.name, title: v.title, seconds: v.seconds, views: v.views, could_be: [], why: m.no });
+      continue;
+    }
     if (!m.tmdb) continue;
     stats.matched++;
     const f = films.get(m.tmdb.id) || { ...m.tmdb, videos: [] };
     if (!added.has(v.id)) added.set(v.id, today);
-    if (!f.videos.some((x) => x.id === v.id)) f.videos.push({ id: v.id, channel: ch.name, seconds: v.seconds, added: added.get(v.id) });
+    if (!f.videos.some((x) => x.id === v.id)) f.videos.push({ id: v.id, channel: ch.name, seconds: v.seconds, added: added.get(v.id), views: v.views });
     films.set(m.tmdb.id, f);
     rank.set(m.tmdb.id, Math.min(rank.get(m.tmdb.id) ?? Infinity, i));
   }
@@ -199,10 +300,12 @@ for (const ch of channels) {
 
 // Newest first: a film is as new as its newest upload. Within a film, the upload from the top-tier channel first.
 const tierOf = Object.fromEntries(channels.map((c) => [c.name, c.tier]));
-// Years TMDB doesn't give (no release date), found by hand: youtube-channels.json "film_years" { tmdb id: { year } }
-const list = [...films.values()].map((f) => ({ ...f, year: f.year || channelFile.film_years?.[f.id]?.year || null }))
+// Years TMDB doesn't give (no release date), found by hand: youtube-films.json "film_years" { tmdb id: { year } }
+// A film's views: its most-watched upload (the addon orders each decade by this).
+const mostViews = (vs) => { const n = vs.map((v) => v.views).filter((x) => x != null); return n.length ? Math.max(...n) : null; };
+const list = [...films.values()].map((f) => ({ ...f, year: f.year || FILM_YEARS[f.id]?.year || null }))
   .map((f) => ({ ...f, videos: f.videos.sort((a, b) => tierOf[a.channel] - tierOf[b.channel] || b.added.localeCompare(a.added)) }))
-  .map((f) => ({ ...f, added: f.videos.map((v) => v.added).sort().pop() }))
+  .map((f) => ({ ...f, added: f.videos.map((v) => v.added).sort().pop(), views: mostViews(f.videos) }))
   .sort((a, b) => b.added.localeCompare(a.added) || (rank.get(a.id) ?? Infinity) - (rank.get(b.id) ?? Infinity) || a.title.localeCompare(b.title));
 
 // Channels to suggest: not approved, with 3 or more full-length uploads in the search for Telugu full movies.
@@ -227,14 +330,26 @@ for (const ch of channels) {
   if (before >= 5 && now < before * 0.5) vanished.push(`${ch.name}: ${before} -> ${now} films`);
 }
 
-// Films TMDB doesn't have, checked by hand (youtube-own.json): the addon gives them their own page. An upload that a
-// channel no longer lists (when that channel was read this time) is dropped; a film with no upload left is left out.
-const ownFile = new URL("./youtube-own.json", import.meta.url);
-const own = (existsSync(ownFile) ? JSON.parse(readFileSync(ownFile, "utf8")).films : []).map((f) => {
+// Films TMDB doesn't have, placed by hand (youtube-films.json { own }, with an IMDb id when IMDb has one): the addon gives them their own page,
+// tfiyt:<slug>. Uploads of one film share its slug (title-year). A channel not read this time keeps last month's uploads.
+const slugOf = (o) => o.slug || `${o.title}-${o.year || ""}`.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const ownBySlug = new Map();
+const addOwn = (o, video) => {
+  const slug = slugOf(o), f = ownBySlug.get(slug) || { slug, title: o.title, year: o.year || null, cast: o.cast || [], ...(o.imdb ? { imdb: o.imdb } : {}), videos: [] };
+  if (!f.videos.some((x) => x.id === video.id)) f.videos.push(video);
+  ownBySlug.set(slug, f);
+};
+for (const { video, ...o } of ownVideos) addOwn(o, video);
+for (const f of prev.own || []) for (const v of f.videos) {
+  const o = HAND.get(v.id)?.own;
+  if (o && !readChannels.has(v.channel)) addOwn(o, v);
+}
+const own = [...ownBySlug.values()].map((f) => {
   const was = (prev.own || []).find((p) => p.slug === f.slug);
-  const videos = f.videos.filter((v) => !readChannels.has(v.channel) || allListed.has(v.id));
-  return { ...f, videos, added: was?.added || today };
-}).filter((f) => f.videos.length);
+  const videos = f.videos.map((v) => ({ ...v, added: added.get(v.id) || was?.added || today }))
+    .sort((x, y) => tierOf[x.channel] - tierOf[y.channel]);
+  return { ...f, videos, added: was?.added || today, views: mostViews(videos) };
+});
 stats.own = own.length;
 
 writeFileSync(outPath, JSON.stringify({ updated: today, stats: { ...stats, films: list.length, listed }, films: list, own, review, suggested_channels: suggested, vanished, kept_from_last_month: kept }, null, 1) + "\n");
