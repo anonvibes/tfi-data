@@ -88,7 +88,7 @@ async function match(video) {
     const id = PINNED.get(video.id), d = id && await tmdb(`/movie/${id}`);
     if (!d) return { no: "pinned: not listed" };
     return { tmdb: { id: d.id, title: d.title, year: Number((d.release_date || "").slice(0, 4)) || null, poster: d.poster_path || null,
-      imdb: /^ttd+$/.test(d.imdb_id || "") ? d.imdb_id : null } };
+      imdb: /^tt\d+$/.test(d.imdb_id || "") ? d.imdb_id : null } };
   }
   if (video.seconds < MIN_SECONDS) return { no: "short" };
   if (NOT_ORIGINAL.test(video.title)) return { no: "dubbed or other language" };
