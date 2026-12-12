@@ -1,7 +1,175 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-12",
+ "changed": "2026-12-13",
  "entries": [
+  {
+   "title": "Beyond Society",
+   "date": "2026-12-18",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/beyond-society-series-224553"
+  },
+  {
+   "title": "Living the Dream",
+   "date": "2026-12-18",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/living-the-dream-series-224554"
+  },
+  {
+   "title": "Love Scam Aur Dhokha",
+   "date": "2026-12-18",
+   "platform": "Netflix",
+   "origLang": "hi",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/love-scam-aur-dhokha-movie-224572"
+  },
+  {
+   "title": "Maestro in Blue : Season 4",
+   "date": "2026-12-18",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/maestro-in-blue-season-4-series-151907"
+  },
+  {
+   "title": "Mega-Verse",
+   "date": "2026-12-18",
+   "platform": "Netflix",
+   "origLang": "te",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/megaverse-series-224532"
+  },
+  {
+   "title": "Melcow Pondicherry",
+   "date": "2026-12-18",
+   "platform": "JioHotstar, BookMyShow",
+   "origLang": "ml",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/melcow-pondicherry-movie-224340"
+  },
+  {
+   "title": "Raising the Cannons",
+   "date": "2026-12-18",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/raising-the-cannons-series-224541"
+  },
+  {
+   "title": "Ray Gunn",
+   "date": "2026-12-18",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/ray-gunn-movie-224542"
+  },
+  {
+   "title": "Call Me Bae : Season 2",
+   "date": "2026-12-17",
+   "platform": "Prime Video",
+   "origLang": "hi",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/call-me-bae-season-2-series-135167"
+  },
+  {
+   "title": "Chor Nikal Ke Bhaga 2",
+   "date": "2026-12-17",
+   "platform": "Netflix",
+   "origLang": "hi",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/chor-nikal-ke-bhaga-2-movie-224602"
+  },
+  {
+   "title": "Hide and See!",
+   "date": "2026-12-17",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/hide-and-see-series-224529"
+  },
+  {
+   "title": "Quiztopia",
+   "date": "2026-12-17",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/quiztopia-series-224550"
+  },
+  {
+   "title": "Unaccustomed Earth",
+   "date": "2026-12-17",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/unaccustomed-earth-series-224551"
+  },
+  {
+   "title": "A Deadly Affair: The Pamela Smart Story",
+   "date": "2026-12-16",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/a-deadly-affair-the-pamela-smart-story-movie-224527"
+  },
+  {
+   "title": "Another Disaster Holiday",
+   "date": "2026-12-16",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/another-disaster-holiday-movie-224552"
+  },
+  {
+   "title": "Beast Games : Season 3",
+   "date": "2026-12-16",
+   "platform": "Prime Video",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/beast-games-season-3-series-151198"
+  },
+  {
+   "title": "Give Me Some Sugah",
+   "date": "2026-12-16",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/give-me-some-sugah-movie-224528"
+  },
+  {
+   "title": "The Cage : Season 2",
+   "date": "2026-12-16",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/the-cage-season-2-series-151636"
+  },
+  {
+   "title": "Sunshine Girls",
+   "date": "2026-12-15",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/sunshine-girls-series-224524"
+  },
+  {
+   "title": "Kireedam",
+   "date": "2026-12-14",
+   "platform": "JioHotstar",
+   "origLang": "ml",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/kireedam-series-224626"
+  },
+  {
+   "title": "WWE Raw: John Cena Classic",
+   "date": "2026-12-14",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/wwe-raw-john-cena-classic-movie-224526"
+  },
   {
    "title": "Letha Manasulu",
    "date": "2026-12-13",
