@@ -1,7 +1,15 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-13",
+ "changed": "2026-12-15",
  "entries": [
+  {
+   "title": "Girls Like Girls",
+   "date": "2026-12-19",
+   "platform": "JioHotstar",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/girls-like-girls-movie-224522"
+  },
   {
    "title": "Beyond Society",
    "date": "2026-12-18",
@@ -9,6 +17,14 @@
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/beyond-society-series-224553"
+  },
+  {
+   "title": "Holey Moley - Mini Golf Extreme",
+   "date": "2026-12-18",
+   "platform": "Prime Video",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/holey-moley-mini-golf-extreme-series-224679"
   },
   {
    "title": "Living the Dream",
@@ -51,6 +67,14 @@
    "ref": "https://www.91mobiles.com/entertainment/melcow-pondicherry-movie-224340"
   },
   {
+   "title": "Million Dollar Secret: Mexico",
+   "date": "2026-12-18",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/million-dollar-secret-mexico-series-224680"
+  },
+  {
    "title": "Raising the Cannons",
    "date": "2026-12-18",
    "platform": "Netflix",
@@ -83,6 +107,14 @@
    "ref": "https://www.91mobiles.com/entertainment/chor-nikal-ke-bhaga-2-movie-224602"
   },
   {
+   "title": "ENE Repeat",
+   "date": "2026-12-17",
+   "platform": "Netflix, BookMyShow",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/ene-repeat-movie-223297"
+  },
+  {
    "title": "Hide and See!",
    "date": "2026-12-17",
    "platform": "Netflix",
@@ -97,6 +129,14 @@
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/quiztopia-series-224550"
+  },
+  {
+   "title": "Ramayana: Rise of a Legend",
+   "date": "2026-12-17",
+   "platform": "JioHotstar, BookMyShow",
+   "origLang": "hi",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/ramayana-part-one-movie-220394"
   },
   {
    "title": "Unaccustomed Earth",
@@ -145,6 +185,14 @@
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/the-cage-season-2-series-151636"
+  },
+  {
+   "title": "The Mysterious Island",
+   "date": "2026-12-16",
+   "platform": "JioHotstar",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/the-mysterious-island-series-224681"
   },
   {
    "title": "Sunshine Girls",
