@@ -1,6 +1,6 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-15",
+ "changed": "2026-12-16",
  "entries": [
   {
    "title": "Girls Like Girls",
@@ -9,6 +9,30 @@
    "origLang": "en",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/girls-like-girls-movie-224522"
+  },
+  {
+   "title": "Aakasam Lo Oka Tara",
+   "date": "2026-12-18",
+   "platform": "Netflix, BookMyShow",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/aakasam-lo-oka-tara-movie-219614"
+  },
+  {
+   "title": "Akshaya Patra",
+   "date": "2026-12-18",
+   "platform": "ETV Win",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/akshaya-patra-movie-224702"
+  },
+  {
+   "title": "Ayogya 2",
+   "date": "2026-12-18",
+   "platform": "Zee5",
+   "origLang": "kn",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/ayogya-2-movie-223205"
   },
   {
    "title": "Beyond Society",
@@ -25,6 +49,14 @@
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/holey-moley-mini-golf-extreme-series-224679"
+  },
+  {
+   "title": "Killer",
+   "date": "2026-12-18",
+   "platform": "Prime Video, BookMyShow",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/killer-movie-224253"
   },
   {
    "title": "Living the Dream",
@@ -75,6 +107,14 @@
    "ref": "https://www.91mobiles.com/entertainment/million-dollar-secret-mexico-series-224680"
   },
   {
+   "title": "O.M Operation Mole",
+   "date": "2026-12-18",
+   "platform": "Netflix, BookMyShow",
+   "origLang": "ta",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/om-chapter-1-udhiram-movie-223202"
+  },
+  {
    "title": "Raising the Cannons",
    "date": "2026-12-18",
    "platform": "Netflix",
@@ -89,6 +129,22 @@
    "origLang": "en",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/ray-gunn-movie-224542"
+  },
+  {
+   "title": "Sathyavan Savithiri",
+   "date": "2026-12-18",
+   "platform": "Zee5, BookMyShow",
+   "origLang": "ta",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/sathyavin-savithri-movie-223237"
+  },
+  {
+   "title": "Udta Teer",
+   "date": "2026-12-18",
+   "platform": "Netflix, BookMyShow",
+   "origLang": "hi",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/udta-teer-movie-222548"
   },
   {
    "title": "Call Me Bae : Season 2",
@@ -137,6 +193,22 @@
    "origLang": "hi",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/ramayana-part-one-movie-220394"
+  },
+  {
+   "title": "ted: the animated series",
+   "date": "2026-12-17",
+   "platform": "JioHotstar",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/ted-the-animated-series-series-224676"
+  },
+  {
+   "title": "The First Order : Season 2",
+   "date": "2026-12-17",
+   "platform": "Prime Video",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/the-first-order-season-2-series-152370"
   },
   {
    "title": "Unaccustomed Earth",
