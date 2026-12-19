@@ -1,7 +1,103 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-18",
+ "changed": "2026-12-20",
  "entries": [
+  {
+   "title": "Six Kings Slam : Season 3",
+   "date": "2026-12-27",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/six-kings-slam-season-3-series-149977"
+  },
+  {
+   "title": "The Åre Murders : Season 2",
+   "date": "2026-12-27",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/the-re-murders-season-2-series-151630"
+  },
+  {
+   "title": "Haiwaan",
+   "date": "2026-12-25",
+   "platform": "Sony Liv",
+   "origLang": "hi",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/haiwaan-movie-223303"
+  },
+  {
+   "title": "Harry Potter",
+   "date": "2026-12-25",
+   "platform": "JioHotstar",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/harry-potter-series-224592"
+  },
+  {
+   "title": "Mission: Cross 2",
+   "date": "2026-12-25",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/mission-cross-2-movie-224548"
+  },
+  {
+   "title": "Emily in Paris : Season 6",
+   "date": "2026-12-24",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/emily-in-paris-season-6-series-148344"
+  },
+  {
+   "title": "Gabriel Iglesias: Lone Star Fluffy",
+   "date": "2026-12-24",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/gabriel-iglesias-lone-star-fluffy-movie-224547"
+  },
+  {
+   "title": "Metropolitan Police Department Narcotics Control Division MOGURA : Season 2",
+   "date": "2026-12-23",
+   "platform": "",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/metropolitan-police-department-narcotics-control-division-mogura-season-2-series-151891"
+  },
+  {
+   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "date": "2026-12-23",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/the-further-misadventures-of-cliff-booth-movie-224546"
+  },
+  {
+   "title": "March of the Jaguars",
+   "date": "2026-12-22",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/march-of-the-jaguars-movie-224544"
+  },
+  {
+   "title": "Police Police : Season 2",
+   "date": "2026-12-22",
+   "platform": "",
+   "origLang": "ta",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/police-police-season-2-series-152301"
+  },
+  {
+   "title": "Untold: One Giant Upset",
+   "date": "2026-12-21",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/untold-one-giant-upset-movie-224543"
+  },
   {
    "title": "Girls Like Girls",
    "date": "2026-12-19",
@@ -1793,14 +1889,6 @@
    "origLang": "en",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/funny-money-the-dane-cook-story-movie-224238"
-  },
-  {
-   "title": "Haiwaan",
-   "date": "2026-11-06",
-   "platform": "Sony Liv",
-   "origLang": "hi",
-   "type": "film",
-   "ref": "https://www.91mobiles.com/entertainment/haiwaan-movie-223303"
   },
   {
    "title": "I'm Game",
