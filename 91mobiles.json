@@ -1,6 +1,6 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-20",
+ "changed": "2026-12-22",
  "entries": [
   {
    "title": "Six Kings Slam : Season 3",
@@ -17,6 +17,30 @@
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/the-re-murders-season-2-series-151630"
+  },
+  {
+   "title": "The Trust",
+   "date": "2026-12-26",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/the-trust-movie-224549"
+  },
+  {
+   "title": "Aakasam Lo Oka Tara",
+   "date": "2026-12-25",
+   "platform": "Netflix, BookMyShow",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/aakasam-lo-oka-tara-movie-219614"
+  },
+  {
+   "title": "Cosmic Samson",
+   "date": "2026-12-25",
+   "platform": "Netflix",
+   "origLang": "ml",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/cosmic-samson-movie-224303"
   },
   {
    "title": "Haiwaan",
@@ -43,6 +67,22 @@
    "ref": "https://www.91mobiles.com/entertainment/mission-cross-2-movie-224548"
   },
   {
+   "title": "Vrushakarma",
+   "date": "2026-12-25",
+   "platform": "Zee5",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/vrushakarma-movie-222523"
+  },
+  {
+   "title": "Adhure Hum Adhure Tum",
+   "date": "2026-12-24",
+   "platform": "Netflix",
+   "origLang": "hi",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/adhure-hum-adhure-tum-movie-224723"
+  },
+  {
    "title": "Emily in Paris : Season 6",
    "date": "2026-12-24",
    "platform": "Netflix",
@@ -59,9 +99,41 @@
    "ref": "https://www.91mobiles.com/entertainment/gabriel-iglesias-lone-star-fluffy-movie-224547"
   },
   {
+   "title": "Pehla Pyaar Doosri Baar",
+   "date": "2026-12-24",
+   "platform": "Netflix",
+   "origLang": "hi",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/pehla-pyaar-doosri-baar-movie-223923"
+  },
+  {
+   "title": "Titanic",
+   "date": "2026-12-24",
+   "platform": "SunNxt",
+   "origLang": "ta",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/titanic-movie-172214"
+  },
+  {
+   "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+   "date": "2026-12-23",
+   "platform": "JioHotstar",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/disney-twistedwonderland-the-animation-episode-of-savanaclaw-series-224740"
+  },
+  {
+   "title": "Live at the Apollo : Season 21",
+   "date": "2026-12-23",
+   "platform": "Zee5",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/live-at-the-apollo-season-21-series-152671"
+  },
+  {
    "title": "Metropolitan Police Department Narcotics Control Division MOGURA : Season 2",
    "date": "2026-12-23",
-   "platform": "",
+   "platform": "Netflix",
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/metropolitan-police-department-narcotics-control-division-mogura-season-2-series-151891"
@@ -91,6 +163,14 @@
    "ref": "https://www.91mobiles.com/entertainment/police-police-season-2-series-152301"
   },
   {
+   "title": "One Night Only",
+   "date": "2026-12-21",
+   "platform": "Prime Video, JioHotstar",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/one-night-only-movie-222987"
+  },
+  {
    "title": "Untold: One Giant Upset",
    "date": "2026-12-21",
    "platform": "Netflix",
@@ -105,14 +185,6 @@
    "origLang": "en",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/girls-like-girls-movie-224522"
-  },
-  {
-   "title": "Aakasam Lo Oka Tara",
-   "date": "2026-12-18",
-   "platform": "Netflix, BookMyShow",
-   "origLang": "te",
-   "type": "film",
-   "ref": "https://www.91mobiles.com/entertainment/aakasam-lo-oka-tara-movie-219614"
   },
   {
    "title": "Akshaya Patra",
