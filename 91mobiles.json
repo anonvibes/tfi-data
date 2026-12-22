@@ -1,7 +1,15 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-22",
+ "changed": "2026-12-23",
  "entries": [
+  {
+   "title": "Miya Biwi Raazi Ki Karange Paaji",
+   "date": "2026-12-27",
+   "platform": "Chaupal",
+   "origLang": "pa",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/miya-biwi-raazi-ki-karange-paaji-movie-224762"
+  },
   {
    "title": "Six Kings Slam : Season 3",
    "date": "2026-12-27",
@@ -35,12 +43,36 @@
    "ref": "https://www.91mobiles.com/entertainment/aakasam-lo-oka-tara-movie-219614"
   },
   {
+   "title": "Bachelor Party D'eux",
+   "date": "2026-12-25",
+   "platform": "Zee5",
+   "origLang": "ml",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/bachelor-party-deux-movie-222202"
+  },
+  {
    "title": "Cosmic Samson",
    "date": "2026-12-25",
    "platform": "Netflix",
    "origLang": "ml",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/cosmic-samson-movie-224303"
+  },
+  {
+   "title": "Fatherland",
+   "date": "2026-12-25",
+   "platform": "Mubi",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/fatherland-movie-224775"
+  },
+  {
+   "title": "Ghost Soldier",
+   "date": "2026-12-25",
+   "platform": "Prime Video",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/ghost-soldier-movie-223927"
   },
   {
    "title": "Haiwaan",
@@ -51,7 +83,7 @@
    "ref": "https://www.91mobiles.com/entertainment/haiwaan-movie-223303"
   },
   {
-   "title": "Harry Potter",
+   "title": "Harry Potter and the Philosopher's Stone",
    "date": "2026-12-25",
    "platform": "JioHotstar",
    "origLang": "en",
@@ -65,6 +97,14 @@
    "origLang": null,
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/mission-cross-2-movie-224548"
+  },
+  {
+   "title": "Spa Weekend",
+   "date": "2026-12-25",
+   "platform": "Prime Video",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/spa-weekend-movie-224776"
   },
   {
    "title": "Vrushakarma",
@@ -83,6 +123,14 @@
    "ref": "https://www.91mobiles.com/entertainment/adhure-hum-adhure-tum-movie-224723"
   },
   {
+   "title": "Dad, I Want to Talk...",
+   "date": "2026-12-24",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/dad-i-want-to-talk-movie-224774"
+  },
+  {
    "title": "Emily in Paris : Season 6",
    "date": "2026-12-24",
    "platform": "Netflix",
@@ -99,6 +147,30 @@
    "ref": "https://www.91mobiles.com/entertainment/gabriel-iglesias-lone-star-fluffy-movie-224547"
   },
   {
+   "title": "Hail Mary",
+   "date": "2026-12-24",
+   "platform": "Netflix",
+   "origLang": "ml",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/hail-mary-movie-224421"
+  },
+  {
+   "title": "Heart of the Beast",
+   "date": "2026-12-24",
+   "platform": "Prime Video, JioHotstar",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/heart-of-the-beast-movie-223200"
+  },
+  {
+   "title": "Lockbox",
+   "date": "2026-12-24",
+   "platform": "Lionsgate Play",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/lockbox-movie-224773"
+  },
+  {
    "title": "Pehla Pyaar Doosri Baar",
    "date": "2026-12-24",
    "platform": "Netflix",
@@ -113,6 +185,14 @@
    "origLang": "ta",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/titanic-movie-172214"
+  },
+  {
+   "title": "Udumbanchola Vision",
+   "date": "2026-12-24",
+   "platform": "SunNxt",
+   "origLang": "ml",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/udumbanchola-vision-movie-224159"
   },
   {
    "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
