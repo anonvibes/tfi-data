@@ -1,6 +1,6 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-27",
+ "changed": "2026-12-29",
  "entries": [
   {
    "title": "Black Snow : Season 3",
@@ -35,9 +35,17 @@
    "ref": "https://www.91mobiles.com/entertainment/mark-robers-schooled-series-224733"
   },
   {
+   "title": "Mayan - Beyond The Shadows",
+   "date": "2027-01-01",
+   "platform": "JioHotstar",
+   "origLang": "ml",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/mayan-beyond-the-shadows-movie-224556"
+  },
+  {
    "title": "Old Dog, New Tricks : Season 2",
    "date": "2027-01-01",
-   "platform": "",
+   "platform": "Netflix",
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/old-dog-new-tricks-season-2-series-150332"
@@ -59,6 +67,54 @@
    "ref": "https://www.91mobiles.com/entertainment/too-hot-to-handle-italy-season-2-series-152396"
   },
   {
+   "title": "Alias Rukmini",
+   "date": "2026-12-31",
+   "platform": "Netflix",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/alias-rukmini-movie-224117"
+  },
+  {
+   "title": "Hello Kadhal",
+   "date": "2026-12-31",
+   "platform": "Zee5",
+   "origLang": "ta",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/hello-kadhal-movie-224121"
+  },
+  {
+   "title": "One Last Shot",
+   "date": "2026-12-31",
+   "platform": "Netflix, Prime Video",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/one-last-shot-movie-224545"
+  },
+  {
+   "title": "Sahaa - Life of Sanju",
+   "date": "2026-12-31",
+   "platform": "ETV Win",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/sahaa-life-of-sanju-movie-223674"
+  },
+  {
+   "title": "We Live in Nanjing",
+   "date": "2026-12-31",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/we-live-in-nanjing-series-224795"
+  },
+  {
+   "title": "Always Yours, Never Mine",
+   "date": "2026-12-30",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/always-yours-never-mine-movie-224796"
+  },
+  {
    "title": "Mayfair Witches : Season 3",
    "date": "2026-12-30",
    "platform": "Prime Video",
@@ -67,12 +123,52 @@
    "ref": "https://www.91mobiles.com/entertainment/mayfair-witches-season-3-series-150132"
   },
   {
+   "title": "The Rope Curse 4: Kuntilanak",
+   "date": "2026-12-30",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/the-rope-curse-4-kuntilanak-movie-224794"
+  },
+  {
    "title": "Too Hot to Handle: Germany : Season 3",
    "date": "2026-12-30",
    "platform": "",
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/too-hot-to-handle-germany-season-3-series-152192"
+  },
+  {
+   "title": "Digger",
+   "date": "2026-12-29",
+   "platform": "Prime Video",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/digger-movie-222052"
+  },
+  {
+   "title": "High Korea: Under the Influence",
+   "date": "2026-12-29",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/high-korea-under-the-influence-series-224789"
+  },
+  {
+   "title": "5 Points",
+   "date": "2026-12-28",
+   "platform": "Prime Video",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/5-points-series-224790"
+  },
+  {
+   "title": "Dolphins: My Close Encounters",
+   "date": "2026-12-28",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/dolphins-my-close-encounters-movie-224788"
   },
   {
    "title": "Miya Biwi Raazi Ki Karange Paaji",
