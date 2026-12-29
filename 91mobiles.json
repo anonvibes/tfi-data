@@ -1,6 +1,6 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-29",
+ "changed": "2026-12-30",
  "entries": [
   {
    "title": "Black Snow : Season 3",
@@ -9,6 +9,14 @@
    "origLang": "en",
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/black-snow-season-3-series-151265"
+  },
+  {
+   "title": "Frankenstein: The Reborn Cut",
+   "date": "2027-01-01",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/frankenstein-the-reborn-cut-movie-224827"
   },
   {
    "title": "How To Lose It All",
@@ -21,7 +29,7 @@
   {
    "title": "LOL: Last One Laughing Quebec : Season 5",
    "date": "2027-01-01",
-   "platform": "",
+   "platform": "Prime Video",
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/lol-last-one-laughing-quebec-season-5-series-151600"
@@ -75,6 +83,14 @@
    "ref": "https://www.91mobiles.com/entertainment/alias-rukmini-movie-224117"
   },
   {
+   "title": "Hasan Vs Ronny",
+   "date": "2026-12-31",
+   "platform": "Netflix",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/hasan-vs-ronny-series-224829"
+  },
+  {
    "title": "Hello Kadhal",
    "date": "2026-12-31",
    "platform": "Zee5",
@@ -123,6 +139,14 @@
    "ref": "https://www.91mobiles.com/entertainment/mayfair-witches-season-3-series-150132"
   },
   {
+   "title": "The Later Daters : Season 2",
+   "date": "2026-12-30",
+   "platform": "",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/the-later-daters-season-2-series-153039"
+  },
+  {
    "title": "The Rope Curse 4: Kuntilanak",
    "date": "2026-12-30",
    "platform": "Netflix",
@@ -153,6 +177,22 @@
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/high-korea-under-the-influence-series-224789"
+  },
+  {
+   "title": "Making Magic: Behind the Scenes of Harry Potter",
+   "date": "2026-12-29",
+   "platform": "JioHotstar",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/making-magic-behind-the-scenes-of-harry-potter-series-224830"
+  },
+  {
+   "title": "The Beauty Queen of Jerusalem : Season 3",
+   "date": "2026-12-29",
+   "platform": "Netflix",
+   "origLang": null,
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/the-beauty-queen-of-jerusalem-season-3-series-153035"
   },
   {
    "title": "5 Points",
