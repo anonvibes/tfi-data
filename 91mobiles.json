@@ -1,7 +1,15 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-30",
+ "changed": "2026-12-31",
  "entries": [
+  {
+   "title": "The Wrong Girls",
+   "date": "2027-01-02",
+   "platform": "Prime Video",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/the-wrong-girls-movie-224855"
+  },
   {
    "title": "Black Snow : Season 3",
    "date": "2027-01-01",
@@ -59,6 +67,14 @@
    "ref": "https://www.91mobiles.com/entertainment/old-dog-new-tricks-season-2-series-150332"
   },
   {
+   "title": "Red Flower",
+   "date": "2027-01-01",
+   "platform": "Aha",
+   "origLang": "ta",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/red-flower-movie-219564"
+  },
+  {
    "title": "The Twin",
    "date": "2027-01-01",
    "platform": "Netflix",
@@ -83,6 +99,14 @@
    "ref": "https://www.91mobiles.com/entertainment/alias-rukmini-movie-224117"
   },
   {
+   "title": "Bala 369 (Atajani Kanche)",
+   "date": "2026-12-31",
+   "platform": "SunNxt",
+   "origLang": "te",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/bala-369-atajani-kanche-movie-224424"
+  },
+  {
    "title": "Hasan Vs Ronny",
    "date": "2026-12-31",
    "platform": "Netflix",
@@ -99,12 +123,28 @@
    "ref": "https://www.91mobiles.com/entertainment/hello-kadhal-movie-224121"
   },
   {
+   "title": "I Want Your Sex",
+   "date": "2026-12-31",
+   "platform": "Lionsgate Play",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/i-want-your-sex-movie-223439"
+  },
+  {
    "title": "One Last Shot",
    "date": "2026-12-31",
    "platform": "Netflix, Prime Video",
    "origLang": "en",
    "type": "film",
    "ref": "https://www.91mobiles.com/entertainment/one-last-shot-movie-224545"
+  },
+  {
+   "title": "Pinnale",
+   "date": "2026-12-31",
+   "platform": "SunNxt",
+   "origLang": "ml",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/pinnale-movie-223301"
   },
   {
    "title": "Sahaa - Life of Sanju",
@@ -155,9 +195,17 @@
    "ref": "https://www.91mobiles.com/entertainment/the-rope-curse-4-kuntilanak-movie-224794"
   },
   {
+   "title": "The Weight",
+   "date": "2026-12-30",
+   "platform": "JioHotstar",
+   "origLang": "en",
+   "type": "film",
+   "ref": "https://www.91mobiles.com/entertainment/the-weight-movie-224607"
+  },
+  {
    "title": "Too Hot to Handle: Germany : Season 3",
    "date": "2026-12-30",
-   "platform": "",
+   "platform": "Netflix",
    "origLang": null,
    "type": "series",
    "ref": "https://www.91mobiles.com/entertainment/too-hot-to-handle-germany-season-3-series-152192"
