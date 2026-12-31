@@ -1,7 +1,23 @@
 {
  "source": "https://www.91mobiles.com/entertainment/ott-release-this-week",
- "changed": "2026-12-31",
+ "changed": "2027-01-01",
  "entries": [
+  {
+   "title": "Baywatch",
+   "date": "2027-01-03",
+   "platform": "Prime Video",
+   "origLang": "en",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/baywatch-series-224840"
+  },
+  {
+   "title": "Manichitrathazhu",
+   "date": "2027-01-02",
+   "platform": "SunNxt",
+   "origLang": "ml",
+   "type": "series",
+   "ref": "https://www.91mobiles.com/entertainment/manichitrathazhu-series-224847"
+  },
   {
    "title": "The Wrong Girls",
    "date": "2027-01-02",
